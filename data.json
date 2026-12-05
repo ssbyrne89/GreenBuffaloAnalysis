@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:11:14.846666Z",
+  "generated_at": "2026-12-05T00:04:17.460040Z",
   "trading_date": "2026-12-04",
   "commodities": [
     {
@@ -132,15 +132,15 @@
       "label": "Bitcoin",
       "symbol": "BTC-USD",
       "unit": "",
-      "price": 48365.7109375,
-      "change_pct": -8.330374327338225
+      "price": 45205.26953125,
+      "change_pct": -14.320495738883293
     },
     {
       "label": "Ethereum",
       "symbol": "ETH-USD",
       "unit": "",
-      "price": 1504.469970703125,
-      "change_pct": -6.6100535555848055
+      "price": 1413.760009765625,
+      "change_pct": -12.24087275363696
     }
   ],
   "companies": [
