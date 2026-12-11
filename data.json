@@ -1,111 +1,111 @@
 {
-  "generated_at": "2026-12-11T08:41:21.128012Z",
+  "generated_at": "2026-12-11T10:57:53.655696Z",
   "trading_date": "2026-12-10",
   "commodities": [
     {
       "label": "Silver",
       "symbol": "SI=F",
       "unit": "/oz",
-      "price": 43.54499816894531,
-      "change_pct": -0.8154379199138615
+      "price": 44.150001525878906,
+      "change_pct": 0.5626076774616671
     },
     {
       "label": "Gold",
       "symbol": "GC=F",
       "unit": "/oz",
-      "price": 3731.0,
-      "change_pct": -0.3951104873511655
+      "price": 3753.0,
+      "change_pct": 0.19221397506595442
     },
     {
       "label": "Platinum",
       "symbol": "PL=F",
       "unit": "/oz",
-      "price": 1284.0999755859375,
-      "change_pct": -1.4656212631655068
+      "price": 1300.9000244140625,
+      "change_pct": -0.17648302977178132
     },
     {
       "label": "Copper",
       "symbol": "HG=F",
       "unit": "\u00a2/lb",
-      "price": 5.500500202178955,
-      "change_pct": 0.4657588674076528
+      "price": 5.531000137329102,
+      "change_pct": 1.0228353182097714
     },
     {
       "label": "Brent Crude",
       "symbol": "BZ=F",
       "unit": "/bbl",
-      "price": 83.81999969482422,
-      "change_pct": -7.052562196527889
+      "price": 83.38999938964844,
+      "change_pct": -7.529386662840406
     },
     {
       "label": "WTI Crude",
       "symbol": "CL=F",
       "unit": "/bbl",
-      "price": 77.66000366210938,
-      "change_pct": -5.1886214259394565
+      "price": 77.27999877929688,
+      "change_pct": -5.6525511852153505
     },
     {
       "label": "Natural Gas",
       "symbol": "NG=F",
       "unit": "/MMBtu",
-      "price": 4.043000221252441,
-      "change_pct": 1.7362920115256846
+      "price": 4.038000106811523,
+      "change_pct": 1.6104713152570374
     },
     {
       "label": "Heating Oil",
       "symbol": "HO=F",
       "unit": "/gal",
-      "price": 3.265899896621704,
-      "change_pct": -2.5133620727079515
+      "price": 3.275899887084961,
+      "change_pct": -2.2148638086992145
     },
     {
       "label": "Corn",
       "symbol": "ZC=F",
       "unit": "\u00a2/bu",
-      "price": 446.5,
-      "change_pct": 3.4163288940359005
+      "price": 447.5,
+      "change_pct": 3.6479444122756224
     },
     {
       "label": "Soybean",
       "symbol": "ZS=F",
       "unit": "\u00a2/bu",
-      "price": 1269.5,
-      "change_pct": -0.19654088050314467
+      "price": 1267.25,
+      "change_pct": -0.37342767295597484
     },
     {
       "label": "Wheat",
       "symbol": "ZW=F",
       "unit": "\u00a2/bu",
-      "price": 565.25,
-      "change_pct": 4.482439926062846
+      "price": 564.5,
+      "change_pct": 4.343807763401109
     },
     {
       "label": "Sugar",
       "symbol": "SB=F",
       "unit": "\u00a2/lb",
-      "price": 17.450000762939453,
-      "change_pct": -1.4124293176498275
+      "price": 17.559999465942383,
+      "change_pct": 0.6303650326282301
     },
     {
       "label": "Coffee",
       "symbol": "KC=F",
       "unit": "\u00a2/lb",
-      "price": 279.54998779296875,
-      "change_pct": 0.2869911364910314
+      "price": 277.6499938964844,
+      "change_pct": -0.6796615916476043
     },
     {
       "label": "Cocoa",
       "symbol": "CC=F",
       "unit": "/mt",
-      "price": 5147.0,
-      "change_pct": -3.776406805010282
+      "price": 5253.0,
+      "change_pct": 2.0594521080240917
     },
     {
       "label": "Cotton",
       "symbol": "CT=F",
       "unit": "\u00a2/lb",
-      "price": 88.88999938964844,
-      "change_pct": -2.628986199813582
+      "price": 89.91999816894531,
+      "change_pct": -1.5007150102339524
     },
     {
       "label": "Lumber",
@@ -132,15 +132,15 @@
       "label": "Bitcoin",
       "symbol": "BTC-USD",
       "unit": "",
-      "price": 46651.5,
-      "change_pct": -0.48025831102369193
+      "price": 46866.80859375,
+      "change_pct": -0.020949272012797553
     },
     {
       "label": "Ethereum",
       "symbol": "ETH-USD",
       "unit": "",
-      "price": 1444.5799560546875,
-      "change_pct": -0.24043793052083953
+      "price": 1460.3800048828125,
+      "change_pct": 0.8506792105995007
     }
   ],
   "companies": [
@@ -3121,7 +3121,7 @@
       "change_pct": -4.277911311298354,
       "current_price": 317.2900085449219,
       "volume": 423300.0,
-      "market_value": 17678747648.0
+      "market_value": 17672853504.0
     },
     {
       "symbol": "NSC",
