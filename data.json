@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T07:13:11.940894Z",
+  "generated_at": "2026-12-12T08:56:54.653720Z",
   "trading_date": "2026-12-11",
   "commodities": [
     {
@@ -132,15 +132,15 @@
       "label": "Bitcoin",
       "symbol": "BTC-USD",
       "unit": "",
-      "price": 47592.05859375,
-      "change_pct": 1.4097741388227958
+      "price": 47514.80078125,
+      "change_pct": 1.2451521924816598
     },
     {
       "label": "Ethereum",
       "symbol": "ETH-USD",
       "unit": "",
-      "price": 1462.43994140625,
-      "change_pct": 0.9534972788338907
+      "price": 1461.3699951171875,
+      "change_pct": 0.8796379587188337
     }
   ],
   "companies": [
@@ -3121,7 +3121,7 @@
       "change_pct": 2.7419652227156037,
       "current_price": 325.989990234375,
       "volume": 423900.0,
-      "market_value": 18157436928.0
+      "market_value": 18163492864.0
     },
     {
       "symbol": "NSC",
