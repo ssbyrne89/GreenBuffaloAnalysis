@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-17T21:29:26.626725Z",
+  "generated_at": "2026-12-18T00:41:24.939877Z",
   "trading_date": "2026-12-17",
   "commodities": [
     {
       "label": "Silver",
       "symbol": "SI=F",
       "unit": "/oz",
-      "price": 43.70000076293945,
-      "change_pct": 5.604021688859684
+      "price": 43.404998779296875,
+      "change_pct": 4.89112934709873
     },
     {
       "label": "Gold",
       "symbol": "GC=F",
       "unit": "/oz",
-      "price": 3719.89990234375,
-      "change_pct": 2.2287526774586914
+      "price": 3707.89990234375,
+      "change_pct": 1.8989736338460972
     },
     {
       "label": "Platinum",
       "symbol": "PL=F",
       "unit": "/oz",
-      "price": 1316.5,
-      "change_pct": 4.583726480277034
+      "price": 1311.800048828125,
+      "change_pct": 4.2103589088148
     },
     {
       "label": "Copper",
       "symbol": "HG=F",
       "unit": "\u00a2/lb",
-      "price": 5.489999771118164,
-      "change_pct": 5.1220666638910135
+      "price": 5.476500034332275,
+      "change_pct": 4.8635748078773045
     },
     {
       "label": "Brent Crude",
       "symbol": "BZ=F",
       "unit": "/bbl",
-      "price": 87.5,
-      "change_pct": 1.5316775239613714
+      "price": 87.30000305175781,
+      "change_pct": 1.2996086593362037
     },
     {
       "label": "WTI Crude",
       "symbol": "CL=F",
       "unit": "/bbl",
-      "price": 80.61000061035156,
-      "change_pct": 2.8976313231750903
+      "price": 80.52999877929688,
+      "change_pct": 2.7955100124851726
     },
     {
       "label": "Natural Gas",
       "symbol": "NG=F",
       "unit": "/MMBtu",
-      "price": 3.638000011444092,
-      "change_pct": -6.646139543204205
+      "price": 3.631999969482422,
+      "change_pct": -6.800105205178547
     },
     {
       "label": "Heating Oil",
       "symbol": "HO=F",
       "unit": "/gal",
-      "price": 3.3512001037597656,
-      "change_pct": 3.3778626024377285
+      "price": 3.3417999744415283,
+      "change_pct": 3.087887295974935
     },
     {
       "label": "Corn",
@@ -132,15 +132,15 @@
       "label": "Bitcoin",
       "symbol": "BTC-USD",
       "unit": "",
-      "price": 45926.890625,
-      "change_pct": 4.406492245050336
+      "price": 45191.8984375,
+      "change_pct": 2.7356202334663524
     },
     {
       "label": "Ethereum",
       "symbol": "ETH-USD",
       "unit": "",
-      "price": 1489.260009765625,
-      "change_pct": 9.597945023595864
+      "price": 1447.43994140625,
+      "change_pct": 6.52031349996748
     }
   ],
   "companies": [
@@ -150,7 +150,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.679261182476333,
       "current_price": 181.64999389648438,
-      "volume": 1936014.0,
+      "volume": 2004179.0,
       "market_value": 93863919616.0
     },
     {
@@ -159,7 +159,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.3565590114062709,
       "current_price": 60.52000045776367,
-      "volume": 1887480.0,
+      "volume": 1887509.0,
       "market_value": 8129588736.0
     },
     {
@@ -168,7 +168,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -1.0497170192868093,
       "current_price": 103.69000244140625,
-      "volume": 5943342.0,
+      "volume": 6141713.0,
       "market_value": 179585024000.0
     },
     {
@@ -177,7 +177,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.13356937884446396,
       "current_price": 284.8800048828125,
-      "volume": 4515019.0,
+      "volume": 4711385.0,
       "market_value": 503558537216.0
     },
     {
@@ -186,7 +186,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -3.1326384609082796,
       "current_price": 213.97999572753906,
-      "volume": 11652405.0,
+      "volume": 11658830.0,
       "market_value": 126406000640.0
     },
     {
@@ -195,7 +195,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 0.5812789030410385,
       "current_price": 202.4499969482422,
-      "volume": 4767712.0,
+      "volume": 4791621.0,
       "market_value": 78793539584.0
     },
     {
@@ -204,7 +204,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 11.603032028246067,
       "current_price": 507.17999267578125,
-      "volume": 30650388.0,
+      "volume": 30957873.0,
       "market_value": 839416152064.0
     },
     {
@@ -213,7 +213,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.8275496777941911,
       "current_price": 113.30999755859375,
-      "volume": 2829213.0,
+      "volume": 2829328.0,
       "market_value": 56043925504.0
     },
     {
@@ -222,7 +222,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.9705025591603564,
       "current_price": 185.19000244140625,
-      "volume": 1588813.0,
+      "volume": 1624220.0,
       "market_value": 52195692544.0
     },
     {
@@ -231,7 +231,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 2.4619431562637626,
       "current_price": 288.8299865722656,
-      "volume": 1903602.0,
+      "volume": 1903692.0,
       "market_value": 64320761856.0
     },
     {
@@ -240,7 +240,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.131710787296039,
       "current_price": 182.4499969482422,
-      "volume": 3675828.0,
+      "volume": 3680174.0,
       "market_value": 108875612160.0
     },
     {
@@ -249,7 +249,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 1.8758493189373882,
       "current_price": 112.41999816894531,
-      "volume": 4864430.0,
+      "volume": 4873102.0,
       "market_value": 16214242304.0
     },
     {
@@ -258,7 +258,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 4.996809791833067,
       "current_price": 82.16000366210938,
-      "volume": 2307720.0,
+      "volume": 2310257.0,
       "market_value": 9695689728.0
     },
     {
@@ -267,7 +267,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.10403358838395438,
       "current_price": 38.4900016784668,
-      "volume": 3573541.0,
+      "volume": 3574078.0,
       "market_value": 6703443456.0
     },
     {
@@ -276,7 +276,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.21767962265436705,
       "current_price": 142.10000610351562,
-      "volume": 707536.0,
+      "volume": 707933.0,
       "market_value": 10016210944.0
     },
     {
@@ -285,7 +285,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.2616787590367822,
       "current_price": 180.0800018310547,
-      "volume": 760320.0,
+      "volume": 760342.0,
       "market_value": 15184603136.0
     },
     {
@@ -294,7 +294,7 @@
       "sector": "UTILITIES",
       "change_pct": 0.914895799933035,
       "current_price": 69.48999786376953,
-      "volume": 3340799.0,
+      "volume": 3340874.0,
       "market_value": 18023041024.0
     },
     {
@@ -303,7 +303,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.8952941018126603,
       "current_price": 251.97000122070312,
-      "volume": 2403342.0,
+      "volume": 2403348.0,
       "market_value": 62349852672.0
     },
     {
@@ -312,7 +312,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 5.233087754787359,
       "current_price": 279.9200134277344,
-      "volume": 34996496.0,
+      "volume": 35127656.0,
       "market_value": 3441336516608.0
     },
     {
@@ -321,7 +321,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 5.088569829232733,
       "current_price": 275.2900085449219,
-      "volume": 27226321.0,
+      "volume": 27327644.0,
       "market_value": 3384415354880.0
     },
     {
@@ -330,7 +330,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 1.3918641575706832,
       "current_price": 75.76000213623047,
-      "volume": 6858781.0,
+      "volume": 7276842.0,
       "market_value": 126021984256.0
     },
     {
@@ -339,7 +339,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 3.6517638079120256,
       "current_price": 259.42999267578125,
-      "volume": 45298074.0,
+      "volume": 47356451.0,
       "market_value": 2805252227072.0
     },
     {
@@ -348,7 +348,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 0.9728096487005433,
       "current_price": 40.47999954223633,
-      "volume": 6090485.0,
+      "volume": 6090688.0,
       "market_value": 18695514112.0
     },
     {
@@ -357,7 +357,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.850794168149614,
       "current_price": 106.76000213623047,
-      "volume": 3075087.0,
+      "volume": 3176169.0,
       "market_value": 29565847552.0
     },
     {
@@ -366,7 +366,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.6539143885623744,
       "current_price": 123.54000091552734,
-      "volume": 4517504.0,
+      "volume": 4558457.0,
       "market_value": 67270782976.0
     },
     {
@@ -375,7 +375,7 @@
       "sector": "FINANCIAL",
       "change_pct": 3.1307252788831708,
       "current_price": 298.1199951171875,
-      "volume": 2787721.0,
+      "volume": 2922586.0,
       "market_value": 199904952320.0
     },
     {
@@ -384,7 +384,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.6412896914066619,
       "current_price": 73.76000213623047,
-      "volume": 3831025.0,
+      "volume": 3831289.0,
       "market_value": 38240051200.0
     },
     {
@@ -393,7 +393,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.26583726334972424,
       "current_price": 196.1300048828125,
-      "volume": 2988293.0,
+      "volume": 2988521.0,
       "market_value": 90957946880.0
     },
     {
@@ -402,7 +402,7 @@
       "sector": "UTILITIES",
       "change_pct": 0.39877139666846284,
       "current_price": 153.5800018310547,
-      "volume": 1883097.0,
+      "volume": 1883623.0,
       "market_value": 30578493440.0
     },
     {
@@ -411,7 +411,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.9985519012311654,
       "current_price": 464.42999267578125,
-      "volume": 570528.0,
+      "volume": 582542.0,
       "market_value": 40318316544.0
     },
     {
@@ -420,7 +420,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 2.512448620152071,
       "current_price": 236.64999389648438,
-      "volume": 1381463.0,
+      "volume": 1381704.0,
       "market_value": 54268104704.0
     },
     {
@@ -429,7 +429,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 1.0794389722626716,
       "current_price": 471.95001220703125,
-      "volume": 2933688.0,
+      "volume": 2937201.0,
       "market_value": 255283183616.0
     },
     {
@@ -438,7 +438,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 5.148758163431352,
       "current_price": 77.4000015258789,
-      "volume": 20686924.0,
+      "volume": 21031536.0,
       "market_value": 191120834560.0
     },
     {
@@ -447,7 +447,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 6.962621093364864,
       "current_price": 362.8599853515625,
-      "volume": 5174525.0,
+      "volume": 5181121.0,
       "market_value": 175143960576.0
     },
     {
@@ -465,7 +465,7 @@
       "sector": "ENERGY",
       "change_pct": 2.8646522324400863,
       "current_price": 39.13999938964844,
-      "volume": 6209254.0,
+      "volume": 6244785.0,
       "market_value": 13141489664.0
     },
     {
@@ -474,7 +474,7 @@
       "sector": "FINANCIAL",
       "change_pct": 6.5726356032534,
       "current_price": 113.33999633789062,
-      "volume": 5156084.0,
+      "volume": 5173337.0,
       "market_value": 66919624704.0
     },
     {
@@ -483,7 +483,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 0.6614213227379828,
       "current_price": 328.7300109863281,
-      "volume": 61463615.0,
+      "volume": 61762618.0,
       "market_value": 4777164406784.0
     },
     {
@@ -492,7 +492,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.10725282437739,
       "current_price": 326.57000732421875,
-      "volume": 8301519.0,
+      "volume": 8339619.0,
       "market_value": 257052246016.0
     },
     {
@@ -501,7 +501,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 0.41721406323779386,
       "current_price": 450.0799865722656,
-      "volume": 4165382.0,
+      "volume": 4180245.0,
       "market_value": 149121433600.0
     },
     {
@@ -510,7 +510,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 3.5765378332279876,
       "current_price": 36.20000076293945,
-      "volume": 3733367.0,
+      "volume": 3735073.0,
       "market_value": 7327969280.0
     },
     {
@@ -519,7 +519,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.6460072591298024,
       "current_price": 99.70999908447266,
-      "volume": 2936345.0,
+      "volume": 2936763.0,
       "market_value": 32458131456.0
     },
     {
@@ -528,7 +528,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 1.463092820743725,
       "current_price": 61.720001220703125,
-      "volume": 3317000.0,
+      "volume": 3317234.0,
       "market_value": 29373732864.0
     },
     {
@@ -537,7 +537,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.6631765454680987,
       "current_price": 125.66999816894531,
-      "volume": 2450248.0,
+      "volume": 2456637.0,
       "market_value": 41716936704.0
     },
     {
@@ -546,7 +546,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.623339136771633,
       "current_price": 219.6699981689453,
-      "volume": 8555357.0,
+      "volume": 8705845.0,
       "market_value": 277531590656.0
     },
     {
@@ -555,7 +555,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.05451350165786484,
       "current_price": 275.29998779296875,
-      "volume": 1543139.0,
+      "volume": 1543147.0,
       "market_value": 70591045632.0
     },
     {
@@ -564,7 +564,7 @@
       "sector": "FINANCIAL",
       "change_pct": -0.01686725450112675,
       "current_price": 296.30999755859375,
-      "volume": 308687.0,
+      "volume": 310647.0,
       "market_value": 14538998784.0
     },
     {
@@ -573,7 +573,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 1.4712435096574936,
       "current_price": 22.760000228881836,
-      "volume": 36198691.0,
+      "volume": 37513672.0,
       "market_value": 153322143744.0
     },
     {
@@ -582,7 +582,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.1311419473326136,
       "current_price": 162.72000122070312,
-      "volume": 1566155.0,
+      "volume": 1596976.0,
       "market_value": 27696683008.0
     },
     {
@@ -591,7 +591,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 0.7933219132287882,
       "current_price": 218.52999877929688,
-      "volume": 1987217.0,
+      "volume": 1998369.0,
       "market_value": 45454241792.0
     },
     {
@@ -600,7 +600,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.5313375444766479,
       "current_price": 306.510009765625,
-      "volume": 2421153.0,
+      "volume": 2423406.0,
       "market_value": 120997715968.0
     },
     {
@@ -609,7 +609,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 1.2271840177147961,
       "current_price": 2962.93994140625,
-      "volume": 151781.0,
+      "volume": 151830.0,
       "market_value": 47211483136.0
     },
     {
@@ -618,7 +618,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 0.6064897194039605,
       "current_price": 172.52000427246094,
-      "volume": 666424.0,
+      "volume": 666428.0,
       "market_value": 13027233792.0
     },
     {
@@ -627,7 +627,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 5.962478696853862,
       "current_price": 414.6099853515625,
-      "volume": 1731536.0,
+      "volume": 1735507.0,
       "market_value": 33762816000.0
     },
     {
@@ -636,7 +636,7 @@
       "sector": "ENERGY",
       "change_pct": 3.041230699212792,
       "current_price": 45.7400016784668,
-      "volume": 9276872.0,
+      "volume": 9305731.0,
       "market_value": 45423411200.0
     },
     {
@@ -645,7 +645,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": -1.195600200020761,
       "current_price": 61.97999954223633,
-      "volume": 2119084.0,
+      "volume": 2119424.0,
       "market_value": 16132869120.0
     },
     {
@@ -654,7 +654,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.9700800967185086,
       "current_price": 46.11000061035156,
-      "volume": 52593966.0,
+      "volume": 53179914.0,
       "market_value": 318168662016.0
     },
     {
@@ -663,7 +663,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.03920121047476083,
       "current_price": 25.5,
-      "volume": 4992816.0,
+      "volume": 4994345.0,
       "market_value": 13192379392.0
     },
     {
@@ -672,7 +672,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.13969521231687654,
       "current_price": 207.3000030517578,
-      "volume": 1745031.0,
+      "volume": 1745103.0,
       "market_value": 56199622656.0
     },
     {
@@ -681,7 +681,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.07497021823401544,
       "current_price": 93.44000244140625,
-      "volume": 2773295.0,
+      "volume": 2783680.0,
       "market_value": 19498344448.0
     },
     {
@@ -690,7 +690,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.7829741191809206,
       "current_price": 296.5199890136719,
-      "volume": 1362456.0,
+      "volume": 1362786.0,
       "market_value": 43831652352.0
     },
     {
@@ -699,7 +699,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.9643509802327499,
       "current_price": 1093.0400390625,
-      "volume": 784216.0,
+      "volume": 785876.0,
       "market_value": 168790982656.0
     },
     {
@@ -708,7 +708,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.9590698609316424,
       "current_price": 111.69000244140625,
-      "volume": 4620994.0,
+      "volume": 5035342.0,
       "market_value": 137867182080.0
     },
     {
@@ -717,7 +717,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.0720158828973956,
       "current_price": 73.54000091552734,
-      "volume": 6761289.0,
+      "volume": 6879845.0,
       "market_value": 44456546304.0
     },
     {
@@ -726,7 +726,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 10.514530773969915,
       "current_price": 212.2100067138672,
-      "volume": 14553477.0,
+      "volume": 15751274.0,
       "market_value": 62741311488.0
     },
     {
@@ -735,7 +735,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.9103281868077864,
       "current_price": 139.32000732421875,
-      "volume": 2812250.0,
+      "volume": 2961311.0,
       "market_value": 93748224000.0
     },
     {
@@ -744,7 +744,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.1161258491198571,
       "current_price": 152.1999969482422,
-      "volume": 8936785.0,
+      "volume": 8946304.0,
       "market_value": 120610873344.0
     },
     {
@@ -753,7 +753,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 1.451167382517557,
       "current_price": 148.2100067138672,
-      "volume": 8485010.0,
+      "volume": 8509807.0,
       "market_value": 110223966208.0
     },
     {
@@ -762,7 +762,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.809448565511898,
       "current_price": 45.34000015258789,
-      "volume": 18689638.0,
+      "volume": 18693501.0,
       "market_value": 65719119872.0
     },
     {
@@ -771,7 +771,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.8791642887244939,
       "current_price": 53.93000030517578,
-      "volume": 17882390.0,
+      "volume": 17884310.0,
       "market_value": 110237548544.0
     },
     {
@@ -780,7 +780,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.865696931709092,
       "current_price": 389.04998779296875,
-      "volume": 40832015.0,
+      "volume": 41039347.0,
       "market_value": 1857180663808.0
     },
     {
@@ -789,7 +789,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.08893443597878091,
       "current_price": 190.97999572753906,
-      "volume": 1262454.0,
+      "volume": 1262567.0,
       "market_value": 21601030144.0
     },
     {
@@ -798,7 +798,7 @@
       "sector": "FINANCIAL",
       "change_pct": -0.33514573624349114,
       "current_price": 71.37000274658203,
-      "volume": 2309866.0,
+      "volume": 2309894.0,
       "market_value": 23672848384.0
     },
     {
@@ -807,7 +807,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 1.7602829175688746,
       "current_price": 87.87000274658203,
-      "volume": 1470744.0,
+      "volume": 1470921.0,
       "market_value": 16883547136.0
     },
     {
@@ -816,7 +816,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 2.6801817962941636,
       "current_price": 62.83000183105469,
-      "volume": 1248739.0,
+      "volume": 1250392.0,
       "market_value": 11349684224.0
     },
     {
@@ -825,7 +825,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 5.404428559348211,
       "current_price": 145.69000244140625,
-      "volume": 1717031.0,
+      "volume": 1717061.0,
       "market_value": 16898506752.0
     },
     {
@@ -834,7 +834,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 4.859548918365805,
       "current_price": 322.1600036621094,
-      "volume": 2174885.0,
+      "volume": 2176988.0,
       "market_value": 88393940992.0
     },
     {
@@ -843,7 +843,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.7852884333710572,
       "current_price": 97.54000091552734,
-      "volume": 2252224.0,
+      "volume": 2252227.0,
       "market_value": 9760796672.0
     },
     {
@@ -852,7 +852,7 @@
       "sector": "FINANCIAL",
       "change_pct": 3.5227264137570433,
       "current_price": 169.27000427246094,
-      "volume": 6132048.0,
+      "volume": 6134975.0,
       "market_value": 101821521920.0
     },
     {
@@ -861,7 +861,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.09845498475161091,
       "current_price": 264.3500061035156,
-      "volume": 1685457.0,
+      "volume": 2616046.0,
       "market_value": 61100978176.0
     },
     {
@@ -870,7 +870,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 2.3012546736026414,
       "current_price": 29.34000015258789,
-      "volume": 24049723.0,
+      "volume": 24067045.0,
       "market_value": 39450861568.0
     },
     {
@@ -879,7 +879,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.10185218355089178,
       "current_price": 49.13999938964844,
-      "volume": 17633409.0,
+      "volume": 17701837.0,
       "market_value": 40204390400.0
     },
     {
@@ -888,7 +888,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.8209602558640906,
       "current_price": 77.37000274658203,
-      "volume": 8452852.0,
+      "volume": 8792156.0,
       "market_value": 85359312896.0
     },
     {
@@ -897,7 +897,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.5985357890153189,
       "current_price": 752.969970703125,
-      "volume": 423706.0,
+      "volume": 423742.0,
       "market_value": 27776346112.0
     },
     {
@@ -906,7 +906,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 4.59211015577564,
       "current_price": 569.6400146484375,
-      "volume": 3584748.0,
+      "volume": 3590720.0,
       "market_value": 260663951360.0
     },
     {
@@ -915,7 +915,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.18429746946269418,
       "current_price": 364.2200012207031,
-      "volume": 854656.0,
+      "volume": 859427.0,
       "market_value": 37999157248.0
     },
     {
@@ -924,7 +924,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 2.4839944913029903,
       "current_price": 134.5,
-      "volume": 1962300.0,
+      "volume": 2023514.0,
       "market_value": 38762397696.0
     },
     {
@@ -933,7 +933,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 3.7339655855965317,
       "current_price": 180.3000030517578,
-      "volume": 1585504.0,
+      "volume": 1586496.0,
       "market_value": 22503120896.0
     },
     {
@@ -951,7 +951,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 4.658594854380056,
       "current_price": 62.22999954223633,
-      "volume": 5312734.0,
+      "volume": 5313556.0,
       "market_value": 30808082432.0
     },
     {
@@ -960,7 +960,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.6520375888475352,
       "current_price": 39.380001068115234,
-      "volume": 6061305.0,
+      "volume": 6061988.0,
       "market_value": 26104199168.0
     },
     {
@@ -969,7 +969,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 1.5651693744431923,
       "current_price": 107.06999969482422,
-      "volume": 2063467.0,
+      "volume": 2078428.0,
       "market_value": 15662725120.0
     },
     {
@@ -978,7 +978,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.6877985904763827,
       "current_price": 341.0899963378906,
-      "volume": 717580.0,
+      "volume": 718758.0,
       "market_value": 16344169472.0
     },
     {
@@ -987,7 +987,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.725650729339293,
       "current_price": 91.95999908447266,
-      "volume": 8927818.0,
+      "volume": 8984008.0,
       "market_value": 158723670016.0
     },
     {
@@ -996,7 +996,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 0.4583656850341696,
       "current_price": 173.13999938964844,
-      "volume": 2547620.0,
+      "volume": 2555713.0,
       "market_value": 31000985600.0
     },
     {
@@ -1005,7 +1005,7 @@
       "sector": "ENERGY",
       "change_pct": 2.0382801640646293,
       "current_price": 196.74000549316406,
-      "volume": 6854548.0,
+      "volume": 7379759.0,
       "market_value": 383889637376.0
     },
     {
@@ -1014,7 +1014,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -2.453465748299254,
       "current_price": 34.59000015258789,
-      "volume": 21480865.0,
+      "volume": 23073334.0,
       "market_value": 43755483136.0
     },
     {
@@ -1023,7 +1023,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.2454075416282329,
       "current_price": 352.82000732421875,
-      "volume": 2200224.0,
+      "volume": 2233893.0,
       "market_value": 134805200896.0
     },
     {
@@ -1032,7 +1032,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.3000835022202044,
       "current_price": 109.63999938964844,
-      "volume": 1718431.0,
+      "volume": 1718446.0,
       "market_value": 25878552576.0
     },
     {
@@ -1041,7 +1041,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 6.62442858726512,
       "current_price": 297.92999267578125,
-      "volume": 4111949.0,
+      "volume": 4139156.0,
       "market_value": 42231910400.0
     },
     {
@@ -1050,7 +1050,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 2.5707359608960525,
       "current_price": 253.75999450683594,
-      "volume": 3201111.0,
+      "volume": 3215408.0,
       "market_value": 66866409472.0
     },
     {
@@ -1068,7 +1068,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 3.58472502552248,
       "current_price": 225.38999938964844,
-      "volume": 3061853.0,
+      "volume": 3062712.0,
       "market_value": 89496756224.0
     },
     {
@@ -1077,7 +1077,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 4.2197250357356015,
       "current_price": 125.22000122070312,
-      "volume": 38264544.0,
+      "volume": 41537744.0,
       "market_value": 493673349120.0
     },
     {
@@ -1086,7 +1086,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.6645150606752455,
       "current_price": 108.2699966430664,
-      "volume": 11696073.0,
+      "volume": 12126344.0,
       "market_value": 179208978432.0
     },
     {
@@ -1095,7 +1095,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.154771498771499,
       "current_price": 54.52000045776367,
-      "volume": 5050514.0,
+      "volume": 5060129.0,
       "market_value": 22854514688.0
     },
     {
@@ -1104,7 +1104,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.47588236390725835,
       "current_price": 108.75,
-      "volume": 1905452.0,
+      "volume": 1905492.0,
       "market_value": 13174778880.0
     },
     {
@@ -1113,7 +1113,7 @@
       "sector": "FINANCIAL",
       "change_pct": -0.12376396307874088,
       "current_price": 306.6600036621094,
-      "volume": 1878125.0,
+      "volume": 1884563.0,
       "market_value": 109764009984.0
     },
     {
@@ -1122,7 +1122,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.2373014800958098,
       "current_price": 68.7300033569336,
-      "volume": 3912060.0,
+      "volume": 4091448.0,
       "market_value": 21555490816.0
     },
     {
@@ -1131,7 +1131,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.3757767623090542,
       "current_price": 92.79000091552734,
-      "volume": 13885730.0,
+      "volume": 16086114.0,
       "market_value": 399173517312.0
     },
     {
@@ -1140,7 +1140,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 0.7625626011977356,
       "current_price": 58.13999938964844,
-      "volume": 6465757.0,
+      "volume": 6465964.0,
       "market_value": 25990348800.0
     },
     {
@@ -1149,7 +1149,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 10.962229873547313,
       "current_price": 287.3699951171875,
-      "volume": 7309030.0,
+      "volume": 7373539.0,
       "market_value": 56600010752.0
     },
     {
@@ -1158,7 +1158,7 @@
       "sector": "FINANCIAL",
       "change_pct": 7.277351361864995,
       "current_price": 92.87000274658203,
-      "volume": 9157131.0,
+      "volume": 9203188.0,
       "market_value": 24588580864.0
     },
     {
@@ -1167,7 +1167,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.0,
       "current_price": 94.25,
-      "volume": 4377301.0,
+      "volume": 4387160.0,
       "market_value": 74921254912.0
     },
     {
@@ -1176,7 +1176,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -0.1953858411973886,
       "current_price": 25.540000915527344,
-      "volume": 28365821.0,
+      "volume": 28392172.0,
       "market_value": 90692698112.0
     },
     {
@@ -1185,7 +1185,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 4.938469887755743,
       "current_price": 1209.9300537109375,
-      "volume": 507961.0,
+      "volume": 509593.0,
       "market_value": 42330497024.0
     },
     {
@@ -1194,7 +1194,7 @@
       "sector": "ENERGY",
       "change_pct": 2.8573731205575865,
       "current_price": 127.06999969482422,
-      "volume": 5840831.0,
+      "volume": 5846545.0,
       "market_value": 150239313920.0
     },
     {
@@ -1203,7 +1203,7 @@
       "sector": "UTILITIES",
       "change_pct": 0.29067368501977475,
       "current_price": 113.86000061035156,
-      "volume": 2259157.0,
+      "volume": 2387629.0,
       "market_value": 42263011328.0
     },
     {
@@ -1212,7 +1212,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -1.5806211606172331,
       "current_price": 135.74000549316406,
-      "volume": 2530338.0,
+      "volume": 2533204.0,
       "market_value": 22970497024.0
     },
     {
@@ -1221,7 +1221,7 @@
       "sector": "UTILITIES",
       "change_pct": 6.361110626705109,
       "current_price": 268.0299987792969,
-      "volume": 4900627.0,
+      "volume": 5062263.0,
       "market_value": 94241628160.0
     },
     {
@@ -1239,7 +1239,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.8221694777988453,
       "current_price": 32.56999969482422,
-      "volume": 15197272.0,
+      "volume": 15386892.0,
       "market_value": 28409587712.0
     },
     {
@@ -1248,7 +1248,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 6.061181691302216,
       "current_price": 111.98999786376953,
-      "volume": 6323441.0,
+      "volume": 8599371.0,
       "market_value": 96468303872.0
     },
     {
@@ -1257,7 +1257,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.7754368821100677,
       "current_price": 462.510009765625,
-      "volume": 1202737.0,
+      "volume": 1203541.0,
       "market_value": 29587611648.0
     },
     {
@@ -1266,7 +1266,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 1.9436994662875493,
       "current_price": 30.420000076293945,
-      "volume": 4427233.0,
+      "volume": 4427327.0,
       "market_value": 12239101952.0
     },
     {
@@ -1275,7 +1275,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.6107490189305277,
       "current_price": 1019.7000122070312,
-      "volume": 1919449.0,
+      "volume": 1924241.0,
       "market_value": 452543873024.0
     },
     {
@@ -1284,7 +1284,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 1.1267994367767413,
       "current_price": 85.26000213623047,
-      "volume": 5237556.0,
+      "volume": 5237886.0,
       "market_value": 56717574144.0
     },
     {
@@ -1293,7 +1293,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 2.5390214335590815,
       "current_price": 241.10000610351562,
-      "volume": 9520176.0,
+      "volume": 9538397.0,
       "market_value": 248476827648.0
     },
     {
@@ -1302,7 +1302,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.37594194081091653,
       "current_price": 88.11000061035156,
-      "volume": 5291100.0,
+      "volume": 5291217.0,
       "market_value": 37489147904.0
     },
     {
@@ -1311,7 +1311,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.8116212528665225,
       "current_price": 47.20000076293945,
-      "volume": 9767118.0,
+      "volume": 9912009.0,
       "market_value": 87008403456.0
     },
     {
@@ -1320,7 +1320,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 2.6484626379172966,
       "current_price": 435.25,
-      "volume": 1282368.0,
+      "volume": 1318255.0,
       "market_value": 59629248512.0
     },
     {
@@ -1329,7 +1329,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 1.993743578170228,
       "current_price": 78.2699966430664,
-      "volume": 11285128.0,
+      "volume": 11292301.0,
       "market_value": 100144439296.0
     },
     {
@@ -1338,7 +1338,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 1.2627564865853775,
       "current_price": 234.16000366210938,
-      "volume": 2872998.0,
+      "volume": 2873754.0,
       "market_value": 164738777088.0
     },
     {
@@ -1347,7 +1347,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 1.5038550720119437,
       "current_price": 231.50999450683594,
-      "volume": 1235953.0,
+      "volume": 1280382.0,
       "market_value": 26193786880.0
     },
     {
@@ -1356,7 +1356,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 8.01395192228387,
       "current_price": 201.22999572753906,
-      "volume": 5396051.0,
+      "volume": 5444662.0,
       "market_value": 72652595200.0
     },
     {
@@ -1365,7 +1365,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 4.773237899397217,
       "current_price": 162.8699951171875,
-      "volume": 635492.0,
+      "volume": 638881.0,
       "market_value": 10244523008.0
     },
     {
@@ -1374,7 +1374,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.8264471352506362,
       "current_price": 74.41999816894531,
-      "volume": 4017230.0,
+      "volume": 4018937.0,
       "market_value": 9933580288.0
     },
     {
@@ -1383,7 +1383,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.5744788350966543,
       "current_price": 613.52001953125,
-      "volume": 1144538.0,
+      "volume": 1145161.0,
       "market_value": 165420580864.0
     },
     {
@@ -1392,7 +1392,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 8.385496292213695,
       "current_price": 349.760009765625,
-      "volume": 6064233.0,
+      "volume": 6431363.0,
       "market_value": 218086621184.0
     },
     {
@@ -1401,7 +1401,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.8942053788767821,
       "current_price": 80.11000061035156,
-      "volume": 6372057.0,
+      "volume": 6375561.0,
       "market_value": 52705361920.0
     },
     {
@@ -1410,7 +1410,7 @@
       "sector": "ENERGY",
       "change_pct": 1.1412649238057038,
       "current_price": 39.880001068115234,
-      "volume": 11608700.0,
+      "volume": 11611070.0,
       "market_value": 45451808768.0
     },
     {
@@ -1419,7 +1419,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 2.0932287092920574,
       "current_price": 79.5,
-      "volume": 5951539.0,
+      "volume": 5953851.0,
       "market_value": 29649598464.0
     },
     {
@@ -1428,7 +1428,7 @@
       "sector": "ENERGY",
       "change_pct": 2.3986771899351864,
       "current_price": 166.49000549316406,
-      "volume": 2016464.0,
+      "volume": 2017351.0,
       "market_value": 46478655488.0
     },
     {
@@ -1437,7 +1437,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 2.6047535351376423,
       "current_price": 172.13999938964844,
-      "volume": 2047177.0,
+      "volume": 2047291.0,
       "market_value": 66272329728.0
     },
     {
@@ -1446,7 +1446,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 2.309315997873307,
       "current_price": 140.44000244140625,
-      "volume": 2303427.0,
+      "volume": 2303605.0,
       "market_value": 30670524416.0
     },
     {
@@ -1455,7 +1455,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.5384726671532089,
       "current_price": 147.5,
-      "volume": 1846659.0,
+      "volume": 1878859.0,
       "market_value": 27423129600.0
     },
     {
@@ -1464,7 +1464,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.8451379694969805,
       "current_price": 64.58000183105469,
-      "volume": 4390236.0,
+      "volume": 4491711.0,
       "market_value": 56802377728.0
     },
     {
@@ -1473,7 +1473,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.17124098805948962,
       "current_price": 361.44000244140625,
-      "volume": 739502.0,
+      "volume": 740227.0,
       "market_value": 11889950720.0
     },
     {
@@ -1482,7 +1482,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 2.3365078524967773,
       "current_price": 169.94000244140625,
-      "volume": 4646002.0,
+      "volume": 4648394.0,
       "market_value": 74089897984.0
     },
     {
@@ -1491,7 +1491,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 2.03571002979146,
       "current_price": 195.97999572753906,
-      "volume": 1129059.0,
+      "volume": 1129062.0,
       "market_value": 26066845696.0
     },
     {
@@ -1500,7 +1500,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 2.876545320027259,
       "current_price": 25.75,
-      "volume": 8051402.0,
+      "volume": 8063059.0,
       "market_value": 18639960064.0
     },
     {
@@ -1509,7 +1509,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.2862876789384214,
       "current_price": 132.35000610351562,
-      "volume": 3116296.0,
+      "volume": 3117112.0,
       "market_value": 35378040832.0
     },
     {
@@ -1518,7 +1518,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.2632361630077313,
       "current_price": 133.8699951171875,
-      "volume": 1230972.0,
+      "volume": 1258300.0,
       "market_value": 27866791936.0
     },
     {
@@ -1527,7 +1527,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.0974827553640025,
       "current_price": 125.27999877929688,
-      "volume": 4800252.0,
+      "volume": 4800785.0,
       "market_value": 97681850368.0
     },
     {
@@ -1545,7 +1545,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 5.2150751651728635,
       "current_price": 331.67999267578125,
-      "volume": 3492875.0,
+      "volume": 3493855.0,
       "market_value": 128857677824.0
     },
     {
@@ -1554,7 +1554,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -1.5513831444354496,
       "current_price": 99.62999725341797,
-      "volume": 6147012.0,
+      "volume": 6176873.0,
       "market_value": 43737567232.0
     },
     {
@@ -1563,7 +1563,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 5.346408939078928,
       "current_price": 99.9000015258789,
-      "volume": 5772228.0,
+      "volume": 5775301.0,
       "market_value": 29068716032.0
     },
     {
@@ -1572,7 +1572,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 0.633158520886276,
       "current_price": 298.79998779296875,
-      "volume": 959719.0,
+      "volume": 1012347.0,
       "market_value": 83803766784.0
     },
     {
@@ -1581,7 +1581,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.2631930028181426,
       "current_price": 63.33000183105469,
-      "volume": 2786842.0,
+      "volume": 2787308.0,
       "market_value": 24368576512.0
     },
     {
@@ -1590,7 +1590,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.3655444565788849,
       "current_price": 106.30000305175781,
-      "volume": 3409939.0,
+      "volume": 3411210.0,
       "market_value": 61122502656.0
     },
     {
@@ -1599,7 +1599,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 2.617527325987119,
       "current_price": 366.95001220703125,
-      "volume": 2019920.0,
+      "volume": 2020107.0,
       "market_value": 79281709056.0
     },
     {
@@ -1608,7 +1608,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 4.3031635802757515,
       "current_price": 681.3499755859375,
-      "volume": 418979.0,
+      "volume": 422266.0,
       "market_value": 29830866944.0
     },
     {
@@ -1617,7 +1617,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.5166995351670265,
       "current_price": 159.3000030517578,
-      "volume": 2949681.0,
+      "volume": 3051606.0,
       "market_value": 87461584896.0
     },
     {
@@ -1626,7 +1626,7 @@
       "sector": "UTILITIES",
       "change_pct": 2.5131106393556433,
       "current_price": 103.61000061035156,
-      "volume": 4745778.0,
+      "volume": 4746116.0,
       "market_value": 49507667968.0
     },
     {
@@ -1635,7 +1635,7 @@
       "sector": "ENERGY",
       "change_pct": 3.2402280100675043,
       "current_price": 138.60000610351562,
-      "volume": 4000070.0,
+      "volume": 4004808.0,
       "market_value": 71861919744.0
     },
     {
@@ -1644,7 +1644,7 @@
       "sector": "ENERGY",
       "change_pct": 0.5937990994395156,
       "current_price": 45.7400016784668,
-      "volume": 10587813.0,
+      "volume": 10701293.0,
       "market_value": 28612632576.0
     },
     {
@@ -1653,7 +1653,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.6330989696967709,
       "current_price": 166.3699951171875,
-      "volume": 1385637.0,
+      "volume": 1385642.0,
       "market_value": 19468146688.0
     },
     {
@@ -1662,7 +1662,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 1.4646194950202418,
       "current_price": 1049.550048828125,
-      "volume": 630642.0,
+      "volume": 635025.0,
       "market_value": 103893196800.0
     },
     {
@@ -1680,7 +1680,7 @@
       "sector": "REAL ESTATE",
       "change_pct": -0.1770996794550973,
       "current_price": 270.55999755859375,
-      "volume": 785751.0,
+      "volume": 785952.0,
       "market_value": 18669170688.0
     },
     {
@@ -1689,7 +1689,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.407583227654769,
       "current_price": 105.06999969482422,
-      "volume": 2675496.0,
+      "volume": 2677143.0,
       "market_value": 38070063104.0
     },
     {
@@ -1698,7 +1698,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.5486974219530076,
       "current_price": 386.6600036621094,
-      "volume": 446851.0,
+      "volume": 446985.0,
       "market_value": 14323045376.0
     },
     {
@@ -1707,7 +1707,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.649307838692043,
       "current_price": 81.97000122070312,
-      "volume": 2892383.0,
+      "volume": 2892479.0,
       "market_value": 19221690368.0
     },
     {
@@ -1716,7 +1716,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 4.836573789894692,
       "current_price": 127.0199966430664,
-      "volume": 3066550.0,
+      "volume": 3235394.0,
       "market_value": 42502815744.0
     },
     {
@@ -1725,7 +1725,7 @@
       "sector": "UTILITIES",
       "change_pct": 0.7883225044194799,
       "current_price": 69.04000091552734,
-      "volume": 2581131.0,
+      "volume": 2628502.0,
       "market_value": 26005624832.0
     },
     {
@@ -1734,7 +1734,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.1451223493470977,
       "current_price": 43.279998779296875,
-      "volume": 7941212.0,
+      "volume": 8065132.0,
       "market_value": 44790329344.0
     },
     {
@@ -1743,7 +1743,7 @@
       "sector": "ENERGY",
       "change_pct": 1.3965122059852888,
       "current_price": 81.31999969482422,
-      "volume": 5004726.0,
+      "volume": 5008521.0,
       "market_value": 18781450240.0
     },
     {
@@ -1752,7 +1752,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 1.644335609451475,
       "current_price": 233.66000366210938,
-      "volume": 1057972.0,
+      "volume": 1069993.0,
       "market_value": 27706073088.0
     },
     {
@@ -1761,7 +1761,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.4657181248456086,
       "current_price": 199.3699951171875,
-      "volume": 1213653.0,
+      "volume": 1213675.0,
       "market_value": 25740793856.0
     },
     {
@@ -1770,7 +1770,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.07736130276276454,
       "current_price": 155.22999572753906,
-      "volume": 1133394.0,
+      "volume": 1133492.0,
       "market_value": 33863860224.0
     },
     {
@@ -1779,7 +1779,7 @@
       "sector": "ENERGY",
       "change_pct": 2.1987822467877076,
       "current_price": 150.1300048828125,
-      "volume": 12383671.0,
+      "volume": 12888667.0,
       "market_value": 612413669376.0
     },
     {
@@ -1788,7 +1788,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 1.1214083441111589,
       "current_price": 441.8500061035156,
-      "volume": 1506274.0,
+      "volume": 1506644.0,
       "market_value": 25157210112.0
     },
     {
@@ -1797,7 +1797,7 @@
       "sector": "FINANCIAL",
       "change_pct": -2.3800905671219232,
       "current_price": 295.30999755859375,
-      "volume": 1140728.0,
+      "volume": 1142361.0,
       "market_value": 10411348992.0
     },
     {
@@ -1806,7 +1806,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -3.781098237650587,
       "current_price": 633.1300048828125,
-      "volume": 684058.0,
+      "volume": 684256.0,
       "market_value": 13536907264.0
     },
     {
@@ -1815,7 +1815,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.170957171090879,
       "current_price": 51.84000015258789,
-      "volume": 5705444.0,
+      "volume": 5936652.0,
       "market_value": 59476111360.0
     },
     {
@@ -1824,7 +1824,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 1.0764625182991123,
       "current_price": 108.91999816894531,
-      "volume": 937466.0,
+      "volume": 937487.0,
       "market_value": 9426804736.0
     },
     {
@@ -1833,7 +1833,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 2.5496171725600822,
       "current_price": 299.6499938964844,
-      "volume": 1403128.0,
+      "volume": 1403194.0,
       "market_value": 70177832960.0
     },
     {
@@ -1842,7 +1842,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 4.231473543785925,
       "current_price": 119.95999908447266,
-      "volume": 1117176.0,
+      "volume": 1117382.0,
       "market_value": 17936570368.0
     },
     {
@@ -1851,7 +1851,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.4602823261293525,
       "current_price": 239.00999450683594,
-      "volume": 917281.0,
+      "volume": 918312.0,
       "market_value": 46283952128.0
     },
     {
@@ -1860,7 +1860,7 @@
       "sector": "FINANCIAL",
       "change_pct": 4.351610182419889,
       "current_price": 23.979999542236328,
-      "volume": 10229361.0,
+      "volume": 10229768.0,
       "market_value": 12360976384.0
     },
     {
@@ -1869,7 +1869,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.0875027023949824,
       "current_price": 45.970001220703125,
-      "volume": 5830377.0,
+      "volume": 5844055.0,
       "market_value": 41540595712.0
     },
     {
@@ -1878,7 +1878,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 5.45753080556834,
       "current_price": 148.2100067138672,
-      "volume": 2472130.0,
+      "volume": 2494141.0,
       "market_value": 15929782272.0
     },
     {
@@ -1887,7 +1887,7 @@
       "sector": "UTILITIES",
       "change_pct": 0.7016780696008693,
       "current_price": 44.4900016784668,
-      "volume": 3446300.0,
+      "volume": 3453751.0,
       "market_value": 26036785152.0
     },
     {
@@ -1896,7 +1896,7 @@
       "sector": "FINANCIAL",
       "change_pct": 3.6502573423006788,
       "current_price": 48.84000015258789,
-      "volume": 7594759.0,
+      "volume": 7644922.0,
       "market_value": 25985210368.0
     },
     {
@@ -1905,7 +1905,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 6.98073201188467,
       "current_price": 87.19999694824219,
-      "volume": 7029939.0,
+      "volume": 7031825.0,
       "market_value": 32216981504.0
     },
     {
@@ -1914,7 +1914,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 1.5747974339069506,
       "current_price": 11.609999656677246,
-      "volume": 41086557.0,
+      "volume": 43652575.0,
       "market_value": 46361255936.0
     },
     {
@@ -1923,7 +1923,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 3.072411815716105,
       "current_price": 179.47999572753906,
-      "volume": 4181873.0,
+      "volume": 4198793.0,
       "market_value": 131865706496.0
     },
     {
@@ -1932,7 +1932,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.386237682998041,
       "current_price": 63.630001068115234,
-      "volume": 2282240.0,
+      "volume": 2282334.0,
       "market_value": 18939117568.0
     },
     {
@@ -1941,7 +1941,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -0.8398410399132463,
       "current_price": 68.4800033569336,
-      "volume": 5087454.0,
+      "volume": 5087531.0,
       "market_value": 38890188800.0
     },
     {
@@ -1950,7 +1950,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -1.0391287352863336,
       "current_price": 60.95000076293945,
-      "volume": 1271819.0,
+      "volume": 1271878.0,
       "market_value": 25708795904.0
     },
     {
@@ -1959,7 +1959,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.724701251352306,
       "current_price": 31.260000228881836,
-      "volume": 3443874.0,
+      "volume": 3445713.0,
       "market_value": 16020750336.0
     },
     {
@@ -1968,7 +1968,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 4.946998623822804,
       "current_price": 50.4900016784668,
-      "volume": 12471554.0,
+      "volume": 13031038.0,
       "market_value": 72449925120.0
     },
     {
@@ -1977,7 +1977,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.01829647323749839,
       "current_price": 273.1600036621094,
-      "volume": 587293.0,
+      "volume": 587543.0,
       "market_value": 52636647424.0
     },
     {
@@ -1986,7 +1986,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.946923499074243,
       "current_price": 169.22000122070312,
-      "volume": 1325912.0,
+      "volume": 1329383.0,
       "market_value": 10674626560.0
     },
     {
@@ -1995,7 +1995,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 3.6383489857432783,
       "current_price": 331.8500061035156,
-      "volume": 6250923.0,
+      "volume": 6255576.0,
       "market_value": 342917840896.0
     },
     {
@@ -2004,7 +2004,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.5830486479176784,
       "current_price": 76.7300033569336,
-      "volume": 3568291.0,
+      "volume": 3571093.0,
       "market_value": 34692538368.0
     },
     {
@@ -2013,7 +2013,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 4.970863743691653,
       "current_price": 805.2000122070312,
-      "volume": 3287494.0,
+      "volume": 3321355.0,
       "market_value": 213117976576.0
     },
     {
@@ -2022,7 +2022,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 1.5805055283905098,
       "current_price": 30.850000381469727,
-      "volume": 9756293.0,
+      "volume": 9764995.0,
       "market_value": 18302568448.0
     },
     {
@@ -2031,7 +2031,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 4.174873199076943,
       "current_price": 227.57000732421875,
-      "volume": 889767.0,
+      "volume": 891180.0,
       "market_value": 13424123904.0
     },
     {
@@ -2040,7 +2040,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.08356671229256137,
       "current_price": 359.2799987792969,
-      "volume": 1435170.0,
+      "volume": 1435172.0,
       "market_value": 97085972480.0
     },
     {
@@ -2049,7 +2049,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 1.6837184091063078,
       "current_price": 30.799999237060547,
-      "volume": 14649727.0,
+      "volume": 14663163.0,
       "market_value": 16468363264.0
     },
     {
@@ -2058,7 +2058,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.993336964881866,
       "current_price": 83.37000274658203,
-      "volume": 8439571.0,
+      "volume": 8441989.0,
       "market_value": 70326722560.0
     },
     {
@@ -2067,7 +2067,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 2.797763236820371,
       "current_price": 115.73999786376953,
-      "volume": 2250242.0,
+      "volume": 2250467.0,
       "market_value": 15956458496.0
     },
     {
@@ -2076,7 +2076,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.43803653086076216,
       "current_price": 154.55999755859375,
-      "volume": 9764441.0,
+      "volume": 9771597.0,
       "market_value": 191706726400.0
     },
     {
@@ -2085,7 +2085,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.7525862920488056,
       "current_price": 85.68000030517578,
-      "volume": 1628191.0,
+      "volume": 1638224.0,
       "market_value": 22673995776.0
     },
     {
@@ -2094,7 +2094,7 @@
       "sector": "FINANCIAL",
       "change_pct": -1.0584680314992039,
       "current_price": 139.27999877929688,
-      "volume": 1023372.0,
+      "volume": 1023388.0,
       "market_value": 10507246592.0
     },
     {
@@ -2103,7 +2103,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -2.7359499681113686,
       "current_price": 98.83000183105469,
-      "volume": 2276963.0,
+      "volume": 2276996.0,
       "market_value": 11247828992.0
     },
     {
@@ -2112,7 +2112,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.720257176811136,
       "current_price": 814.510009765625,
-      "volume": 1900234.0,
+      "volume": 1916181.0,
       "market_value": 234932862976.0
     },
     {
@@ -2121,7 +2121,7 @@
       "sector": "ENERGY",
       "change_pct": 3.540460734941111,
       "current_price": 28.65999984741211,
-      "volume": 9518972.0,
+      "volume": 9532355.0,
       "market_value": 23705440256.0
     },
     {
@@ -2130,7 +2130,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.8296090262534328,
       "current_price": 123.97000122070312,
-      "volume": 1805703.0,
+      "volume": 1860496.0,
       "market_value": 33151238144.0
     },
     {
@@ -2139,7 +2139,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -2.332485126725277,
       "current_price": 115.1500015258789,
-      "volume": 2096806.0,
+      "volume": 2097011.0,
       "market_value": 16105178112.0
     },
     {
@@ -2148,7 +2148,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.987538045028544,
       "current_price": 483.70001220703125,
-      "volume": 1027348.0,
+      "volume": 1027456.0,
       "market_value": 101041299456.0
     },
     {
@@ -2157,7 +2157,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.7587233943202497,
       "current_price": 19.920000076293945,
-      "volume": 6156255.0,
+      "volume": 6156807.0,
       "market_value": 14462294016.0
     },
     {
@@ -2166,7 +2166,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.20218620985153712,
       "current_price": 84.25,
-      "volume": 1343313.0,
+      "volume": 1343340.0,
       "market_value": 9312872448.0
     },
     {
@@ -2175,7 +2175,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.9206172621711374,
       "current_price": 168.82000732421875,
-      "volume": 1907598.0,
+      "volume": 1913804.0,
       "market_value": 33929510912.0
     },
     {
@@ -2184,7 +2184,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 6.289451932235292,
       "current_price": 47.150001525878906,
-      "volume": 14211066.0,
+      "volume": 16638661.0,
       "market_value": 61935149056.0
     },
     {
@@ -2193,7 +2193,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.06280545129362765,
       "current_price": 350.510009765625,
-      "volume": 2542391.0,
+      "volume": 2554488.0,
       "market_value": 77990002688.0
     },
     {
@@ -2202,7 +2202,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.47786472448026346,
       "current_price": 330.1099853515625,
-      "volume": 3873905.0,
+      "volume": 3893253.0,
       "market_value": 329400975360.0
     },
     {
@@ -2211,7 +2211,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.5076945158821835,
       "current_price": 168.99000549316406,
-      "volume": 3216911.0,
+      "volume": 3218160.0,
       "market_value": 53575213056.0
     },
     {
@@ -2220,7 +2220,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 2.394182694495502,
       "current_price": 221.11000061035156,
-      "volume": 3285359.0,
+      "volume": 3287333.0,
       "market_value": 70171148288.0
     },
     {
@@ -2229,7 +2229,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 1.5384547668098716,
       "current_price": 18.479999542236328,
-      "volume": 6823289.0,
+      "volume": 6951367.0,
       "market_value": 10171024384.0
     },
     {
@@ -2238,7 +2238,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 1.4364180460160145,
       "current_price": 24.010000228881836,
-      "volume": 8165683.0,
+      "volume": 8165891.0,
       "market_value": 16676236288.0
     },
     {
@@ -2247,7 +2247,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 2.5453288777548497,
       "current_price": 240.9199981689453,
-      "volume": 2249414.0,
+      "volume": 2286099.0,
       "market_value": 95804358656.0
     },
     {
@@ -2256,7 +2256,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 2.18617390176805,
       "current_price": 28.979999542236328,
-      "volume": 10531713.0,
+      "volume": 10563149.0,
       "market_value": 25670877184.0
     },
     {
@@ -2265,7 +2265,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.8029201583839323,
       "current_price": 428.010009765625,
-      "volume": 497147.0,
+      "volume": 497874.0,
       "market_value": 22613923840.0
     },
     {
@@ -2274,7 +2274,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.7560568673541248,
       "current_price": 429.1099853515625,
-      "volume": 1111803.0,
+      "volume": 1362845.0,
       "market_value": 51537502208.0
     },
     {
@@ -2283,7 +2283,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.7912736721422229,
       "current_price": 13.069999694824219,
-      "volume": 32545821.0,
+      "volume": 32946955.0,
       "market_value": 26341111808.0
     },
     {
@@ -2292,7 +2292,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.3851551564516607,
       "current_price": 297.1700134277344,
-      "volume": 336490.0,
+      "volume": 336496.0,
       "market_value": 11710299136.0
     },
     {
@@ -2301,7 +2301,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 1.1390441183426072,
       "current_price": 270.82000732421875,
-      "volume": 5663276.0,
+      "volume": 6878098.0,
       "market_value": 255957630976.0
     },
     {
@@ -2319,7 +2319,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 1.1200619405507266,
       "current_price": 706.9000244140625,
-      "volume": 484065.0,
+      "volume": 493182.0,
       "market_value": 55694012416.0
     },
     {
@@ -2328,7 +2328,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.37538971047993,
       "current_price": 271.239990234375,
-      "volume": 1491045.0,
+      "volume": 1496037.0,
       "market_value": 77086408704.0
     },
     {
@@ -2337,7 +2337,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 2.8866278700833194,
       "current_price": 231.32000732421875,
-      "volume": 1601451.0,
+      "volume": 1601723.0,
       "market_value": 34975584256.0
     },
     {
@@ -2346,7 +2346,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 1.7887872831875384,
       "current_price": 118.36000061035156,
-      "volume": 1420857.0,
+      "volume": 1420906.0,
       "market_value": 24125614080.0
     },
     {
@@ -2355,7 +2355,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.2666358199093072,
       "current_price": 82.7300033569336,
-      "volume": 5268294.0,
+      "volume": 5327755.0,
       "market_value": 31769956352.0
     },
     {
@@ -2364,7 +2364,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 3.1243223838993033,
       "current_price": 143.25,
-      "volume": 1021928.0,
+      "volume": 1022217.0,
       "market_value": 9937401856.0
     },
     {
@@ -2373,7 +2373,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 9.207825696567967,
       "current_price": 58.59000015258789,
-      "volume": 108843130.0,
+      "volume": 114562397.0,
       "market_value": 311405838336.0
     },
     {
@@ -2382,7 +2382,7 @@
       "sector": "FINANCIAL",
       "change_pct": 5.410367740816599,
       "current_price": 80.2699966430664,
-      "volume": 5591869.0,
+      "volume": 5610088.0,
       "market_value": 136767324160.0
     },
     {
@@ -2391,7 +2391,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.21890943650509995,
       "current_price": 173.97000122070312,
-      "volume": 3643242.0,
+      "volume": 3651399.0,
       "market_value": 97224605696.0
     },
     {
@@ -2400,7 +2400,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 1.6029750528201998,
       "current_price": 79.2300033569336,
-      "volume": 1954007.0,
+      "volume": 1954112.0,
       "market_value": 19838502912.0
     },
     {
@@ -2409,7 +2409,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 0.6515793383122371,
       "current_price": 29.350000381469727,
-      "volume": 7011644.0,
+      "volume": 7012444.0,
       "market_value": 15543834624.0
     },
     {
@@ -2418,7 +2418,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 1.5302434847818054,
       "current_price": 274.0199890136719,
-      "volume": 3617559.0,
+      "volume": 3619402.0,
       "market_value": 72195874816.0
     },
     {
@@ -2427,7 +2427,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.7490698461049785,
       "current_price": 410.2200012207031,
-      "volume": 2332554.0,
+      "volume": 2359445.0,
       "market_value": 142200176640.0
     },
     {
@@ -2436,7 +2436,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.190052490318294,
       "current_price": 27.530000686645508,
-      "volume": 5464107.0,
+      "volume": 5586909.0,
       "market_value": 12100232192.0
     },
     {
@@ -2445,7 +2445,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.11069660101328774,
       "current_price": 27.1299991607666,
-      "volume": 6800795.0,
+      "volume": 6801034.0,
       "market_value": 15690664960.0
     },
     {
@@ -2454,7 +2454,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.4970911578635688,
       "current_price": 268.8900146484375,
-      "volume": 1399389.0,
+      "volume": 1440861.0,
       "market_value": 44313075712.0
     },
     {
@@ -2463,7 +2463,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 1.5046451225447974,
       "current_price": 111.30999755859375,
-      "volume": 2445299.0,
+      "volume": 2445360.0,
       "market_value": 33151879168.0
     },
     {
@@ -2472,7 +2472,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 4.001897906905032,
       "current_price": 219.33999633789062,
-      "volume": 981144.0,
+      "volume": 987747.0,
       "market_value": 20446593024.0
     },
     {
@@ -2481,7 +2481,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.160248281541475,
       "current_price": 308.0,
-      "volume": 2967798.0,
+      "volume": 3092683.0,
       "market_value": 31613659136.0
     },
     {
@@ -2490,7 +2490,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.7005783538577498,
       "current_price": 149.49000549316406,
-      "volume": 1438457.0,
+      "volume": 1438552.0,
       "market_value": 10407302144.0
     },
     {
@@ -2508,7 +2508,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.22879756649100097,
       "current_price": 252.9199981689453,
-      "volume": 8012619.0,
+      "volume": 8015671.0,
       "market_value": 608856899584.0
     },
     {
@@ -2517,7 +2517,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 2.7119819973062884,
       "current_price": 140.50999450683594,
-      "volume": 4846811.0,
+      "volume": 4846959.0,
       "market_value": 84334059520.0
     },
     {
@@ -2526,7 +2526,7 @@
       "sector": "FINANCIAL",
       "change_pct": 3.0444107508488196,
       "current_price": 300.8999938964844,
-      "volume": 9047269.0,
+      "volume": 9122970.0,
       "market_value": 799072911360.0
     },
     {
@@ -2535,7 +2535,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 1.391886553529179,
       "current_price": 32.779998779296875,
-      "volume": 11184814.0,
+      "volume": 11487940.0,
       "market_value": 46797217792.0
     },
     {
@@ -2544,7 +2544,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.240088415086394,
       "current_price": 17.799999237060547,
-      "volume": 15937681.0,
+      "volume": 15969145.0,
       "market_value": 18796439552.0
     },
     {
@@ -2553,7 +2553,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 5.006028486561971,
       "current_price": 330.5799865722656,
-      "volume": 1735382.0,
+      "volume": 1809429.0,
       "market_value": 56165539840.0
     },
     {
@@ -2562,7 +2562,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.08790421987203215,
       "current_price": 102.29000091552734,
-      "volume": 8620539.0,
+      "volume": 8623002.0,
       "market_value": 62772850688.0
     },
     {
@@ -2571,7 +2571,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.7809310918759569,
       "current_price": 24.520000457763672,
-      "volume": 6373737.0,
+      "volume": 6373898.0,
       "market_value": 16293261312.0
     },
     {
@@ -2580,7 +2580,7 @@
       "sector": "ENERGY",
       "change_pct": 2.813715514510685,
       "current_price": 31.790000915527344,
-      "volume": 11210830.0,
+      "volume": 11211380.0,
       "market_value": 70819069952.0
     },
     {
@@ -2589,7 +2589,7 @@
       "sector": "FINANCIAL",
       "change_pct": 4.036293092278666,
       "current_price": 89.44000244140625,
-      "volume": 6683906.0,
+      "volume": 6685375.0,
       "market_value": 82114371584.0
     },
     {
@@ -2598,7 +2598,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.373500191343975,
       "current_price": 151.3000030517578,
-      "volume": 12249944.0,
+      "volume": 12270669.0,
       "market_value": 197138219008.0
     },
     {
@@ -2607,7 +2607,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.8151031248851889,
       "current_price": 23.5,
-      "volume": 18425456.0,
+      "volume": 18437475.0,
       "market_value": 27819980800.0
     },
     {
@@ -2616,7 +2616,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.04454161837643082,
       "current_price": 67.37999725341797,
-      "volume": 7590517.0,
+      "volume": 7692567.0,
       "market_value": 39275503616.0
     },
     {
@@ -2625,7 +2625,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.6044722376576802,
       "current_price": 257.9700012207031,
-      "volume": 1037315.0,
+      "volume": 1037316.0,
       "market_value": 48034205696.0
     },
     {
@@ -2634,7 +2634,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.57677175954689,
       "current_price": 381.8900146484375,
-      "volume": 538115.0,
+      "volume": 547967.0,
       "market_value": 31009468416.0
     },
     {
@@ -2643,7 +2643,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.994806712645803,
       "current_price": 199.64999389648438,
-      "volume": 13571962.0,
+      "volume": 13676163.0,
       "market_value": 249396969472.0
     },
     {
@@ -2652,7 +2652,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 3.5922882066032806,
       "current_price": 35.470001220703125,
-      "volume": 7901432.0,
+      "volume": 7901447.0,
       "market_value": 22239340544.0
     },
     {
@@ -2661,7 +2661,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.9969281122450263,
       "current_price": 134.74000549316406,
-      "volume": 893664.0,
+      "volume": 893718.0,
       "market_value": 16437566464.0
     },
     {
@@ -2670,7 +2670,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -5.491211140465194,
       "current_price": 66.08999633789062,
-      "volume": 16644812.0,
+      "volume": 16729328.0,
       "market_value": 15722825728.0
     },
     {
@@ -2679,7 +2679,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.25670338936427545,
       "current_price": 343.69000244140625,
-      "volume": 977020.0,
+      "volume": 977965.0,
       "market_value": 11757095936.0
     },
     {
@@ -2688,7 +2688,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.45901431277662436,
       "current_price": 1325.0,
-      "volume": 2661874.0,
+      "volume": 2816201.0,
       "market_value": 1180237168640.0
     },
     {
@@ -2697,7 +2697,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 0.8874559938853509,
       "current_price": 492.239990234375,
-      "volume": 2124956.0,
+      "volume": 2127680.0,
       "market_value": 225979400192.0
     },
     {
@@ -2706,7 +2706,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -2.2804007661495986,
       "current_price": 188.1199951171875,
-      "volume": 3913351.0,
+      "volume": 3993322.0,
       "market_value": 44339232768.0
     },
     {
@@ -2715,7 +2715,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.7522110864458573,
       "current_price": 582.6500244140625,
-      "volume": 820185.0,
+      "volume": 833455.0,
       "market_value": 134594863104.0
     },
     {
@@ -2724,7 +2724,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.2934514452825111,
       "current_price": 102.52999877929688,
-      "volume": 1618252.0,
+      "volume": 1618281.0,
       "market_value": 20734152704.0
     },
     {
@@ -2733,7 +2733,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.06032429405884296,
       "current_price": 215.63999938964844,
-      "volume": 2460415.0,
+      "volume": 2461997.0,
       "market_value": 120984379392.0
     },
     {
@@ -2742,7 +2742,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 2.0663013774387085,
       "current_price": 92.37000274658203,
-      "volume": 2618535.0,
+      "volume": 2647703.0,
       "market_value": 9968347136.0
     },
     {
@@ -2751,7 +2751,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 10.941561481127788,
       "current_price": 699.4199829101562,
-      "volume": 4061435.0,
+      "volume": 4099254.0,
       "market_value": 63426838528.0
     },
     {
@@ -2760,7 +2760,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 3.6096232026065738,
       "current_price": 46.5,
-      "volume": 7067654.0,
+      "volume": 7067761.0,
       "market_value": 15030775808.0
     },
     {
@@ -2769,7 +2769,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.5945150503327268,
       "current_price": 187.9600067138672,
-      "volume": 1459815.0,
+      "volume": 1482793.0,
       "market_value": 26959937536.0
     },
     {
@@ -2778,7 +2778,7 @@
       "sector": "ENERGY",
       "change_pct": 3.6802064012607514,
       "current_price": 353.0,
-      "volume": 2106325.0,
+      "volume": 2106955.0,
       "market_value": 96115638272.0
     },
     {
@@ -2787,7 +2787,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.6190495174070954,
       "current_price": 398.2200012207031,
-      "volume": 1648176.0,
+      "volume": 1648585.0,
       "market_value": 102543400960.0
     },
     {
@@ -2796,7 +2796,7 @@
       "sector": "FINANCIAL",
       "change_pct": -0.5272378677167682,
       "current_price": 205.64999389648438,
-      "volume": 2158246.0,
+      "volume": 2158332.0,
       "market_value": 97789517824.0
     },
     {
@@ -2805,7 +2805,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": -0.6895225806713664,
       "current_price": 537.22998046875,
-      "volume": 1559018.0,
+      "volume": 1559053.0,
       "market_value": 38206984192.0
     },
     {
@@ -2814,7 +2814,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 11.0179103578946,
       "current_price": 176.68499755859375,
-      "volume": 30733229.0,
+      "volume": 32305975.0,
       "market_value": 159012601856.0
     },
     {
@@ -2823,7 +2823,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.02593914905147496,
       "current_price": 77.0999984741211,
-      "volume": 2343792.0,
+      "volume": 2343797.0,
       "market_value": 14862497792.0
     },
     {
@@ -2832,7 +2832,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.48705415340885666,
       "current_price": 645.77001953125,
-      "volume": 3278867.0,
+      "volume": 3279436.0,
       "market_value": 562579439616.0
     },
     {
@@ -2841,7 +2841,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.19185707286429607,
       "current_price": 47.0,
-      "volume": 3353971.0,
+      "volume": 3383591.0,
       "market_value": 12646030336.0
     },
     {
@@ -2850,7 +2850,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.2437249733982975,
       "current_price": 279.67999267578125,
-      "volume": 3294637.0,
+      "volume": 3344591.0,
       "market_value": 197393874944.0
     },
     {
@@ -2859,7 +2859,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.5489148591977802,
       "current_price": 1030.8900146484375,
-      "volume": 745789.0,
+      "volume": 745814.0,
       "market_value": 119023124480.0
     },
     {
@@ -2868,7 +2868,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -1.122284375694178,
       "current_price": 93.38999938964844,
-      "volume": 8644179.0,
+      "volume": 8675520.0,
       "market_value": 114533064704.0
     },
     {
@@ -2877,7 +2877,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 2.696056454903956,
       "current_price": 137.88999938964844,
-      "volume": 14193989.0,
+      "volume": 14571015.0,
       "market_value": 339932741632.0
     },
     {
@@ -2886,7 +2886,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 3.819093341899798,
       "current_price": 703.7999877929688,
-      "volume": 16901850.0,
+      "volume": 16946790.0,
       "market_value": 1799082475520.0
     },
     {
@@ -2895,7 +2895,7 @@
       "sector": "FINANCIAL",
       "change_pct": 3.337600672032648,
       "current_price": 88.86000061035156,
-      "volume": 5233035.0,
+      "volume": 5265332.0,
       "market_value": 55843364864.0
     },
     {
@@ -2904,7 +2904,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.14131791156630324,
       "current_price": 1660.550048828125,
-      "volume": 156114.0,
+      "volume": 156440.0,
       "market_value": 33029011456.0
     },
     {
@@ -2913,7 +2913,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 4.729720626158629,
       "current_price": 34.099998474121094,
-      "volume": 5603852.0,
+      "volume": 5604302.0,
       "market_value": 8627658752.0
     },
     {
@@ -2922,7 +2922,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.251263562197803,
       "current_price": 63.599998474121094,
-      "volume": 17752574.0,
+      "volume": 17760309.0,
       "market_value": 34612621312.0
     },
     {
@@ -2931,7 +2931,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.236311393414713,
       "current_price": 859.8099975585938,
-      "volume": 45610765.0,
+      "volume": 48325541.0,
       "market_value": 975827828736.0
     },
     {
@@ -2940,7 +2940,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 4.004357981467739,
       "current_price": 439.20001220703125,
-      "volume": 34985687.0,
+      "volume": 35083352.0,
       "market_value": 3261584637952.0
     },
     {
@@ -2949,7 +2949,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.49454454049420893,
       "current_price": 117.86000061035156,
-      "volume": 1202054.0,
+      "volume": 1202105.0,
       "market_value": 14016289792.0
     },
     {
@@ -2958,7 +2958,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 9.609202121429778,
       "current_price": 242.0500030517578,
-      "volume": 37615253.0,
+      "volume": 37746898.0,
       "market_value": 97938505728.0
     },
     {
@@ -2967,7 +2967,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.04792902895628871,
       "current_price": 62.619998931884766,
-      "volume": 10379728.0,
+      "volume": 10400830.0,
       "market_value": 79266791424.0
     },
     {
@@ -2976,7 +2976,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 11.377340245230075,
       "current_price": 1539.969970703125,
-      "volume": 1231609.0,
+      "volume": 1235131.0,
       "market_value": 75101257728.0
     },
     {
@@ -2985,7 +2985,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.2958517466565184,
       "current_price": 43.810001373291016,
-      "volume": 12750352.0,
+      "volume": 12766728.0,
       "market_value": 85758599168.0
     },
     {
@@ -2994,7 +2994,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.3900772656839868,
       "current_price": 465.82000732421875,
-      "volume": 812764.0,
+      "volume": 831265.0,
       "market_value": 80318586880.0
     },
     {
@@ -3003,7 +3003,7 @@
       "sector": "FINANCIAL",
       "change_pct": 3.991077353152359,
       "current_price": 167.8000030517578,
-      "volume": 6783305.0,
+      "volume": 6936569.0,
       "market_value": 262278758400.0
     },
     {
@@ -3012,7 +3012,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": -1.24520273938391,
       "current_price": 20.6200008392334,
-      "volume": 8564287.0,
+      "volume": 8565122.0,
       "market_value": 6555173376.0
     },
     {
@@ -3021,7 +3021,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 1.9788249966794462,
       "current_price": 552.969970703125,
-      "volume": 839988.0,
+      "volume": 840081.0,
       "market_value": 91424702464.0
     },
     {
@@ -3030,7 +3030,7 @@
       "sector": "FINANCIAL",
       "change_pct": -0.29097270362153205,
       "current_price": 630.510009765625,
-      "volume": 457145.0,
+      "volume": 457743.0,
       "market_value": 45081464832.0
     },
     {
@@ -3039,7 +3039,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.0798941534063429,
       "current_price": 110.44999694824219,
-      "volume": 5376042.0,
+      "volume": 5390285.0,
       "market_value": 61295632384.0
     },
     {
@@ -3048,7 +3048,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.386561612796147,
       "current_price": 190.74000549316406,
-      "volume": 2700767.0,
+      "volume": 2738596.0,
       "market_value": 37279629312.0
     },
     {
@@ -3057,7 +3057,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 1.4765118970553992,
       "current_price": 60.47999954223633,
-      "volume": 41887159.0,
+      "volume": 42052092.0,
       "market_value": 248350588928.0
     },
     {
@@ -3066,7 +3066,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 1.7985596569546538,
       "current_price": 104.70999908447266,
-      "volume": 5733778.0,
+      "volume": 5753312.0,
       "market_value": 108813918208.0
     },
     {
@@ -3084,7 +3084,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 0.48342990822860266,
       "current_price": 29.100000381469727,
-      "volume": 840501.0,
+      "volume": 840504.0,
       "market_value": 15589146624.0
     },
     {
@@ -3093,7 +3093,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.548265139047603,
       "current_price": 81.33000183105469,
-      "volume": 10517115.0,
+      "volume": 10519191.0,
       "market_value": 170573905920.0
     },
     {
@@ -3102,7 +3102,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 1.2503666776939695,
       "current_price": 34.0099983215332,
-      "volume": 33771191.0,
+      "volume": 39372574.0,
       "market_value": 50515349504.0
     },
     {
@@ -3111,7 +3111,7 @@
       "sector": "UTILITIES",
       "change_pct": 2.0383656080805714,
       "current_price": 42.54999923706055,
-      "volume": 4590931.0,
+      "volume": 4689789.0,
       "market_value": 20409901056.0
     },
     {
@@ -3120,8 +3120,8 @@
       "sector": "INDUSTRIALS",
       "change_pct": -2.149877109576755,
       "current_price": 318.6000061035156,
-      "volume": 678569.0,
-      "market_value": 17751738368.0
+      "volume": 678711.0,
+      "market_value": 17745819648.0
     },
     {
       "symbol": "NSC",
@@ -3129,7 +3129,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.576254289188632,
       "current_price": 313.8299865722656,
-      "volume": 534591.0,
+      "volume": 534931.0,
       "market_value": 70491455488.0
     },
     {
@@ -3138,7 +3138,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.200283211377966,
       "current_price": 154.2100067138672,
-      "volume": 947745.0,
+      "volume": 951217.0,
       "market_value": 27930177536.0
     },
     {
@@ -3147,7 +3147,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.43170634953559867,
       "current_price": 546.7100219726562,
-      "volume": 746934.0,
+      "volume": 747162.0,
       "market_value": 77668081664.0
     },
     {
@@ -3156,7 +3156,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 2.070503158972645,
       "current_price": 18.239999771118164,
-      "volume": 12255603.0,
+      "volume": 12340808.0,
       "market_value": 8377184256.0
     },
     {
@@ -3165,7 +3165,7 @@
       "sector": "UTILITIES",
       "change_pct": 2.225431108553933,
       "current_price": 106.11000061035156,
-      "volume": 3513258.0,
+      "volume": 3513563.0,
       "market_value": 22285359104.0
     },
     {
@@ -3174,7 +3174,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 4.132804692638045,
       "current_price": 253.72999572753906,
-      "volume": 2088460.0,
+      "volume": 2093482.0,
       "market_value": 57075085312.0
     },
     {
@@ -3183,7 +3183,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 11.753735915511262,
       "current_price": 137.77000427246094,
-      "volume": 377727057.0,
+      "volume": 382040245.0,
       "market_value": 3306480205824.0
     },
     {
@@ -3192,7 +3192,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 1.9397849991653786,
       "current_price": 5015.56982421875,
-      "volume": 52438.0,
+      "volume": 52955.0,
       "market_value": 13270134784.0
     },
     {
@@ -3201,7 +3201,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.955357322956439,
       "current_price": 272.760009765625,
-      "volume": 5174326.0,
+      "volume": 5186640.0,
       "market_value": 68749975552.0
     },
     {
@@ -3210,7 +3210,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 1.3615712379729161,
       "current_price": 87.0999984741211,
-      "volume": 5968330.0,
+      "volume": 6190614.0,
       "market_value": 69858443264.0
     },
     {
@@ -3219,7 +3219,7 @@
       "sector": "ENERGY",
       "change_pct": 1.8618153145180005,
       "current_price": 49.2400016784668,
-      "volume": 9106698.0,
+      "volume": 9118902.0,
       "market_value": 49234817024.0
     },
     {
@@ -3228,7 +3228,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 1.5414770878213464,
       "current_price": 212.77000427246094,
-      "volume": 2900824.0,
+      "volume": 2915627.0,
       "market_value": 37227249664.0
     },
     {
@@ -3237,7 +3237,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 3.2385140783985356,
       "current_price": 167.67999267578125,
-      "volume": 2640235.0,
+      "volume": 2640290.0,
       "market_value": 34548768768.0
     },
     {
@@ -3246,7 +3246,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 0.7168887490948556,
       "current_price": 85.69999694824219,
-      "volume": 3439415.0,
+      "volume": 3439420.0,
       "market_value": 23383025664.0
     },
     {
@@ -3255,7 +3255,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 9.51276315657488,
       "current_price": 70.80000305175781,
-      "volume": 11856870.0,
+      "volume": 11860210.0,
       "market_value": 27561342976.0
     },
     {
@@ -3264,7 +3264,7 @@
       "sector": "ENERGY",
       "change_pct": 3.5430385028401026,
       "current_price": 88.55000305175781,
-      "volume": 3123909.0,
+      "volume": 3125444.0,
       "market_value": 55826386944.0
     },
     {
@@ -3273,7 +3273,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 6.751471349322441,
       "current_price": 120.01000213623047,
-      "volume": 41223736.0,
+      "volume": 46383549.0,
       "market_value": 376765054976.0
     },
     {
@@ -3282,7 +3282,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.5097670912429312,
       "current_price": 68.30999755859375,
-      "volume": 4320370.0,
+      "volume": 4320542.0,
       "market_value": 26006335488.0
     },
     {
@@ -3291,7 +3291,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.18434310853674254,
       "current_price": 103.26000213623047,
-      "volume": 3235496.0,
+      "volume": 3238036.0,
       "market_value": 54366941184.0
     },
     {
@@ -3300,7 +3300,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": -0.6412145568207189,
       "current_price": 230.8800048828125,
-      "volume": 865984.0,
+      "volume": 866013.0,
       "market_value": 20570175488.0
     },
     {
@@ -3309,7 +3309,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 6.471357621016763,
       "current_price": 194.8000030517578,
-      "volume": 19778062.0,
+      "volume": 19848171.0,
       "market_value": 469370142720.0
     },
     {
@@ -3318,7 +3318,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 2.3546470181194397,
       "current_price": 465.989990234375,
-      "volume": 5859435.0,
+      "volume": 5876205.0,
       "market_value": 382577770496.0
     },
     {
@@ -3327,7 +3327,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.798786843682084,
       "current_price": 928.6900024414062,
-      "volume": 478453.0,
+      "volume": 478546.0,
       "market_value": 117104828416.0
     },
     {
@@ -3336,7 +3336,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.6627453586068339,
       "current_price": 107.83999633789062,
-      "volume": 2730131.0,
+      "volume": 2730964.0,
       "market_value": 38388932608.0
     },
     {
@@ -3345,7 +3345,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.0620524109712033,
       "current_price": 54.2400016784668,
-      "volume": 7609736.0,
+      "volume": 7685307.0,
       "market_value": 45054906368.0
     },
     {
@@ -3354,7 +3354,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.9416496169285409,
       "current_price": 65.38999938964844,
-      "volume": 1958097.0,
+      "volume": 1958104.0,
       "market_value": 10439820288.0
     },
     {
@@ -3363,7 +3363,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.27185532740247437,
       "current_price": 136.47000122070312,
-      "volume": 8173708.0,
+      "volume": 8184877.0,
       "market_value": 185973276672.0
     },
     {
@@ -3372,7 +3372,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 2.0000008975758274,
       "current_price": 26.010000228881836,
-      "volume": 40549615.0,
+      "volume": 42170247.0,
       "market_value": 148253196288.0
     },
     {
@@ -3381,7 +3381,7 @@
       "sector": "UTILITIES",
       "change_pct": 2.1482984018454356,
       "current_price": 14.739999771118164,
-      "volume": 26137312.0,
+      "volume": 26219594.0,
       "market_value": 32463812608.0
     },
     {
@@ -3390,7 +3390,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 1.0219623693502269,
       "current_price": 178.9199981689453,
-      "volume": 6634281.0,
+      "volume": 6634964.0,
       "market_value": 278874652672.0
     },
     {
@@ -3399,7 +3399,7 @@
       "sector": "ENERGY",
       "change_pct": 2.7491730493337867,
       "current_price": 241.44000244140625,
-      "volume": 3297368.0,
+      "volume": 3318247.0,
       "market_value": 94179065856.0
     },
     {
@@ -3408,7 +3408,7 @@
       "sector": "UTILITIES",
       "change_pct": 0.05065652134696263,
       "current_price": 98.76000213623047,
-      "volume": 1818865.0,
+      "volume": 1852268.0,
       "market_value": 11969831936.0
     },
     {
@@ -3417,7 +3417,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.3657817424138163,
       "current_price": 196.00999450683594,
-      "volume": 2537778.0,
+      "volume": 2540453.0,
       "market_value": 77772455936.0
     },
     {
@@ -3426,7 +3426,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 0.6978806862411414,
       "current_price": 113.98999786376953,
-      "volume": 1656647.0,
+      "volume": 1656702.0,
       "market_value": 25180391424.0
     },
     {
@@ -3435,7 +3435,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.1409155979123267,
       "current_price": 32.79999923706055,
-      "volume": 10579729.0,
+      "volume": 10617423.0,
       "market_value": 24690128896.0
     },
     {
@@ -3444,7 +3444,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.4131540300473135,
       "current_price": 94.63999938964844,
-      "volume": 1857150.0,
+      "volume": 1857178.0,
       "market_value": 20099307520.0
     },
     {
@@ -3453,7 +3453,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.5093210377530952,
       "current_price": 171.89999389648438,
-      "volume": 7716165.0,
+      "volume": 8096947.0,
       "market_value": 398426898432.0
     },
     {
@@ -3462,7 +3462,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.1829544344262133,
       "current_price": 225.80999755859375,
-      "volume": 2658349.0,
+      "volume": 2660491.0,
       "market_value": 130360107008.0
     },
     {
@@ -3471,7 +3471,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 2.705708894953331,
       "current_price": 129.05999755859375,
-      "volume": 4508320.0,
+      "volume": 4618777.0,
       "market_value": 125481287680.0
     },
     {
@@ -3480,7 +3480,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.3926183060163573,
       "current_price": 106.55999755859375,
-      "volume": 2302097.0,
+      "volume": 2302115.0,
       "market_value": 36550078464.0
     },
     {
@@ -3489,7 +3489,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 0.10178479446841149,
       "current_price": 196.69000244140625,
-      "volume": 942535.0,
+      "volume": 942601.0,
       "market_value": 21444261888.0
     },
     {
@@ -3498,7 +3498,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.1966057847304898,
       "current_price": 72.7300033569336,
-      "volume": 3018604.0,
+      "volume": 3018866.0,
       "market_value": 36257030144.0
     },
     {
@@ -3507,7 +3507,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.08047896271979027,
       "current_price": 323.29998779296875,
-      "volume": 816620.0,
+      "volume": 816624.0,
       "market_value": 60406489088.0
     },
     {
@@ -3516,7 +3516,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.3836115545886186,
       "current_price": 115.13999938964844,
-      "volume": 2244734.0,
+      "volume": 2343611.0,
       "market_value": 21195749376.0
     },
     {
@@ -3525,7 +3525,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 5.539913214338522,
       "current_price": 116.20999908447266,
-      "volume": 1498418.0,
+      "volume": 1524243.0,
       "market_value": 24292929536.0
     },
     {
@@ -3534,7 +3534,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 6.869783939787914,
       "current_price": 168.00999450683594,
-      "volume": 13563396.0,
+      "volume": 13598354.0,
       "market_value": 179770687488.0
     },
     {
@@ -3543,7 +3543,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 7.673140583599258,
       "current_price": 652.510009765625,
-      "volume": 1706161.0,
+      "volume": 1706414.0,
       "market_value": 98318352384.0
     },
     {
@@ -3552,7 +3552,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 1.0314227877766962,
       "current_price": 271.3299865722656,
-      "volume": 1039863.0,
+      "volume": 1077938.0,
       "market_value": 29851473920.0
     },
     {
@@ -3561,7 +3561,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -1.922473758034189,
       "current_price": 375.989990234375,
-      "volume": 1084312.0,
+      "volume": 1084525.0,
       "market_value": 22221649920.0
     },
     {
@@ -3570,7 +3570,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.7240163269973057,
       "current_price": 149.8699951171875,
-      "volume": 1393007.0,
+      "volume": 1393010.0,
       "market_value": 28644378624.0
     },
     {
@@ -3579,7 +3579,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 2.7493893520971944,
       "current_price": 100.52999877929688,
-      "volume": 3961770.0,
+      "volume": 4092933.0,
       "market_value": 19411712000.0
     },
     {
@@ -3588,7 +3588,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 1.1038278625411528,
       "current_price": 58.619998931884766,
-      "volume": 5627618.0,
+      "volume": 5629911.0,
       "market_value": 55904653312.0
     },
     {
@@ -3597,7 +3597,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.4126021943822011,
       "current_price": 73.01000213623047,
-      "volume": 1792554.0,
+      "volume": 1792952.0,
       "market_value": 13650188288.0
     },
     {
@@ -3606,7 +3606,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.11735234019428678,
       "current_price": 1023.719970703125,
-      "volume": 789483.0,
+      "volume": 789615.0,
       "market_value": 105901637632.0
     },
     {
@@ -3615,7 +3615,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.6574559212392301,
       "current_price": 23.920000076293945,
-      "volume": 13088631.0,
+      "volume": 13110360.0,
       "market_value": 20304429056.0
     },
     {
@@ -3624,7 +3624,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.29390127845256,
       "current_price": 240.8699951171875,
-      "volume": 1731115.0,
+      "volume": 1731208.0,
       "market_value": 73378553856.0
     },
     {
@@ -3633,7 +3633,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.13477890148157817,
       "current_price": 237.10000610351562,
-      "volume": 845132.0,
+      "volume": 845142.0,
       "market_value": 33349791744.0
     },
     {
@@ -3642,7 +3642,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.915722747340216,
       "current_price": 157.58999633789062,
-      "volume": 1641870.0,
+      "volume": 1645195.0,
       "market_value": 17593151488.0
     },
     {
@@ -3651,7 +3651,7 @@
       "sector": "FINANCIAL",
       "change_pct": 12.12074615480278,
       "current_price": 72.43000030517578,
-      "volume": 25025715.0,
+      "volume": 25140861.0,
       "market_value": 65222582272.0
     },
     {
@@ -3660,7 +3660,7 @@
       "sector": "FINANCIAL",
       "change_pct": -2.1262942503026316,
       "current_price": 15.1899995803833,
-      "volume": 40084486.0,
+      "volume": 40134633.0,
       "market_value": 43107647488.0
     },
     {
@@ -3669,7 +3669,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 2.4689125180649736,
       "current_price": 389.7200012207031,
-      "volume": 805950.0,
+      "volume": 805978.0,
       "market_value": 42775150592.0
     },
     {
@@ -3678,7 +3678,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.883977038895053,
       "current_price": 36.52000045776367,
-      "volume": 4403706.0,
+      "volume": 4403776.0,
       "market_value": 17458212864.0
     },
     {
@@ -3687,7 +3687,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 0.015719619009610553,
       "current_price": 445.4200134277344,
-      "volume": 1014145.0,
+      "volume": 1014340.0,
       "market_value": 44112809984.0
     },
     {
@@ -3696,7 +3696,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.11111733653177806,
       "current_price": 198.2100067138672,
-      "volume": 3409759.0,
+      "volume": 3417184.0,
       "market_value": 63039070208.0
     },
     {
@@ -3705,7 +3705,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.29721171395709917,
       "current_price": 307.0799865722656,
-      "volume": 2545896.0,
+      "volume": 2573746.0,
       "market_value": 82134966272.0
     },
     {
@@ -3714,7 +3714,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.01017459559474935,
       "current_price": 196.58999633789062,
-      "volume": 4750798.0,
+      "volume": 4751919.0,
       "market_value": 265286500352.0
     },
     {
@@ -3723,7 +3723,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.285085393319781,
       "current_price": 453.9800109863281,
-      "volume": 2153446.0,
+      "volume": 2174772.0,
       "market_value": 131608805376.0
     },
     {
@@ -3732,7 +3732,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 1.5755572835287717,
       "current_price": 159.24000549316406,
-      "volume": 10620918.0,
+      "volume": 10648426.0,
       "market_value": 126755045376.0
     },
     {
@@ -3741,7 +3741,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 4.934247158048531,
       "current_price": 96.55000305175781,
-      "volume": 102138029.0,
+      "volume": 105669071.0,
       "market_value": 109904306176.0
     },
     {
@@ -3750,7 +3750,7 @@
       "sector": "REAL ESTATE",
       "change_pct": -0.016301026732523035,
       "current_price": 184.0,
-      "volume": 1346273.0,
+      "volume": 1346304.0,
       "market_value": 19214749696.0
     },
     {
@@ -3759,7 +3759,7 @@
       "sector": "ENERGY",
       "change_pct": 3.6038144786237667,
       "current_price": 43.40999984741211,
-      "volume": 10659528.0,
+      "volume": 10665359.0,
       "market_value": 64074444800.0
     },
     {
@@ -3768,7 +3768,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 11.138916063539968,
       "current_price": 630.780029296875,
-      "volume": 5516019.0,
+      "volume": 5540277.0,
       "market_value": 144802562048.0
     },
     {
@@ -3777,7 +3777,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.7575609442031732,
       "current_price": 78.73999786376953,
-      "volume": 4655438.0,
+      "volume": 4935248.0,
       "market_value": 51505377280.0
     },
     {
@@ -3786,7 +3786,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 4.25503302821117,
       "current_price": 79.13999938964844,
-      "volume": 18330040.0,
+      "volume": 18373879.0,
       "market_value": 82140749824.0
     },
     {
@@ -3795,7 +3795,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 2.386156476637671,
       "current_price": 248.44000244140625,
-      "volume": 1403237.0,
+      "volume": 1403834.0,
       "market_value": 35008053248.0
     },
     {
@@ -3804,7 +3804,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": 0.46275197387086786,
       "current_price": 336.5,
-      "volume": 2170863.0,
+      "volume": 2171312.0,
       "market_value": 81294385152.0
     },
     {
@@ -3813,7 +3813,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 1.4397409625374713,
       "current_price": 221.94000244140625,
-      "volume": 1407999.0,
+      "volume": 1408852.0,
       "market_value": 84011876352.0
     },
     {
@@ -3822,7 +3822,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 10.602093677157896,
       "current_price": 8.449999809265137,
-      "volume": 40859069.0,
+      "volume": 40902898.0,
       "market_value": 42623680512.0
     },
     {
@@ -3831,7 +3831,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.29142895701379384,
       "current_price": 78.69000244140625,
-      "volume": 2968031.0,
+      "volume": 2971661.0,
       "market_value": 18480711680.0
     },
     {
@@ -3840,7 +3840,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.43428768058300016,
       "current_price": 123.80000305175781,
-      "volume": 947590.0,
+      "volume": 948057.0,
       "market_value": 13240578048.0
     },
     {
@@ -3858,7 +3858,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.2173250172114367,
       "current_price": 339.239990234375,
-      "volume": 405626.0,
+      "volume": 405683.0,
       "market_value": 17498417152.0
     },
     {
@@ -3867,7 +3867,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.2763042391009717,
       "current_price": 86.62000274658203,
-      "volume": 1149793.0,
+      "volume": 1151231.0,
       "market_value": 14721667072.0
     },
     {
@@ -3876,7 +3876,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.0579668360957308,
       "current_price": 91.69999694824219,
-      "volume": 4847875.0,
+      "volume": 9735745.0,
       "market_value": 106762731520.0
     },
     {
@@ -3885,7 +3885,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.2667975056339184,
       "current_price": 41.119998931884766,
-      "volume": 7096118.0,
+      "volume": 7096382.0,
       "market_value": 20132448256.0
     },
     {
@@ -3894,7 +3894,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.0658100018647174,
       "current_price": 97.66999816894531,
-      "volume": 1840745.0,
+      "volume": 1846609.0,
       "market_value": 14523159552.0
     },
     {
@@ -3903,7 +3903,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 2.1568414231000865,
       "current_price": 102.77999877929688,
-      "volume": 8506185.0,
+      "volume": 8546724.0,
       "market_value": 117179473920.0
     },
     {
@@ -3912,7 +3912,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.687995686584246,
       "current_price": 154.72000122070312,
-      "volume": 2975339.0,
+      "volume": 3279281.0,
       "market_value": 42095915008.0
     },
     {
@@ -3921,7 +3921,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": -2.093792643861808,
       "current_price": 204.80999755859375,
-      "volume": 2136040.0,
+      "volume": 2141497.0,
       "market_value": 29127563264.0
     },
     {
@@ -3930,7 +3930,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -1.0765608092098673,
       "current_price": 247.17999267578125,
-      "volume": 966496.0,
+      "volume": 966502.0,
       "market_value": 24002914304.0
     },
     {
@@ -3939,7 +3939,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.109892620468449,
       "current_price": 290.8800048828125,
-      "volume": 3159623.0,
+      "volume": 3199795.0,
       "market_value": 110735400960.0
     },
     {
@@ -3948,7 +3948,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 10.416664597061027,
       "current_price": 25.440000534057617,
-      "volume": 35603825.0,
+      "volume": 35852245.0,
       "market_value": 16770745344.0
     },
     {
@@ -3957,7 +3957,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.9304000687483884,
       "current_price": 61.81999969482422,
-      "volume": 3577009.0,
+      "volume": 3577246.0,
       "market_value": 19251048448.0
     },
     {
@@ -3966,7 +3966,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 5.142758569370125,
       "current_price": 474.32000732421875,
-      "volume": 1784189.0,
+      "volume": 2054768.0,
       "market_value": 90369818624.0
     },
     {
@@ -3975,7 +3975,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.22465729226762307,
       "current_price": 75.83999633789062,
-      "volume": 3171856.0,
+      "volume": 4505843.0,
       "market_value": 37333811200.0
     },
     {
@@ -3984,7 +3984,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 1.5642164527511375,
       "current_price": 156.47999572753906,
-      "volume": 4957427.0,
+      "volume": 4966377.0,
       "market_value": 165754961920.0
     },
     {
@@ -3993,7 +3993,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.8675366440819468,
       "current_price": 93.81999969482422,
-      "volume": 2612485.0,
+      "volume": 2612539.0,
       "market_value": 20014239744.0
     },
     {
@@ -4002,7 +4002,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 1.939678354297452,
       "current_price": 205.49000549316406,
-      "volume": 3496879.0,
+      "volume": 3501116.0,
       "market_value": 38470500352.0
     },
     {
@@ -4011,7 +4011,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.17644017005178592,
       "current_price": 118.80999755859375,
-      "volume": 1570317.0,
+      "volume": 1570473.0,
       "market_value": 23348123648.0
     },
     {
@@ -4020,7 +4020,7 @@
       "sector": "ENERGY",
       "change_pct": 2.898455568927496,
       "current_price": 298.9200134277344,
-      "volume": 819932.0,
+      "volume": 819997.0,
       "market_value": 64107704320.0
     },
     {
@@ -4029,7 +4029,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.5050239261428351,
       "current_price": 163.19000244140625,
-      "volume": 2562019.0,
+      "volume": 2675114.0,
       "market_value": 73882992640.0
     },
     {
@@ -4038,7 +4038,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 2.5860796525686474,
       "current_price": 209.4499969482422,
-      "volume": 1621638.0,
+      "volume": 1660386.0,
       "market_value": 60048289792.0
     },
     {
@@ -4047,7 +4047,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 2.2292920604365043,
       "current_price": 658.510009765625,
-      "volume": 309463.0,
+      "volume": 309469.0,
       "market_value": 30315440128.0
     },
     {
@@ -4056,7 +4056,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 7.366735801667714,
       "current_price": 255.1999969482422,
-      "volume": 3749406.0,
+      "volume": 3777793.0,
       "market_value": 39843037184.0
     },
     {
@@ -4065,7 +4065,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 3.4299706525587643,
       "current_price": 376.0299987792969,
-      "volume": 25307004.0,
+      "volume": 25799701.0,
       "market_value": 1486355562496.0
     },
     {
@@ -4074,7 +4074,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 6.448069416487309,
       "current_price": 290.8800048828125,
-      "volume": 8073632.0,
+      "volume": 8083652.0,
       "market_value": 265797517312.0
     },
     {
@@ -4083,7 +4083,7 @@
       "sector": "ENERGY",
       "change_pct": 5.413073937054452,
       "current_price": 274.5799865722656,
-      "volume": 787189.0,
+      "volume": 787540.0,
       "market_value": 18939066368.0
     },
     {
@@ -4101,7 +4101,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 1.9471652012665812,
       "current_price": 712.0499877929688,
-      "volume": 2070697.0,
+      "volume": 2072078.0,
       "market_value": 263825817600.0
     },
     {
@@ -4110,7 +4110,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.7295123866613178,
       "current_price": 138.8000030517578,
-      "volume": 7506442.0,
+      "volume": 7753540.0,
       "market_value": 151867064320.0
     },
     {
@@ -4119,7 +4119,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -4.857878948959077,
       "current_price": 210.5399932861328,
-      "volume": 1488937.0,
+      "volume": 1489063.0,
       "market_value": 39707598848.0
     },
     {
@@ -4128,7 +4128,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 3.328513896594651,
       "current_price": 35.70000076293945,
-      "volume": 8477623.0,
+      "volume": 8485476.0,
       "market_value": 18513080320.0
     },
     {
@@ -4137,7 +4137,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.015389514402111887,
       "current_price": 389.79998779296875,
-      "volume": 1813868.0,
+      "volume": 1869618.0,
       "market_value": 85325406208.0
     },
     {
@@ -4146,7 +4146,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.2831391613183194,
       "current_price": 1251.8900146484375,
-      "volume": 261478.0,
+      "volume": 261491.0,
       "market_value": 68340469760.0
     },
     {
@@ -4155,7 +4155,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.4893697144234999,
       "current_price": 377.510009765625,
-      "volume": 2394611.0,
+      "volume": 2394656.0,
       "market_value": 77369303040.0
     },
     {
@@ -4164,7 +4164,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 1.6312162703027946,
       "current_price": 56.3849983215332,
-      "volume": 5582204.0,
+      "volume": 5582944.0,
       "market_value": 12925867008.0
     },
     {
@@ -4173,7 +4173,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.621905559465389,
       "current_price": 41.880001068115234,
-      "volume": 12704810.0,
+      "volume": 12719453.0,
       "market_value": 50192699392.0
     },
     {
@@ -4182,7 +4182,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.0775545351981697,
       "current_price": 177.17999267578125,
-      "volume": 2132791.0,
+      "volume": 2132884.0,
       "market_value": 27415775232.0
     },
     {
@@ -4191,7 +4191,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.7370095636837649,
       "current_price": 400.010009765625,
-      "volume": 774625.0,
+      "volume": 774643.0,
       "market_value": 15904207872.0
     },
     {
@@ -4200,7 +4200,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -1.5948241071030589,
       "current_price": 62.31999969482422,
-      "volume": 3474340.0,
+      "volume": 3475536.0,
       "market_value": 21471121408.0
     },
     {
@@ -4209,7 +4209,7 @@
       "sector": "FINANCIAL",
       "change_pct": 2.1482067728241097,
       "current_price": 51.83000183105469,
-      "volume": 8307966.0,
+      "volume": 8336080.0,
       "market_value": 80761962496.0
     },
     {
@@ -4218,7 +4218,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.0806193419548982,
       "current_price": 58.93000030517578,
-      "volume": 25291232.0,
+      "volume": 26097260.0,
       "market_value": 120329060352.0
     },
     {
@@ -4227,7 +4227,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.3777641242866614,
       "current_price": 37.20000076293945,
-      "volume": 4288194.0,
+      "volume": 4325696.0,
       "market_value": 13503182848.0
     },
     {
@@ -4236,7 +4236,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.2797247378314558,
       "current_price": 620.2100219726562,
-      "volume": 580574.0,
+      "volume": 580584.0,
       "market_value": 26040238080.0
     },
     {
@@ -4245,7 +4245,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.0988209535074795,
       "current_price": 278.7799987792969,
-      "volume": 3774366.0,
+      "volume": 3794683.0,
       "market_value": 165665128448.0
     },
     {
@@ -4254,7 +4254,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.429591358703759,
       "current_price": 105.19999694824219,
-      "volume": 3612985.0,
+      "volume": 3614626.0,
       "market_value": 34178885632.0
     },
     {
@@ -4263,7 +4263,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.3650303532149584,
       "current_price": 109.16000366210938,
-      "volume": 4713587.0,
+      "volume": 4793871.0,
       "market_value": 92946399232.0
     },
     {
@@ -4272,7 +4272,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 3.534033219169482,
       "current_price": 1071.949951171875,
-      "volume": 452599.0,
+      "volume": 452647.0,
       "market_value": 66371481600.0
     },
     {
@@ -4281,7 +4281,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 3.0335217868200233,
       "current_price": 349.1600036621094,
-      "volume": 5723871.0,
+      "volume": 5729338.0,
       "market_value": 312855265280.0
     },
     {
@@ -4299,7 +4299,7 @@
       "sector": "ENERGY",
       "change_pct": 4.201145132090466,
       "current_price": 347.489990234375,
-      "volume": 2310998.0,
+      "volume": 2312599.0,
       "market_value": 96909541376.0
     },
     {
@@ -4308,7 +4308,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.3491618751530319,
       "current_price": 265.4200134277344,
-      "volume": 896560.0,
+      "volume": 896891.0,
       "market_value": 43467571200.0
     },
     {
@@ -4317,7 +4317,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 1.50606031913004,
       "current_price": 89.63999938964844,
-      "volume": 3577614.0,
+      "volume": 3710600.0,
       "market_value": 47403425792.0
     },
     {
@@ -4326,7 +4326,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.471204993645167,
       "current_price": 115.13999938964844,
-      "volume": 1631448.0,
+      "volume": 1714248.0,
       "market_value": 27995348992.0
     },
     {
@@ -4335,7 +4335,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.1594965926710326,
       "current_price": 323.92999267578125,
-      "volume": 654688.0,
+      "volume": 654717.0,
       "market_value": 29056520192.0
     },
     {
@@ -4344,7 +4344,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.9571670316624666,
       "current_price": 204.8800048828125,
-      "volume": 2011667.0,
+      "volume": 2011710.0,
       "market_value": 26283321344.0
     },
     {
@@ -4353,7 +4353,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 1.338071012225853,
       "current_price": 48.470001220703125,
-      "volume": 19951298.0,
+      "volume": 19970142.0,
       "market_value": 200888680448.0
     },
     {
@@ -4362,7 +4362,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 2.2072142009989912,
       "current_price": 528.3499755859375,
-      "volume": 1184993.0,
+      "volume": 1186794.0,
       "market_value": 133956624384.0
     },
     {
@@ -4371,7 +4371,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 5.079223044351157,
       "current_price": 190.3300018310547,
-      "volume": 7092528.0,
+      "volume": 7126585.0,
       "market_value": 73288548352.0
     },
     {
@@ -4380,7 +4380,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 1.6070474402769521,
       "current_price": 19.600000381469727,
-      "volume": 10533470.0,
+      "volume": 12269232.0,
       "market_value": 22470514688.0
     },
     {
@@ -4389,7 +4389,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 1.374569095299836,
       "current_price": 23.600000381469727,
-      "volume": 11079153.0,
+      "volume": 11085329.0,
       "market_value": 25985619968.0
     },
     {
@@ -4398,7 +4398,7 @@
       "sector": "FINANCIAL",
       "change_pct": 1.117057305902962,
       "current_price": 423.6400146484375,
-      "volume": 6029586.0,
+      "volume": 6031086.0,
       "market_value": 789791703040.0
     },
     {
@@ -4407,7 +4407,7 @@
       "sector": "UTILITIES",
       "change_pct": 4.014735208421792,
       "current_price": 135.5,
-      "volume": 5173080.0,
+      "volume": 5174798.0,
       "market_value": 45987979264.0
     },
     {
@@ -4416,7 +4416,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.37873048312292684,
       "current_price": 66.26000213623047,
-      "volume": 6526544.0,
+      "volume": 6526864.0,
       "market_value": 51338153984.0
     },
     {
@@ -4425,7 +4425,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": -0.3986157385706756,
       "current_price": 277.3500061035156,
-      "volume": 1217790.0,
+      "volume": 1219827.0,
       "market_value": 35596324864.0
     },
     {
@@ -4434,7 +4434,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 1.0809206036716847,
       "current_price": 67.33000183105469,
-      "volume": 3708466.0,
+      "volume": 3813454.0,
       "market_value": 44929515520.0
     },
     {
@@ -4443,7 +4443,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.04186849777810527,
       "current_price": 71.68000030517578,
-      "volume": 2266858.0,
+      "volume": 2268265.0,
       "market_value": 26630250496.0
     },
     {
@@ -4452,7 +4452,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.5532644001163292,
       "current_price": 1401.25,
-      "volume": 260842.0,
+      "volume": 260843.0,
       "market_value": 65598324736.0
     },
     {
@@ -4461,7 +4461,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 1.8283966156066922,
       "current_price": 282.9200134277344,
-      "volume": 644741.0,
+      "volume": 644826.0,
       "market_value": 47474651136.0
     },
     {
@@ -4470,7 +4470,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.5777463280943718,
       "current_price": 120.12000274658203,
-      "volume": 22208272.0,
+      "volume": 22255207.0,
       "market_value": 951166631936.0
     },
     {
@@ -4479,7 +4479,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 0.10298232336219881,
       "current_price": 126.37000274658203,
-      "volume": 10044789.0,
+      "volume": 11023615.0,
       "market_value": 215843717120.0
     },
     {
@@ -4488,7 +4488,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.37555035699782685,
       "current_price": 235.1999969482422,
-      "volume": 2645097.0,
+      "volume": 2645555.0,
       "market_value": 93523730432.0
     },
     {
@@ -4497,7 +4497,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.853598859301336,
       "current_price": 484.4200134277344,
-      "volume": 698126.0,
+      "volume": 720351.0,
       "market_value": 47611527168.0
     },
     {
@@ -4506,7 +4506,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.0444328820276712,
       "current_price": 114.16000366210938,
-      "volume": 3251215.0,
+      "volume": 3347950.0,
       "market_value": 37557764096.0
     },
     {
@@ -4515,7 +4515,7 @@
       "sector": "FINANCIAL",
       "change_pct": 3.6503221476992866,
       "current_price": 76.94999694824219,
-      "volume": 20907448.0,
+      "volume": 21532005.0,
       "market_value": 230992379904.0
     },
     {
@@ -4524,7 +4524,7 @@
       "sector": "REAL ESTATE",
       "change_pct": 0.5095565126687849,
       "current_price": 254.4499969482422,
-      "volume": 2785133.0,
+      "volume": 3155974.0,
       "market_value": 186667024384.0
     },
     {
@@ -4533,7 +4533,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -1.7428435734967676,
       "current_price": 374.9100036621094,
-      "volume": 834876.0,
+      "volume": 850188.0,
       "market_value": 26116620288.0
     },
     {
@@ -4542,7 +4542,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 9.266823495552662,
       "current_price": 380.0299987792969,
-      "volume": 8862625.0,
+      "volume": 9493560.0,
       "market_value": 142254063616.0
     },
     {
@@ -4551,7 +4551,7 @@
       "sector": "REAL ESTATE",
       "change_pct": -0.7780161853562918,
       "current_price": 19.1299991607666,
-      "volume": 10515914.0,
+      "volume": 10526975.0,
       "market_value": 13780179968.0
     },
     {
@@ -4560,7 +4560,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -1.0970926859678487,
       "current_price": 180.3000030517578,
-      "volume": 1351648.0,
+      "volume": 1381730.0,
       "market_value": 21107218432.0
     },
     {
@@ -4569,7 +4569,7 @@
       "sector": "ENERGY",
       "change_pct": 2.281976199395104,
       "current_price": 70.37000274658203,
-      "volume": 9371801.0,
+      "volume": 9376025.0,
       "market_value": 87976755200.0
     },
     {
@@ -4578,7 +4578,7 @@
       "sector": "FINANCIAL",
       "change_pct": 0.05848310147112573,
       "current_price": 342.20001220703125,
-      "volume": 864544.0,
+      "volume": 864548.0,
       "market_value": 31556395008.0
     },
     {
@@ -4587,7 +4587,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 1.3598702312833069,
       "current_price": 162.49000549316406,
-      "volume": 3027594.0,
+      "volume": 3028504.0,
       "market_value": 38672621568.0
     },
     {
@@ -4596,7 +4596,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 3.450444197721308,
       "current_price": 82.1500015258789,
-      "volume": 1277470.0,
+      "volume": 1279333.0,
       "market_value": 8424614912.0
     },
     {
@@ -4605,7 +4605,7 @@
       "sector": "UTILITIES",
       "change_pct": 1.1212524701036146,
       "current_price": 77.55999755859375,
-      "volume": 5644642.0,
+      "volume": 5649342.0,
       "market_value": 49783779328.0
     },
     {
@@ -4614,7 +4614,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": 4.295628909077265,
       "current_price": 94.69000244140625,
-      "volume": 3426084.0,
+      "volume": 3426149.0,
       "market_value": 21715693568.0
     },
     {
@@ -4623,7 +4623,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.6424709267778838,
       "current_price": 163.92999267578125,
-      "volume": 2151033.0,
+      "volume": 2196922.0,
       "market_value": 43975639040.0
     },
     {
@@ -4632,7 +4632,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 4.033477877186811,
       "current_price": 323.17999267578125,
-      "volume": 567709.0,
+      "volume": 567725.0,
       "market_value": 15217723392.0
     },
     {
@@ -4650,7 +4650,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 3.050928529349092,
       "current_price": 78.69999694824219,
-      "volume": 5350499.0,
+      "volume": 5473457.0,
       "market_value": 31977080832.0
     }
   ]
