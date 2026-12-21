@@ -1,62 +1,62 @@
 {
-  "generated_at": "2026-12-21T22:14:25.634102Z",
+  "generated_at": "2026-12-21T23:47:02.083270Z",
   "trading_date": "2026-12-21",
   "commodities": [
     {
       "label": "Silver",
       "symbol": "SI=F",
       "unit": "/oz",
-      "price": 42.28499984741211,
-      "change_pct": -1.0784600959144828
+      "price": 42.40999984741211,
+      "change_pct": -0.7860350626253447
     },
     {
       "label": "Gold",
       "symbol": "GC=F",
       "unit": "/oz",
-      "price": 3634.60009765625,
-      "change_pct": -1.1772969857039095
+      "price": 3640.699951171875,
+      "change_pct": -1.0114454487510454
     },
     {
       "label": "Platinum",
       "symbol": "PL=F",
       "unit": "/oz",
-      "price": 1316.699951171875,
-      "change_pct": -0.3330576410094164
+      "price": 1320.0,
+      "change_pct": -0.08326210023958527
     },
     {
       "label": "Copper",
       "symbol": "HG=F",
       "unit": "\u00a2/lb",
-      "price": 5.498499870300293,
-      "change_pct": 2.1456432381026116
+      "price": 5.491000175476074,
+      "change_pct": 2.0063213921483887
     },
     {
       "label": "Brent Crude",
       "symbol": "BZ=F",
       "unit": "/bbl",
-      "price": 88.7300033569336,
-      "change_pct": -1.4330074808241746
+      "price": 88.70999908447266,
+      "change_pct": -1.455229512824748
     },
     {
       "label": "WTI Crude",
       "symbol": "CL=F",
       "unit": "/bbl",
-      "price": 81.80999755859375,
-      "change_pct": 0.6892277644230769
+      "price": 81.79000091552734,
+      "change_pct": 0.6646165114182693
     },
     {
       "label": "Natural Gas",
       "symbol": "NG=F",
       "unit": "/MMBtu",
-      "price": 3.4839999675750732,
-      "change_pct": -2.4362959728559357
+      "price": 3.492000102996826,
+      "change_pct": -2.212265303588096
     },
     {
       "label": "Heating Oil",
       "symbol": "HO=F",
       "unit": "/gal",
-      "price": 3.3763999938964844,
-      "change_pct": 1.3447005573238322
+      "price": 3.3712000846862793,
+      "change_pct": 1.1886221179250256
     },
     {
       "label": "Corn",
@@ -125,15 +125,15 @@
       "label": "Bitcoin",
       "symbol": "BTC-USD",
       "unit": "",
-      "price": 44934.1484375,
-      "change_pct": -3.172368396686201
+      "price": 44983.5703125,
+      "change_pct": -3.0658702594776774
     },
     {
       "label": "Ethereum",
       "symbol": "ETH-USD",
       "unit": "",
-      "price": 1476.8599853515625,
-      "change_pct": -4.109806078638532
+      "price": 1483.7900390625,
+      "change_pct": -3.6598486007337736
     }
   ],
   "companies": [
