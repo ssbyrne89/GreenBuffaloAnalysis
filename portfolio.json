@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T21:51:45.023992Z",
+  "generated_at": "2026-12-24T00:07:54.320807Z",
   "ytd_start": "2026-01-01",
   "platforms": [
     "Acorns",
@@ -12,10 +12,10 @@
       "ticker": "SI=F",
       "name": "Silver (spot, COMEX continuous)",
       "asset_class": "Commodity",
-      "current_price": 42.215,
+      "current_price": 42.145,
       "ytd_open_price": 71.375,
-      "ytd_change_dollar": -29.16,
-      "ytd_change_pct": -40.85,
+      "ytd_change_dollar": -29.23,
+      "ytd_change_pct": -40.95,
       "ytd_dividend_per_share": 0.0,
       "payout_schedule": null,
       "last_dividend_amount": null,
@@ -26,29 +26,29 @@
       "ticker": "BTC-USD",
       "name": "Bitcoin",
       "asset_class": "Crypto",
-      "current_price": 46912.4219,
+      "current_price": 47043.4102,
       "ytd_open_price": 87508.0469,
-      "ytd_change_dollar": -40595.625,
-      "ytd_change_pct": -46.39,
+      "ytd_change_dollar": -40464.6367,
+      "ytd_change_pct": -46.24,
       "ytd_dividend_per_share": 0.0,
       "payout_schedule": null,
       "last_dividend_amount": null,
       "last_dividend_date": null,
-      "as_of": "2026-12-23"
+      "as_of": "2026-12-24"
     },
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
       "asset_class": "Crypto",
-      "current_price": 1516.23,
+      "current_price": 1527.22,
       "ytd_open_price": 2966.9973,
-      "ytd_change_dollar": -1450.7673,
-      "ytd_change_pct": -48.9,
+      "ytd_change_dollar": -1439.7773,
+      "ytd_change_pct": -48.53,
       "ytd_dividend_per_share": 0.0,
       "payout_schedule": null,
       "last_dividend_amount": null,
       "last_dividend_date": null,
-      "as_of": "2026-12-23"
+      "as_of": "2026-12-24"
     },
     {
       "ticker": "VEIPX",
