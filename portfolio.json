@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T21:52:48.318939Z",
+  "generated_at": "2026-12-25T00:01:26.178754Z",
   "ytd_start": "2026-01-01",
   "platforms": [
     "Acorns",
@@ -26,29 +26,29 @@
       "ticker": "BTC-USD",
       "name": "Bitcoin",
       "asset_class": "Crypto",
-      "current_price": 48506.5391,
+      "current_price": 49137.4805,
       "ytd_open_price": 87508.0469,
-      "ytd_change_dollar": -39001.5078,
-      "ytd_change_pct": -44.57,
+      "ytd_change_dollar": -38370.5664,
+      "ytd_change_pct": -43.85,
       "ytd_dividend_per_share": 0.0,
       "payout_schedule": null,
       "last_dividend_amount": null,
       "last_dividend_date": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     {
       "ticker": "ETH-USD",
       "name": "Ethereum",
       "asset_class": "Crypto",
-      "current_price": 1547.11,
+      "current_price": 1558.13,
       "ytd_open_price": 2966.9973,
-      "ytd_change_dollar": -1419.8873,
-      "ytd_change_pct": -47.86,
+      "ytd_change_dollar": -1408.8673,
+      "ytd_change_pct": -47.48,
       "ytd_dividend_per_share": 0.0,
       "payout_schedule": null,
       "last_dividend_amount": null,
       "last_dividend_date": null,
-      "as_of": "2026-12-24"
+      "as_of": "2026-12-25"
     },
     {
       "ticker": "VEIPX",
