@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:02:49.631357Z",
+  "generated_at": "2026-12-31T22:48:52.015551Z",
   "trading_date": "2026-12-31",
   "commodities": [
     {
@@ -20,15 +20,15 @@
       "label": "Bitcoin",
       "symbol": "BTC-USD",
       "unit": "",
-      "price": 49187.05078125,
-      "change_pct": -1.5041637398722485
+      "price": 49600.0,
+      "change_pct": -0.6772432803668283
     },
     {
       "label": "Ethereum",
       "symbol": "ETH-USD",
       "unit": "",
-      "price": 1585.1099853515625,
-      "change_pct": -0.5924466856164273
+      "price": 1607.510009765625,
+      "change_pct": 0.8123338291505297
     }
   ],
   "companies": [
@@ -36,559 +36,559 @@
       "symbol": "MMM",
       "company": "3M",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.4965014262805512,
-      "current_price": 185.6199951171875,
-      "volume": 979257.0,
-      "market_value": 95915343872.0
+      "change_pct": -1.4593504374715172,
+      "current_price": 185.69000244140625,
+      "volume": 1689779.0,
+      "market_value": 95951511552.0
     },
     {
       "symbol": "AOS",
       "company": "A. O. Smith",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.5632725946739496,
-      "current_price": 59.81999969482422,
-      "volume": 717490.0,
-      "market_value": 8035558400.0
+      "change_pct": -1.4645374081690263,
+      "current_price": 59.880001068115234,
+      "volume": 978604.0,
+      "market_value": 8043618304.0
     },
     {
       "symbol": "ABT",
       "company": "Abbott Laboratories",
       "sector": "HEALTHCARE",
-      "change_pct": -1.202444308981161,
-      "current_price": 110.0999984741211,
-      "volume": 3800715.0,
-      "market_value": 190686773248.0
+      "change_pct": -1.2832019686356857,
+      "current_price": 110.01000213623047,
+      "volume": 6614704.0,
+      "market_value": 190530895872.0
     },
     {
       "symbol": "ABBV",
       "company": "AbbVie",
       "sector": "HEALTHCARE",
-      "change_pct": -0.4794664006668946,
-      "current_price": 290.5899963378906,
-      "volume": 1418783.0,
-      "market_value": 513651605504.0
+      "change_pct": -0.4143948407638519,
+      "current_price": 290.7799987792969,
+      "volume": 3660957.0,
+      "market_value": 513987444736.0
     },
     {
       "symbol": "ACN",
       "company": "Accenture",
       "sector": "TECHNOLOGY",
-      "change_pct": 1.1243269636824325,
-      "current_price": 233.85000610351562,
-      "volume": 1904564.0,
-      "market_value": 137922232320.0
+      "change_pct": 1.2064835831925675,
+      "current_price": 234.0399932861328,
+      "volume": 2808133.0,
+      "market_value": 138034282496.0
     },
     {
       "symbol": "ADBE",
       "company": "Adobe Inc.",
       "sector": "TECHNOLOGY",
-      "change_pct": 0.17345067404770945,
-      "current_price": 202.13999938964844,
-      "volume": 2556863.0,
-      "market_value": 78672887808.0
+      "change_pct": 0.20318334692047924,
+      "current_price": 202.1999969482422,
+      "volume": 3459104.0,
+      "market_value": 78696235008.0
     },
     {
       "symbol": "AMD",
       "company": "Advanced Micro Devices",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.574882545544769,
-      "current_price": 465.6000061035156,
-      "volume": 11961345.0,
-      "market_value": 770565406720.0
+      "change_pct": -1.4121113726156065,
+      "current_price": 466.3699951171875,
+      "volume": 15737914.0,
+      "market_value": 771872915456.0
     },
     {
       "symbol": "AFL",
       "company": "Aflac",
       "sector": "FINANCIAL",
-      "change_pct": -0.1199549230971276,
-      "current_price": 116.56999969482422,
-      "volume": 944664.0,
-      "market_value": 57656344576.0
+      "change_pct": -0.017133615991148307,
+      "current_price": 116.69000244140625,
+      "volume": 1470646.0,
+      "market_value": 57715699712.0
     },
     {
       "symbol": "A",
       "company": "Agilent Technologies",
       "sector": "HEALTHCARE",
-      "change_pct": -0.8437227124878287,
-      "current_price": 182.16000366210938,
-      "volume": 504623.0,
-      "market_value": 51341688832.0
+      "change_pct": -0.7402975127369064,
+      "current_price": 182.35000610351562,
+      "volume": 822591.0,
+      "market_value": 51395239936.0
     },
     {
       "symbol": "APD",
       "company": "Air Products",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.7047600208599327,
-      "current_price": 288.5849914550781,
-      "volume": 268373.0,
-      "market_value": 64266203136.0
+      "change_pct": -1.536159209060537,
+      "current_price": 289.0799865722656,
+      "volume": 529920.0,
+      "market_value": 64376434688.0
     },
     {
       "symbol": "ABNB",
       "company": "Airbnb",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -2.025209288757058,
-      "current_price": 178.02999877929688,
-      "volume": 1308701.0,
-      "market_value": 106249953280.0
+      "change_pct": -1.9866823383238947,
+      "current_price": 178.10000610351562,
+      "volume": 2024284.0,
+      "market_value": 106279788544.0
     },
     {
       "symbol": "AKAM",
       "company": "Akamai Technologies",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.2103388523873484,
-      "current_price": 122.55000305175781,
-      "volume": 2515449.0,
-      "market_value": 17675284480.0
+      "change_pct": -2.1544820897040737,
+      "current_price": 122.62000274658203,
+      "volume": 2927707.0,
+      "market_value": 17685381120.0
     },
     {
       "symbol": "ALB",
       "company": "Albemarle Corporation",
       "sector": "BASIC MATERIALS",
-      "change_pct": 1.8665166615394884,
-      "current_price": 81.04499816894531,
-      "volume": 1418698.0,
-      "market_value": 9564107776.0
+      "change_pct": 1.9607908947450385,
+      "current_price": 81.12000274658203,
+      "volume": 1852502.0,
+      "market_value": 9572959232.0
     },
     {
       "symbol": "ALGN",
       "company": "Align Technology",
       "sector": "HEALTHCARE",
-      "change_pct": -0.4398861035070497,
-      "current_price": 142.58999633789062,
-      "volume": 242648.0,
-      "market_value": 10050749440.0
+      "change_pct": -0.41195107726708935,
+      "current_price": 142.6300048828125,
+      "volume": 354534.0,
+      "market_value": 10053569536.0
     },
     {
       "symbol": "ALLE",
       "company": "Allegion",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.3156418816875877,
-      "current_price": 180.02000427246094,
-      "volume": 440451.0,
-      "market_value": 15177858048.0
+      "change_pct": -1.2169725046522075,
+      "current_price": 180.1999969482422,
+      "volume": 732639.0,
+      "market_value": 15194721280.0
     },
     {
       "symbol": "LNT",
       "company": "Alliant Energy",
       "sector": "UTILITIES",
-      "change_pct": -0.8828174810571474,
-      "current_price": 69.61000061035156,
-      "volume": 1304348.0,
-      "market_value": 18055460864.0
+      "change_pct": -0.8258604632366513,
+      "current_price": 69.6500015258789,
+      "volume": 1804828.0,
+      "market_value": 18064539648.0
     },
     {
       "symbol": "ALL",
       "company": "Allstate",
       "sector": "FINANCIAL",
-      "change_pct": -0.4480190803801801,
-      "current_price": 262.20001220703125,
-      "volume": 389530.0,
-      "market_value": 64881262592.0
+      "change_pct": -0.48978985534450403,
+      "current_price": 262.0899963378906,
+      "volume": 699992.0,
+      "market_value": 64854040576.0
     },
     {
       "symbol": "GOOGL",
       "company": "Alphabet Inc. (Class A)",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -0.40062911332717466,
-      "current_price": 280.9200134277344,
-      "volume": 13304948.0,
-      "market_value": 3453814833152.0
+      "change_pct": -0.28363333720686407,
+      "current_price": 281.25,
+      "volume": 20620335.0,
+      "market_value": 3457687486464.0
     },
     {
       "symbol": "GOOG",
       "company": "Alphabet Inc. (Class C)",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -0.30892482628254064,
-      "current_price": 277.5299987792969,
-      "volume": 9349621.0,
-      "market_value": 3411953582080.0
+      "change_pct": -0.2550457758166705,
+      "current_price": 277.67999267578125,
+      "volume": 14956068.0,
+      "market_value": 3413797765120.0
     },
     {
       "symbol": "MO",
       "company": "Altria",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.9966402422604258,
-      "current_price": 76.48999786376953,
-      "volume": 3337585.0,
-      "market_value": 127236284416.0
+      "change_pct": -0.8413169918540466,
+      "current_price": 76.61000061035156,
+      "volume": 5006813.0,
+      "market_value": 127435907072.0
     },
     {
       "symbol": "AMZN",
       "company": "Amazon",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.7467623626560217,
-      "current_price": 269.80999755859375,
-      "volume": 15886129.0,
-      "market_value": 2917492588544.0
+      "change_pct": -0.6695141806713845,
+      "current_price": 270.0199890136719,
+      "volume": 24728419.0,
+      "market_value": 2919763279872.0
     },
     {
       "symbol": "AMCR",
       "company": "Amcor",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.583989288870003,
-      "current_price": 40.07500076293945,
-      "volume": 1764959.0,
-      "market_value": 18508466176.0
+      "change_pct": -1.5226000196355727,
+      "current_price": 40.099998474121094,
+      "volume": 2594041.0,
+      "market_value": 18520010752.0
     },
     {
       "symbol": "AEE",
       "company": "Ameren",
       "sector": "UTILITIES",
-      "change_pct": -0.7500672049420448,
-      "current_price": 107.18000030517578,
-      "volume": 604833.0,
-      "market_value": 29682161664.0
+      "change_pct": -0.6296882291206344,
+      "current_price": 107.30999755859375,
+      "volume": 1072350.0,
+      "market_value": 29718163456.0
     },
     {
       "symbol": "AEP",
       "company": "American Electric Power",
       "sector": "UTILITIES",
-      "change_pct": -0.9290434538194328,
-      "current_price": 123.69999694824219,
-      "volume": 1515963.0,
-      "market_value": 67357904896.0
+      "change_pct": -0.8729809081826875,
+      "current_price": 123.7699966430664,
+      "volume": 2350792.0,
+      "market_value": 67396022272.0
     },
     {
       "symbol": "AXP",
       "company": "American Express",
       "sector": "FINANCIAL",
-      "change_pct": -0.8723935622659517,
-      "current_price": 298.8399963378906,
-      "volume": 1142981.0,
-      "market_value": 200387756032.0
+      "change_pct": -0.8889749112447359,
+      "current_price": 298.7900085449219,
+      "volume": 1775678.0,
+      "market_value": 200354234368.0
     },
     {
       "symbol": "AIG",
       "company": "American International Group",
       "sector": "FINANCIAL",
-      "change_pct": -0.6081009382013127,
-      "current_price": 76.81999969482422,
-      "volume": 1067307.0,
-      "market_value": 39826472960.0
+      "change_pct": -0.4657790219785589,
+      "current_price": 76.93000030517578,
+      "volume": 1846175.0,
+      "market_value": 39883501568.0
     },
     {
       "symbol": "AMT",
       "company": "American Tower",
       "sector": "REAL ESTATE",
-      "change_pct": -0.559052081437391,
-      "current_price": 195.66000366210938,
-      "volume": 805570.0,
-      "market_value": 90739982336.0
+      "change_pct": -0.4675737927576276,
+      "current_price": 195.83999633789062,
+      "volume": 1486560.0,
+      "market_value": 90823450624.0
     },
     {
       "symbol": "AWK",
       "company": "American Water Works",
       "sector": "UTILITIES",
-      "change_pct": -0.493258786548462,
-      "current_price": 151.3000030517578,
-      "volume": 756858.0,
-      "market_value": 30124535808.0
+      "change_pct": -0.5195715416414403,
+      "current_price": 151.25999450683594,
+      "volume": 1238455.0,
+      "market_value": 30116569088.0
     },
     {
       "symbol": "AMP",
       "company": "Ameriprise Financial",
       "sector": "FINANCIAL",
-      "change_pct": -0.8579212313896042,
-      "current_price": 469.7550048828125,
-      "volume": 205289.0,
-      "market_value": 40780595200.0
+      "change_pct": -0.6901396059057586,
+      "current_price": 470.54998779296875,
+      "volume": 332588.0,
+      "market_value": 40849608704.0
     },
     {
       "symbol": "AME",
       "company": "Ametek",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.6178384130091685,
-      "current_price": 234.72999572753906,
-      "volume": 497062.0,
-      "market_value": 53827813376.0
+      "change_pct": -1.4208472449312284,
+      "current_price": 235.1999969482422,
+      "volume": 879481.0,
+      "market_value": 53935591424.0
     },
     {
       "symbol": "AMGN",
       "company": "Amgen",
       "sector": "HEALTHCARE",
-      "change_pct": -0.5603891670312849,
-      "current_price": 470.239990234375,
-      "volume": 746699.0,
-      "market_value": 254358208512.0
+      "change_pct": -0.5413580318618245,
+      "current_price": 470.3299865722656,
+      "volume": 1688930.0,
+      "market_value": 254406885376.0
     },
     {
       "symbol": "APH",
       "company": "Amphenol",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.2250847034515675,
-      "current_price": 76.0199966430664,
-      "volume": 5066764.0,
-      "market_value": 187750285312.0
+      "change_pct": -2.1993557356561495,
+      "current_price": 76.04000091552734,
+      "volume": 7794000.0,
+      "market_value": 187762638848.0
     },
     {
       "symbol": "ADI",
       "company": "Analog Devices",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.2155904750313775,
-      "current_price": 350.25,
-      "volume": 1089683.0,
-      "market_value": 169057419264.0
+      "change_pct": -1.1394428510661958,
+      "current_price": 350.5199890136719,
+      "volume": 2121897.0,
+      "market_value": 169187737600.0
     },
     {
       "symbol": "AON",
       "company": "Aon plc",
       "sector": "FINANCIAL",
-      "change_pct": -0.3651434377701248,
-      "current_price": 324.7099914550781,
-      "volume": 345683.0,
-      "market_value": 68889559040.0
+      "change_pct": -0.3467336311676715,
+      "current_price": 324.7699890136719,
+      "volume": 548994.0,
+      "market_value": 68902289408.0
     },
     {
       "symbol": "APA",
       "company": "APA Corporation",
       "sector": "ENERGY",
-      "change_pct": -0.7683395231495277,
-      "current_price": 42.619998931884766,
-      "volume": 2465621.0,
-      "market_value": 14309920768.0
+      "change_pct": -0.7217726840147312,
+      "current_price": 42.63999938964844,
+      "volume": 4842923.0,
+      "market_value": 14316635136.0
     },
     {
       "symbol": "APO",
       "company": "Apollo Global Management",
       "sector": "FINANCIAL",
-      "change_pct": -1.2747519176757978,
-      "current_price": 112.68499755859375,
-      "volume": 1362882.0,
-      "market_value": 66532892672.0
+      "change_pct": -1.2178021702131698,
+      "current_price": 112.75,
+      "volume": 2057187.0,
+      "market_value": 66571272192.0
     },
     {
       "symbol": "AAPL",
       "company": "Apple Inc.",
       "sector": "TECHNOLOGY",
-      "change_pct": -0.8588779732264318,
-      "current_price": 337.05999755859375,
-      "volume": 15780993.0,
-      "market_value": 4898362490880.0
+      "change_pct": -0.7794647709947475,
+      "current_price": 337.3299865722656,
+      "volume": 26226685.0,
+      "market_value": 4902140510208.0
     },
     {
       "symbol": "AMAT",
       "company": "Applied Materials",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.7105797763211354,
-      "current_price": 286.1499938964844,
-      "volume": 3418625.0,
-      "market_value": 225271971840.0
+      "change_pct": -1.679667010071964,
+      "current_price": 286.239990234375,
+      "volume": 5403939.0,
+      "market_value": 225307377664.0
     },
     {
       "symbol": "APP",
       "company": "AppLovin",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -0.35950019069633626,
-      "current_price": 493.3599853515625,
-      "volume": 2177011.0,
-      "market_value": 163461054464.0
+      "change_pct": -0.38373477356936453,
+      "current_price": 493.239990234375,
+      "volume": 2893374.0,
+      "market_value": 163421306880.0
     },
     {
       "symbol": "APTV",
       "company": "Aptiv",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.5016337330787843,
-      "current_price": 36.47610092163086,
-      "volume": 1866235.0,
-      "market_value": 7383636992.0
+      "change_pct": -0.3273293300169955,
+      "current_price": 36.540000915527344,
+      "volume": 2459188.0,
+      "market_value": 7396795392.0
     },
     {
       "symbol": "ACGL",
       "company": "Arch Capital Group",
       "sector": "FINANCIAL",
-      "change_pct": -0.31893478995016966,
-      "current_price": 103.13999938964844,
-      "volume": 596842.0,
-      "market_value": 33571428352.0
+      "change_pct": -0.2996013868140587,
+      "current_price": 103.16000366210938,
+      "volume": 1027306.0,
+      "market_value": 33581195264.0
     },
     {
       "symbol": "ADM",
       "company": "Archer Daniels Midland",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": 1.314090004343047,
-      "current_price": 62.834999084472656,
-      "volume": 2260357.0,
-      "market_value": 29904381952.0
+      "change_pct": 1.3382747665773722,
+      "current_price": 62.849998474121094,
+      "volume": 3410895.0,
+      "market_value": 29911521280.0
     },
     {
       "symbol": "ARES",
       "company": "Ares Management",
       "sector": "FINANCIAL",
-      "change_pct": -0.962298565709822,
-      "current_price": 126.07499694824219,
-      "volume": 683593.0,
-      "market_value": 41851379712.0
+      "change_pct": -0.8169684922195161,
+      "current_price": 126.26000213623047,
+      "volume": 1029865.0,
+      "market_value": 41912795136.0
     },
     {
       "symbol": "ANET",
       "company": "Arista Networks",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.3430850059896176,
-      "current_price": 227.77499389648438,
-      "volume": 3287817.0,
-      "market_value": 287853576192.0
+      "change_pct": -2.238038543030353,
+      "current_price": 228.02000427246094,
+      "volume": 4637512.0,
+      "market_value": 288081018880.0
     },
     {
       "symbol": "AJG",
       "company": "Arthur J. Gallagher & Co.",
       "sector": "FINANCIAL",
-      "change_pct": -0.6967901695863759,
-      "current_price": 282.8949890136719,
-      "volume": 326489.0,
-      "market_value": 72538521600.0
+      "change_pct": -0.733640937260711,
+      "current_price": 282.7900085449219,
+      "volume": 1045119.0,
+      "market_value": 72511602688.0
     },
     {
       "symbol": "AIZ",
       "company": "Assurant",
       "sector": "FINANCIAL",
-      "change_pct": -0.7815514147362984,
-      "current_price": 303.4100036621094,
-      "volume": 123378.0,
-      "market_value": 14887373824.0
+      "change_pct": -0.7488483056755711,
+      "current_price": 303.510009765625,
+      "volume": 196564.0,
+      "market_value": 14892280832.0
     },
     {
       "symbol": "T",
       "company": "AT&T",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": 0.10326942100109887,
-      "current_price": 24.235000610351562,
-      "volume": 14922595.0,
-      "market_value": 163258449920.0
+      "change_pct": 0.24783715638179493,
+      "current_price": 24.270000457763672,
+      "volume": 25285149.0,
+      "market_value": 163494215680.0
     },
     {
       "symbol": "ATO",
       "company": "Atmos Energy",
       "sector": "UTILITIES",
-      "change_pct": -0.6683716680504157,
-      "current_price": 163.47999572753906,
-      "volume": 299229.0,
-      "market_value": 27826042880.0
+      "change_pct": -0.5954524952217777,
+      "current_price": 163.60000610351562,
+      "volume": 544949.0,
+      "market_value": 27846469632.0
     },
     {
       "symbol": "ADSK",
       "company": "Autodesk",
       "sector": "TECHNOLOGY",
-      "change_pct": 1.0407511793288475,
-      "current_price": 218.44000244140625,
-      "volume": 807062.0,
-      "market_value": 45435518976.0
+      "change_pct": 1.0453741992294308,
+      "current_price": 218.4499969482422,
+      "volume": 1262062.0,
+      "market_value": 45437599744.0
     },
     {
       "symbol": "ADP",
       "company": "Automatic Data Processing",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.1974762796101466,
-      "current_price": 317.6600036621094,
-      "volume": 796778.0,
-      "market_value": 125399277568.0
+      "change_pct": -1.1663711505385734,
+      "current_price": 317.760009765625,
+      "volume": 2219635.0,
+      "market_value": 125438754816.0
     },
     {
       "symbol": "AZO",
       "company": "AutoZone",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.8171711822897615,
-      "current_price": 3025.830078125,
-      "volume": 67242.0,
-      "market_value": 48085073920.0
+      "change_pct": -0.9243582281662813,
+      "current_price": 3022.56005859375,
+      "volume": 93110.0,
+      "market_value": 48033107968.0
     },
     {
       "symbol": "AVY",
       "company": "Avery Dennison",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.176679460330288,
-      "current_price": 173.00999450683594,
-      "volume": 193042.0,
-      "market_value": 13064233984.0
+      "change_pct": -1.0224530016765754,
+      "current_price": 173.27999877929688,
+      "volume": 339539.0,
+      "market_value": 13084621824.0
     },
     {
       "symbol": "AXON",
       "company": "Axon Enterprise",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.362261821456734,
-      "current_price": 422.8299865722656,
-      "volume": 624137.0,
-      "market_value": 34429751296.0
+      "change_pct": -2.3045330999379163,
+      "current_price": 423.0799865722656,
+      "volume": 780186.0,
+      "market_value": 34452549632.0
     },
     {
       "symbol": "BKR",
       "company": "Baker Hughes",
       "sector": "ENERGY",
-      "change_pct": -1.5747286445277078,
-      "current_price": 47.814998626708984,
-      "volume": 3001709.0,
-      "market_value": 47484047360.0
+      "change_pct": -1.5438451455976763,
+      "current_price": 47.83000183105469,
+      "volume": 9084778.0,
+      "market_value": 47498944512.0
     },
     {
       "symbol": "BALL",
       "company": "Ball Corporation",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.2195077426931882,
-      "current_price": 63.9900016784668,
-      "volume": 670892.0,
-      "market_value": 16656056320.0
+      "change_pct": -1.173204925211204,
+      "current_price": 64.0199966430664,
+      "volume": 1050181.0,
+      "market_value": 16663863296.0
     },
     {
       "symbol": "BAC",
       "company": "Bank of America",
       "sector": "FINANCIAL",
-      "change_pct": -0.5353318970358496,
-      "current_price": 46.45000076293945,
-      "volume": 12769542.0,
-      "market_value": 320514719744.0
+      "change_pct": -0.44967683306615475,
+      "current_price": 46.4900016784668,
+      "volume": 19337601.0,
+      "market_value": 320790724608.0
     },
     {
       "symbol": "BAX",
       "company": "Baxter International",
       "sector": "HEALTHCARE",
-      "change_pct": -1.3759672586594,
-      "current_price": 25.44499969482422,
-      "volume": 1969187.0,
-      "market_value": 13163924480.0
+      "change_pct": -1.240308931345058,
+      "current_price": 25.479999542236328,
+      "volume": 2852202.0,
+      "market_value": 13182031872.0
     },
     {
       "symbol": "BDX",
       "company": "Becton Dickinson",
       "sector": "HEALTHCARE",
-      "change_pct": -1.118180653235211,
-      "current_price": 211.35000610351562,
-      "volume": 599805.0,
-      "market_value": 57404006400.0
+      "change_pct": -1.1883636566122906,
+      "current_price": 211.1999969482422,
+      "volume": 1414606.0,
+      "market_value": 57363263488.0
     },
     {
       "symbol": "BBY",
       "company": "Best Buy",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.8606923316762309,
-      "current_price": 93.30000305175781,
-      "volume": 1033725.0,
-      "market_value": 19469129728.0
+      "change_pct": -0.7119308942726927,
+      "current_price": 93.44000244140625,
+      "volume": 1603529.0,
+      "market_value": 19498344448.0
     },
     {
       "symbol": "BIIB",
       "company": "Biogen",
       "sector": "HEALTHCARE",
-      "change_pct": -0.637361985112379,
-      "current_price": 302.44000244140625,
-      "volume": 341853.0,
-      "market_value": 44706750464.0
+      "change_pct": -0.5552278120426825,
+      "current_price": 302.69000244140625,
+      "volume": 559196.0,
+      "market_value": 44743704576.0
     },
     {
       "symbol": "BLK",
       "company": "BlackRock",
       "sector": "FINANCIAL",
-      "change_pct": -1.639115597852318,
-      "current_price": 1103.550048828125,
-      "volume": 307396.0,
-      "market_value": 170413981696.0
+      "change_pct": -1.5464264124682894,
+      "current_price": 1104.5899658203125,
+      "volume": 466297.0,
+      "market_value": 170574561280.0
     },
     {
       "symbol": "BX",
       "company": "Blackstone Inc.",
       "sector": "FINANCIAL",
-      "change_pct": -1.8779732743825484,
-      "current_price": 111.29000091552734,
-      "volume": 2379989.0,
-      "market_value": 137373425664.0
+      "change_pct": -1.7457201194711274,
+      "current_price": 111.44000244140625,
+      "volume": 3217245.0,
+      "market_value": 137558589440.0
     },
     {
       "symbol": "XYZ",
@@ -596,431 +596,431 @@
       "sector": "FINANCIAL",
       "change_pct": -1.1173921678353178,
       "current_price": 71.68000030517578,
-      "volume": 2815473.0,
+      "volume": 3830510.0,
       "market_value": 43332136960.0
     },
     {
       "symbol": "BE",
       "company": "Bloom Energy",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.3008158983873166,
-      "current_price": 205.52000427246094,
-      "volume": 4847730.0,
-      "market_value": 60763365376.0
+      "change_pct": -2.291313610112988,
+      "current_price": 205.5399932861328,
+      "volume": 5469463.0,
+      "market_value": 60769275904.0
     },
     {
       "symbol": "BNY",
       "company": "BNY Mellon",
       "sector": "FINANCIAL",
-      "change_pct": -1.2405463443036118,
-      "current_price": 138.52000427246094,
-      "volume": 949465.0,
-      "market_value": 93209903104.0
+      "change_pct": -1.1264807449979488,
+      "current_price": 138.67999267578125,
+      "volume": 2068740.0,
+      "market_value": 93317562368.0
     },
     {
       "symbol": "BA",
       "company": "Boeing",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.127092346889037,
-      "current_price": 158.77999877929688,
-      "volume": 5137365.0,
-      "market_value": 125825196032.0
+      "change_pct": -1.0025534884277776,
+      "current_price": 158.97999572753906,
+      "volume": 6275703.0,
+      "market_value": 125983686656.0
     },
     {
       "symbol": "BKNG",
       "company": "Booking Holdings",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.066223228247493,
-      "current_price": 145.21499633789062,
-      "volume": 3154143.0,
-      "market_value": 107996577792.0
+      "change_pct": -0.9878709363000129,
+      "current_price": 145.3300018310547,
+      "volume": 4187320.0,
+      "market_value": 108082102272.0
     },
     {
       "symbol": "BSX",
       "company": "Boston Scientific",
       "sector": "HEALTHCARE",
-      "change_pct": 1.0589003371879193,
-      "current_price": 45.810001373291016,
-      "volume": 6057047.0,
-      "market_value": 66400374784.0
+      "change_pct": 1.257444676372643,
+      "current_price": 45.900001525878906,
+      "volume": 8296727.0,
+      "market_value": 66530824192.0
     },
     {
       "symbol": "BMY",
       "company": "Bristol Myers Squibb",
       "sector": "HEALTHCARE",
-      "change_pct": -1.3740193525769966,
-      "current_price": 55.27000045776367,
-      "volume": 4541858.0,
-      "market_value": 112976625664.0
+      "change_pct": -1.3204883411444772,
+      "current_price": 55.29999923706055,
+      "volume": 6698305.0,
+      "market_value": 113037950976.0
     },
     {
       "symbol": "AVGO",
       "company": "Broadcom",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.864410143100612,
-      "current_price": 386.3500061035156,
-      "volume": 9490480.0,
-      "market_value": 1848289394688.0
+      "change_pct": -1.737406663992855,
+      "current_price": 386.8500061035156,
+      "volume": 14133989.0,
+      "market_value": 1850681327616.0
     },
     {
       "symbol": "BR",
       "company": "Broadridge Financial Solutions",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.32997062650267,
-      "current_price": 196.33999633789062,
-      "volume": 325101.0,
-      "market_value": 22207279104.0
+      "change_pct": -0.3959585550262561,
+      "current_price": 196.2100067138672,
+      "volume": 566142.0,
+      "market_value": 22192576512.0
     },
     {
       "symbol": "BRO",
       "company": "Brown & Brown",
       "sector": "FINANCIAL",
-      "change_pct": -0.3482245952790271,
-      "current_price": 72.9749984741211,
-      "volume": 869150.0,
-      "market_value": 24205211648.0
+      "change_pct": -0.4369789432679582,
+      "current_price": 72.91000366210938,
+      "volume": 1412609.0,
+      "market_value": 24183652352.0
     },
     {
       "symbol": "BG",
       "company": "Bunge Global",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": 3.3739236003103503,
-      "current_price": 90.84500122070312,
-      "volume": 881190.0,
-      "market_value": 17455171584.0
+      "change_pct": 3.732369721442879,
+      "current_price": 91.16000366210938,
+      "volume": 1273781.0,
+      "market_value": 17515696128.0
     },
     {
       "symbol": "BXP",
       "company": "BXP, Inc.",
       "sector": "REAL ESTATE",
-      "change_pct": -2.9322512711390183,
-      "current_price": 60.744998931884766,
-      "volume": 635197.0,
-      "market_value": 10973046784.0
+      "change_pct": -2.892299968570504,
+      "current_price": 60.77000045776367,
+      "volume": 1023713.0,
+      "market_value": 10977562624.0
     },
     {
       "symbol": "CHRW",
       "company": "C.H. Robinson",
       "sector": "INDUSTRIALS",
-      "change_pct": 3.266400811311777,
-      "current_price": 150.1699981689453,
-      "volume": 1600539.0,
-      "market_value": 17418139648.0
+      "change_pct": 3.307658932168061,
+      "current_price": 150.22999572753906,
+      "volume": 1916612.0,
+      "market_value": 17425098752.0
     },
     {
       "symbol": "CDNS",
       "company": "Cadence Design Systems",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.5322370030044368,
-      "current_price": 267.9800109863281,
-      "volume": 956869.0,
-      "market_value": 73528090624.0
+      "change_pct": -1.4550768120113782,
+      "current_price": 268.19000244140625,
+      "volume": 1488343.0,
+      "market_value": 73585704960.0
     },
     {
       "symbol": "CPT",
       "company": "Camden Property Trust",
       "sector": "REAL ESTATE",
-      "change_pct": -1.6921840509995214,
-      "current_price": 97.5999984741211,
-      "volume": 457270.0,
-      "market_value": 9766800384.0
+      "change_pct": -1.4605126572025697,
+      "current_price": 97.83000183105469,
+      "volume": 704212.0,
+      "market_value": 9789816832.0
     },
     {
       "symbol": "COF",
       "company": "Capital One",
       "sector": "FINANCIAL",
-      "change_pct": -0.3237564049819459,
-      "current_price": 166.25,
-      "volume": 2001941.0,
-      "market_value": 100004888576.0
+      "change_pct": -0.30577044628872185,
+      "current_price": 166.27999877929688,
+      "volume": 2857521.0,
+      "market_value": 100022935552.0
     },
     {
       "symbol": "CAH",
       "company": "Cardinal Health",
       "sector": "HEALTHCARE",
-      "change_pct": -0.6856585935769203,
-      "current_price": 281.0,
-      "volume": 467191.0,
-      "market_value": 64949399552.0
+      "change_pct": -0.6997988864222773,
+      "current_price": 280.9599914550781,
+      "volume": 1132347.0,
+      "market_value": 64940154880.0
     },
     {
       "symbol": "CCL",
       "company": "Carnival Corporation",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -4.052267284219431,
-      "current_price": 29.0049991607666,
-      "volume": 13490402.0,
-      "market_value": 38728351744.0
+      "change_pct": -4.002643409842222,
+      "current_price": 29.020000457763672,
+      "volume": 16029067.0,
+      "market_value": 38741700608.0
     },
     {
       "symbol": "CARR",
       "company": "Carrier Global",
       "sector": "INDUSTRIALS",
-      "change_pct": -4.099193245607654,
-      "current_price": 47.375,
-      "volume": 7860573.0,
-      "market_value": 38760337408.0
+      "change_pct": -4.028343354249302,
+      "current_price": 47.40999984741211,
+      "volume": 9821555.0,
+      "market_value": 38788972544.0
     },
     {
       "symbol": "CVNA",
       "company": "Carvana",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.7690316584683105,
-      "current_price": 77.41999816894531,
-      "volume": 4044245.0,
-      "market_value": 85414469632.0
+      "change_pct": -0.8074817745765134,
+      "current_price": 77.38999938964844,
+      "volume": 5169090.0,
+      "market_value": 85381373952.0
     },
     {
       "symbol": "CASY",
       "company": "Casey's",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.6434822283406949,
-      "current_price": 765.8400268554688,
-      "volume": 139552.0,
-      "market_value": 28251109376.0
+      "change_pct": -0.5448900199203613,
+      "current_price": 766.5999755859375,
+      "volume": 202479.0,
+      "market_value": 28279142400.0
     },
     {
       "symbol": "CAT",
       "company": "Caterpillar Inc.",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.2244771687988008,
-      "current_price": 567.0900268554688,
-      "volume": 1131709.0,
-      "market_value": 259497099264.0
+      "change_pct": -1.1112667973722523,
+      "current_price": 567.739990234375,
+      "volume": 1602693.0,
+      "market_value": 259794518016.0
     },
     {
       "symbol": "CBOE",
       "company": "Cboe Global Markets",
       "sector": "FINANCIAL",
-      "change_pct": 0.6146056578998197,
-      "current_price": 384.7099914550781,
-      "volume": 443328.0,
-      "market_value": 40136884224.0
+      "change_pct": 0.6564519985837851,
+      "current_price": 384.8699951171875,
+      "volume": 621545.0,
+      "market_value": 40153575424.0
     },
     {
       "symbol": "CBRE",
       "company": "CBRE Group",
       "sector": "REAL ESTATE",
-      "change_pct": -1.347418836413449,
-      "current_price": 135.4499969482422,
-      "volume": 681468.0,
-      "market_value": 39036182528.0
+      "change_pct": -1.165335810598979,
+      "current_price": 135.6999969482422,
+      "volume": 1079286.0,
+      "market_value": 39108231168.0
     },
     {
       "symbol": "CDW",
       "company": "CDW Corporation",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.3817810815641463,
-      "current_price": 186.99000549316406,
-      "volume": 408346.0,
-      "market_value": 23338094592.0
+      "change_pct": -1.397602388035487,
+      "current_price": 186.9600067138672,
+      "volume": 634854.0,
+      "market_value": 23334350848.0
     },
     {
       "symbol": "COR",
       "company": "Cencora",
       "sector": "HEALTHCARE",
-      "change_pct": -0.6097090871710527,
-      "current_price": 363.5199890136719,
-      "volume": 405614.0,
-      "market_value": 69206851584.0
+      "change_pct": -0.5222156287380383,
+      "current_price": 363.8399963378906,
+      "volume": 655172.0,
+      "market_value": 69267775488.0
     },
     {
       "symbol": "CNC",
       "company": "Centene Corporation",
       "sector": "HEALTHCARE",
-      "change_pct": 0.046712517481553785,
-      "current_price": 64.25,
-      "volume": 1572178.0,
-      "market_value": 31808118784.0
+      "change_pct": 0.18685006992621514,
+      "current_price": 64.33999633789062,
+      "volume": 2306943.0,
+      "market_value": 31852673024.0
     },
     {
       "symbol": "CNP",
       "company": "CenterPoint Energy",
       "sector": "UTILITIES",
-      "change_pct": -1.238116402082073,
-      "current_price": 39.48500061035156,
-      "volume": 3272576.0,
-      "market_value": 26173802496.0
+      "change_pct": -1.0255123864595612,
+      "current_price": 39.56999969482422,
+      "volume": 4597704.0,
+      "market_value": 26230147072.0
     },
     {
       "symbol": "CF",
       "company": "CF Industries",
       "sector": "BASIC MATERIALS",
-      "change_pct": -0.05452538511976243,
-      "current_price": 109.98999786376953,
-      "volume": 1139832.0,
-      "market_value": 16089877504.0
+      "change_pct": -0.01817743926052347,
+      "current_price": 110.02999877929688,
+      "volume": 1578237.0,
+      "market_value": 16095728640.0
     },
     {
       "symbol": "CRL",
       "company": "Charles River Laboratories",
       "sector": "HEALTHCARE",
-      "change_pct": -0.7849517604214783,
-      "current_price": 357.70001220703125,
-      "volume": 383665.0,
-      "market_value": 17140078592.0
+      "change_pct": -0.5380973699760967,
+      "current_price": 358.5899963378906,
+      "volume": 504646.0,
+      "market_value": 17182724096.0
     },
     {
       "symbol": "SCHW",
       "company": "Charles Schwab Corporation",
       "sector": "FINANCIAL",
-      "change_pct": -1.3426820010937615,
-      "current_price": 92.21499633789062,
-      "volume": 2889613.0,
-      "market_value": 159163793408.0
+      "change_pct": -1.3052329140581,
+      "current_price": 92.25,
+      "volume": 4728924.0,
+      "market_value": 159224201216.0
     },
     {
       "symbol": "CHTR",
       "company": "Charter Communications",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -0.9542363193075369,
-      "current_price": 177.49000549316406,
-      "volume": 1265046.0,
-      "market_value": 31779860480.0
+      "change_pct": -0.8593712680573339,
+      "current_price": 177.66000366210938,
+      "volume": 3540197.0,
+      "market_value": 31810299904.0
     },
     {
       "symbol": "LNG",
       "company": "Cheniere Energy",
       "sector": "ENERGY",
-      "change_pct": -1.8325621210265028,
-      "current_price": 312.0350036621094,
-      "volume": 904588.0,
-      "market_value": 63718772736.0
+      "change_pct": -1.9127876588621184,
+      "current_price": 311.7799987792969,
+      "volume": 2275319.0,
+      "market_value": 63666696192.0
     },
     {
       "symbol": "CVX",
       "company": "Chevron Corporation",
       "sector": "ENERGY",
-      "change_pct": 1.1589720708021576,
-      "current_price": 215.58999633789062,
-      "volume": 4802839.0,
-      "market_value": 420631773184.0
+      "change_pct": 1.29035288241625,
+      "current_price": 215.8699951171875,
+      "volume": 12344837.0,
+      "market_value": 421217107968.0
     },
     {
       "symbol": "CMG",
       "company": "Chipotle Mexican Grill",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.6510112173605287,
-      "current_price": 36.6349983215332,
-      "volume": 4700657.0,
-      "market_value": 46342356992.0
+      "change_pct": -1.4765080189544884,
+      "current_price": 36.70000076293945,
+      "volume": 6527338.0,
+      "market_value": 46424584192.0
     },
     {
       "symbol": "CB",
       "company": "Chubb Limited",
       "sector": "FINANCIAL",
-      "change_pct": -0.22650857484179632,
-      "current_price": 363.4049987792969,
-      "volume": 647047.0,
-      "market_value": 138849501184.0
+      "change_pct": -0.1345360725839581,
+      "current_price": 363.739990234375,
+      "volume": 1081205.0,
+      "market_value": 138977492992.0
     },
     {
       "symbol": "CHD",
       "company": "Church & Dwight",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.21429549334736428,
-      "current_price": 107.0999984741211,
-      "volume": 564049.0,
-      "market_value": 25279031296.0
+      "change_pct": -0.02795004079483319,
+      "current_price": 107.30000305175781,
+      "volume": 1028575.0,
+      "market_value": 25326239744.0
     },
     {
       "symbol": "CIEN",
       "company": "Ciena",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.76128522828052,
-      "current_price": 253.89999389648438,
-      "volume": 1338464.0,
-      "market_value": 35990609920.0
+      "change_pct": -2.5697950409838555,
+      "current_price": 254.39999389648438,
+      "volume": 1873458.0,
+      "market_value": 36061483008.0
     },
     {
       "symbol": "CI",
       "company": "Cigna",
       "sector": "HEALTHCARE",
-      "change_pct": -0.17218034901253548,
-      "current_price": 263.7950134277344,
-      "volume": 599014.0,
-      "market_value": 69510660096.0
+      "change_pct": -0.04540969429990539,
+      "current_price": 264.1300048828125,
+      "volume": 875533.0,
+      "market_value": 69598928896.0
     },
     {
       "symbol": "CINF",
       "company": "Cincinnati Financial",
       "sector": "FINANCIAL",
-      "change_pct": -0.6493856806548923,
-      "current_price": 179.0,
-      "volume": 129106.0,
-      "market_value": 27478347776.0
+      "change_pct": -0.5772288931021753,
+      "current_price": 179.1300048828125,
+      "volume": 299363.0,
+      "market_value": 27498303488.0
     },
     {
       "symbol": "CTAS",
       "company": "Cintas",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.5199806830859104,
-      "current_price": 225.47000122070312,
-      "volume": 610084.0,
-      "market_value": 89559842816.0
+      "change_pct": -1.4413640951058106,
+      "current_price": 225.64999389648438,
+      "volume": 1085083.0,
+      "market_value": 89631342592.0
     },
     {
       "symbol": "CSCO",
       "company": "Cisco",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.263794220275684,
-      "current_price": 134.27000427246094,
-      "volume": 12060173.0,
-      "market_value": 529352523776.0
+      "change_pct": -2.2346827886907694,
+      "current_price": 134.30999755859375,
+      "volume": 23158819.0,
+      "market_value": 529510203392.0
     },
     {
       "symbol": "C",
       "company": "Citigroup",
       "sector": "FINANCIAL",
-      "change_pct": -0.9624965447082858,
-      "current_price": 109.58499908447266,
-      "volume": 4689565.0,
-      "market_value": 181385576448.0
+      "change_pct": -0.8585671618039075,
+      "current_price": 109.69999694824219,
+      "volume": 6194275.0,
+      "market_value": 181575925760.0
     },
     {
       "symbol": "CFG",
       "company": "Citizens Financial Group",
       "sector": "FINANCIAL",
-      "change_pct": -0.6090892444957386,
-      "current_price": 54.665000915527344,
-      "volume": 1676420.0,
-      "market_value": 22915297280.0
+      "change_pct": -0.5636388605291193,
+      "current_price": 54.689998626708984,
+      "volume": 2358955.0,
+      "market_value": 22925776896.0
     },
     {
       "symbol": "CLX",
       "company": "Clorox",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -1.3772639137131353,
-      "current_price": 101.32499694824219,
-      "volume": 1213127.0,
-      "market_value": 12275259392.0
+      "change_pct": -1.1290598178257383,
+      "current_price": 101.58000183105469,
+      "volume": 1621505.0,
+      "market_value": 12306152448.0
     },
     {
       "symbol": "CME",
       "company": "CME Group",
       "sector": "FINANCIAL",
-      "change_pct": -0.17272147198980126,
-      "current_price": 323.6600036621094,
-      "volume": 439109.0,
-      "market_value": 115848880128.0
+      "change_pct": -0.1295458102994896,
+      "current_price": 323.79998779296875,
+      "volume": 783183.0,
+      "market_value": 115898990592.0
     },
     {
       "symbol": "CMS",
       "company": "CMS Energy",
       "sector": "UTILITIES",
-      "change_pct": -0.8302345061370431,
-      "current_price": 69.27999877929688,
-      "volume": 1171826.0,
-      "market_value": 21727983616.0
+      "change_pct": -0.658458460426202,
+      "current_price": 69.4000015258789,
+      "volume": 1739827.0,
+      "market_value": 21765619712.0
     },
     {
       "symbol": "KO",
       "company": "Coca-Cola Company (The)",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -1.0200819022915424,
-      "current_price": 93.1500015258789,
-      "volume": 5794594.0,
-      "market_value": 400722198528.0
+      "change_pct": -0.9244530240565485,
+      "current_price": 93.23999786376953,
+      "volume": 11063034.0,
+      "market_value": 401109352448.0
     },
     {
       "symbol": "CTSH",
@@ -1028,89 +1028,89 @@
       "sector": "TECHNOLOGY",
       "change_pct": 0.884957245946134,
       "current_price": 61.560001373291016,
-      "volume": 1566943.0,
+      "volume": 2263208.0,
       "market_value": 27519193088.0
     },
     {
       "symbol": "COHR",
       "company": "Coherent Corp.",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.2533983597862894,
-      "current_price": 239.00999450683594,
-      "volume": 3027246.0,
-      "market_value": 47075090432.0
+      "change_pct": -2.0693593449129644,
+      "current_price": 239.4600067138672,
+      "volume": 3421279.0,
+      "market_value": 47163723776.0
     },
     {
       "symbol": "COIN",
       "company": "Coinbase",
       "sector": "FINANCIAL",
-      "change_pct": 1.254017289041524,
-      "current_price": 94.47000122070312,
-      "volume": 6751500.0,
+      "change_pct": 1.2432968861440878,
+      "current_price": 94.45999908447266,
+      "volume": 7516849.0,
       "market_value": 25009553408.0
     },
     {
       "symbol": "CL",
       "company": "Colgate-Palmolive",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.26539278991416687,
-      "current_price": 93.94999694824219,
-      "volume": 1715183.0,
-      "market_value": 74686758912.0
+      "change_pct": -0.14861931442031745,
+      "current_price": 94.05999755859375,
+      "volume": 2623478.0,
+      "market_value": 74770219008.0
     },
     {
       "symbol": "CMCSA",
       "company": "Comcast",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -0.2922905416626045,
-      "current_price": 27.290000915527344,
-      "volume": 11024396.0,
-      "market_value": 96906960896.0
+      "change_pct": -0.34709980924423633,
+      "current_price": 27.274999618530273,
+      "volume": 16614264.0,
+      "market_value": 96853696512.0
     },
     {
       "symbol": "FIX",
       "company": "Comfort Systems USA",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.9684464884246629,
-      "current_price": 1151.4100341796875,
-      "volume": 184955.0,
-      "market_value": 40283119616.0
+      "change_pct": -1.77688050510562,
+      "current_price": 1153.6600341796875,
+      "volume": 236549.0,
+      "market_value": 40361840640.0
     },
     {
       "symbol": "COP",
       "company": "ConocoPhillips",
       "sector": "ENERGY",
-      "change_pct": 0.6105941357250494,
-      "current_price": 139.23500061035156,
-      "volume": 2905617.0,
-      "market_value": 164622434304.0
+      "change_pct": 0.7442725513689965,
+      "current_price": 139.4199981689453,
+      "volume": 7328902.0,
+      "market_value": 164841160704.0
     },
     {
       "symbol": "ED",
       "company": "Consolidated Edison",
       "sector": "UTILITIES",
-      "change_pct": -0.8146787953604174,
-      "current_price": 115.66000366210938,
-      "volume": 653396.0,
-      "market_value": 42927431680.0
+      "change_pct": -0.6946210053632791,
+      "current_price": 115.80000305175781,
+      "volume": 1216551.0,
+      "market_value": 42983108608.0
     },
     {
       "symbol": "STZ",
       "company": "Constellation Brands",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.7296687709125135,
-      "current_price": 127.20500183105469,
-      "volume": 952364.0,
-      "market_value": 21526167552.0
+      "change_pct": -0.6399248468315983,
+      "current_price": 127.31999969482422,
+      "volume": 1305460.0,
+      "market_value": 21545627648.0
     },
     {
       "symbol": "CEG",
       "company": "Constellation Energy",
       "sector": "UTILITIES",
-      "change_pct": -1.424401450483119,
-      "current_price": 267.1300048828125,
-      "volume": 1229706.0,
-      "market_value": 93925187584.0
+      "change_pct": -1.3985675353048492,
+      "current_price": 267.20001220703125,
+      "volume": 1648329.0,
+      "market_value": 93949796352.0
     },
     {
       "symbol": "COO",
@@ -1118,80 +1118,80 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.34293683811044806,
       "current_price": 58.119998931884766,
-      "volume": 1780944.0,
+      "volume": 2202161.0,
       "market_value": 10881748992.0
     },
     {
       "symbol": "CPRT",
       "company": "Copart",
       "sector": "INDUSTRIALS",
-      "change_pct": 0.8169980009671606,
-      "current_price": 33.935001373291016,
-      "volume": 8265833.0,
-      "market_value": 29613312000.0
+      "change_pct": 0.8021404010328016,
+      "current_price": 33.93000030517578,
+      "volume": 10207978.0,
+      "market_value": 29595865088.0
     },
     {
       "symbol": "GLW",
       "company": "Corning Inc.",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.0202992732936136,
-      "current_price": 102.33000183105469,
-      "volume": 5062252.0,
-      "market_value": 88147173376.0
+      "change_pct": -1.9149750605588656,
+      "current_price": 102.44000244140625,
+      "volume": 7259841.0,
+      "market_value": 88241930240.0
     },
     {
       "symbol": "CPAY",
       "company": "Corpay",
       "sector": "FINANCIAL",
-      "change_pct": -0.9233187760335011,
-      "current_price": 461.4100036621094,
-      "volume": 178456.0,
-      "market_value": 29517242368.0
+      "change_pct": -0.8245466939398973,
+      "current_price": 461.8699951171875,
+      "volume": 286544.0,
+      "market_value": 29546668032.0
     },
     {
       "symbol": "CSGP",
       "company": "CoStar Group",
       "sector": "REAL ESTATE",
-      "change_pct": -0.19379673035092013,
-      "current_price": 30.899999618530273,
-      "volume": 1760873.0,
-      "market_value": 12432224256.0
+      "change_pct": -0.16149624851127,
+      "current_price": 30.90999984741211,
+      "volume": 2446382.0,
+      "market_value": 12436247552.0
     },
     {
       "symbol": "COST",
       "company": "Costco",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.230580999018299,
-      "current_price": 1051.4000244140625,
-      "volume": 622019.0,
-      "market_value": 466583191552.0
+      "change_pct": -0.23343053814009657,
+      "current_price": 1051.3699951171875,
+      "volume": 1015660.0,
+      "market_value": 466569887744.0
     },
     {
       "symbol": "CRH",
       "company": "CRH plc",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.1592858511882476,
-      "current_price": 85.26000213623047,
-      "volume": 1471103.0,
-      "market_value": 56717574144.0
+      "change_pct": -1.1476993608237411,
+      "current_price": 85.2699966430664,
+      "volume": 2301006.0,
+      "market_value": 56724221952.0
     },
     {
       "symbol": "CRWD",
       "company": "CrowdStrike",
       "sector": "TECHNOLOGY",
-      "change_pct": -0.9261372564215612,
-      "current_price": 269.5799865722656,
-      "volume": 6571552.0,
-      "market_value": 277828206592.0
+      "change_pct": -0.9298047491900392,
+      "current_price": 269.57000732421875,
+      "volume": 8273613.0,
+      "market_value": 277817917440.0
     },
     {
       "symbol": "CCI",
       "company": "Crown Castle",
       "sector": "REAL ESTATE",
-      "change_pct": -0.42063936464560026,
-      "current_price": 88.7750015258789,
-      "volume": 1203996.0,
-      "market_value": 37772091392.0
+      "change_pct": -0.336514914888393,
+      "current_price": 88.8499984741211,
+      "volume": 1880262.0,
+      "market_value": 37804003328.0
     },
     {
       "symbol": "CSX",
@@ -1199,44 +1199,44 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.9471935028677498,
       "current_price": 49.150001525878906,
-      "volume": 3834301.0,
+      "volume": 6237144.0,
       "market_value": 90603028480.0
     },
     {
       "symbol": "CMI",
       "company": "Cummins",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.8380810895238804,
-      "current_price": 442.5199890136719,
-      "volume": 365496.0,
-      "market_value": 60625240064.0
+      "change_pct": -0.687941392245994,
+      "current_price": 443.19000244140625,
+      "volume": 517182.0,
+      "market_value": 60717031424.0
     },
     {
       "symbol": "CVS",
       "company": "CVS Health",
       "sector": "HEALTHCARE",
-      "change_pct": -0.1945021640711344,
-      "current_price": 79.53500366210938,
-      "volume": 3308758.0,
-      "market_value": 101750185984.0
+      "change_pct": -0.07529826345833196,
+      "current_price": 79.62999725341797,
+      "volume": 4906789.0,
+      "market_value": 101884526592.0
     },
     {
       "symbol": "DHR",
       "company": "Danaher Corporation",
       "sector": "HEALTHCARE",
-      "change_pct": -0.4847590596448664,
-      "current_price": 236.0800018310547,
-      "volume": 1010155.0,
-      "market_value": 166089555968.0
+      "change_pct": -0.3793760960641869,
+      "current_price": 236.3300018310547,
+      "volume": 1686955.0,
+      "market_value": 166265438208.0
     },
     {
       "symbol": "DRI",
       "company": "Darden Restaurants",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.4820813086350304,
-      "current_price": 244.6199951171875,
-      "volume": 411656.0,
-      "market_value": 27677093888.0
+      "change_pct": -1.4136164810651826,
+      "current_price": 244.7899932861328,
+      "volume": 602644.0,
+      "market_value": 27696328704.0
     },
     {
       "symbol": "DDOG",
@@ -1244,62 +1244,62 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.8446980306484277,
       "current_price": 200.72999572753906,
-      "volume": 5625905.0,
+      "volume": 5696042.0,
       "market_value": 72472068096.0
     },
     {
       "symbol": "DVA",
       "company": "DaVita",
       "sector": "HEALTHCARE",
-      "change_pct": -1.00400666555762,
-      "current_price": 160.72000122070312,
-      "volume": 266830.0,
-      "market_value": 10109288448.0
+      "change_pct": -0.8438622263451184,
+      "current_price": 160.97999572753906,
+      "volume": 364534.0,
+      "market_value": 10125641728.0
     },
     {
       "symbol": "DECK",
       "company": "Deckers Brands",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.3818916702796793,
-      "current_price": 72.43499755859375,
-      "volume": 1605497.0,
-      "market_value": 9668622336.0
+      "change_pct": -1.238932703232225,
+      "current_price": 72.54000091552734,
+      "volume": 1946443.0,
+      "market_value": 9682637824.0
     },
     {
       "symbol": "DE",
       "company": "Deere & Company",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.0607630814313898,
-      "current_price": 614.7449951171875,
-      "volume": 455586.0,
-      "market_value": 165744705536.0
+      "change_pct": -1.9388833565135593,
+      "current_price": 615.510009765625,
+      "volume": 742617.0,
+      "market_value": 165950980096.0
     },
     {
       "symbol": "DELL",
       "company": "Dell Technologies",
       "sector": "TECHNOLOGY",
-      "change_pct": -0.7805523124777292,
-      "current_price": 356.55499267578125,
-      "volume": 2762142.0,
-      "market_value": 222364041216.0
+      "change_pct": -0.4897538178395361,
+      "current_price": 357.6000061035156,
+      "volume": 3943015.0,
+      "market_value": 222975098880.0
     },
     {
       "symbol": "DAL",
       "company": "Delta Air Lines",
       "sector": "INDUSTRIALS",
-      "change_pct": -3.362145052969512,
-      "current_price": 81.62999725341797,
-      "volume": 5779303.0,
-      "market_value": 53705388032.0
+      "change_pct": -3.2674347062208966,
+      "current_price": 81.70999908447266,
+      "volume": 6614564.0,
+      "market_value": 53758021632.0
     },
     {
       "symbol": "DVN",
       "company": "Devon Energy",
       "sector": "ENERGY",
-      "change_pct": -0.011349656044774828,
-      "current_price": 44.025001525878906,
-      "volume": 6691775.0,
-      "market_value": 50175922176.0
+      "change_pct": -0.022707975949125818,
+      "current_price": 44.02000045776367,
+      "volume": 14828876.0,
+      "market_value": 50170224640.0
     },
     {
       "symbol": "DXCM",
@@ -1307,7 +1307,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.13413072489479463,
       "current_price": 81.9000015258789,
-      "volume": 1103670.0,
+      "volume": 1761362.0,
       "market_value": 30544680960.0
     },
     {
@@ -1316,44 +1316,44 @@
       "sector": "ENERGY",
       "change_pct": -0.14884066746304578,
       "current_price": 174.42999267578125,
-      "volume": 1057610.0,
+      "volume": 2359954.0,
       "market_value": 51409375232.0
     },
     {
       "symbol": "DLR",
       "company": "Digital Realty",
       "sector": "REAL ESTATE",
-      "change_pct": -1.5536719739271545,
-      "current_price": 167.27999877929688,
-      "volume": 785232.0,
-      "market_value": 64401272832.0
+      "change_pct": -1.4065439120780519,
+      "current_price": 167.52999877929688,
+      "volume": 1376022.0,
+      "market_value": 64497520640.0
     },
     {
       "symbol": "DG",
       "company": "Dollar General",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.8772513622114234,
-      "current_price": 140.6750030517578,
-      "volume": 856068.0,
-      "market_value": 30721845248.0
+      "change_pct": -0.7891735707706451,
+      "current_price": 140.8000030517578,
+      "volume": 1256315.0,
+      "market_value": 30749143040.0
     },
     {
       "symbol": "DLTR",
       "company": "Dollar Tree",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -1.278620698672328,
-      "current_price": 147.47000122070312,
-      "volume": 485361.0,
-      "market_value": 27417550848.0
+      "change_pct": -1.2987028906098694,
+      "current_price": 147.44000244140625,
+      "volume": 818227.0,
+      "market_value": 27411974144.0
     },
     {
       "symbol": "D",
       "company": "Dominion Energy",
       "sector": "UTILITIES",
-      "change_pct": -1.0262606146279645,
-      "current_price": 65.58000183105469,
-      "volume": 2084631.0,
-      "market_value": 57681944576.0
+      "change_pct": -0.9206166475778285,
+      "current_price": 65.6500015258789,
+      "volume": 2820360.0,
+      "market_value": 57743515648.0
     },
     {
       "symbol": "DPZ",
@@ -1361,7 +1361,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.03173350376207021,
       "current_price": 378.1099853515625,
-      "volume": 300017.0,
+      "volume": 319658.0,
       "market_value": 12438327296.0
     },
     {
@@ -1370,224 +1370,224 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.5279362347783904,
       "current_price": 173.27999877929688,
-      "volume": 2705001.0,
+      "volume": 3148866.0,
       "market_value": 75546058752.0
     },
     {
       "symbol": "DOV",
       "company": "Dover Corporation",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.3951938121157363,
-      "current_price": 191.1750030517578,
-      "volume": 374524.0,
-      "market_value": 25427744768.0
+      "change_pct": -1.3358838103213255,
+      "current_price": 191.2899932861328,
+      "volume": 605232.0,
+      "market_value": 25443039232.0
     },
     {
       "symbol": "DOW",
       "company": "Dow Inc.",
       "sector": "BASIC MATERIALS",
-      "change_pct": 0.5150714749998326,
-      "current_price": 26.344999313354492,
-      "volume": 4162376.0,
-      "market_value": 19074289664.0
+      "change_pct": 0.6867619666664435,
+      "current_price": 26.389999389648438,
+      "volume": 5768477.0,
+      "market_value": 19103244288.0
     },
     {
       "symbol": "DHI",
       "company": "D. R. Horton",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.8176076993914012,
-      "current_price": 124.77999877929688,
-      "volume": 2084908.0,
-      "market_value": 33354528768.0
+      "change_pct": -1.7703989809064027,
+      "current_price": 124.83999633789062,
+      "volume": 2623242.0,
+      "market_value": 33370566656.0
     },
     {
       "symbol": "DTE",
       "company": "DTE Energy",
       "sector": "UTILITIES",
-      "change_pct": -0.7259227611400463,
-      "current_price": 134.02000427246094,
-      "volume": 458248.0,
-      "market_value": 27898017792.0
+      "change_pct": -0.5925948531539352,
+      "current_price": 134.1999969482422,
+      "volume": 793051.0,
+      "market_value": 27935485952.0
     },
     {
       "symbol": "DUK",
       "company": "Duke Energy",
       "sector": "UTILITIES",
-      "change_pct": -0.796934651215538,
-      "current_price": 126.97000122070312,
-      "volume": 1754977.0,
-      "market_value": 98999566336.0
+      "change_pct": -0.7109899585149058,
+      "current_price": 127.08000183105469,
+      "volume": 2710797.0,
+      "market_value": 99085328384.0
     },
     {
       "symbol": "DD",
       "company": "DuPont",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.0407758754128547,
-      "current_price": 150.22999572753906,
-      "volume": 343114.0,
-      "market_value": 19910332416.0
+      "change_pct": -1.0078379579094223,
+      "current_price": 150.27999877929688,
+      "volume": 557399.0,
+      "market_value": 19916959744.0
     },
     {
       "symbol": "ETN",
       "company": "Eaton Corporation",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.1380735569998737,
-      "current_price": 324.05999755859375,
-      "volume": 1053114.0,
-      "market_value": 125897310208.0
+      "change_pct": -2.008221332333591,
+      "current_price": 324.489990234375,
+      "volume": 1469453.0,
+      "market_value": 126064361472.0
     },
     {
       "symbol": "EBAY",
       "company": "eBay Inc.",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": 0.2097803496109761,
-      "current_price": 95.54000091552734,
-      "volume": 2051424.0,
-      "market_value": 41942061056.0
+      "change_pct": 0.22027136766705047,
+      "current_price": 95.55000305175781,
+      "volume": 3006590.0,
+      "market_value": 41946451968.0
     },
     {
       "symbol": "ECHO",
       "company": "EchoStar",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -0.5827916210049076,
-      "current_price": 98.94000244140625,
-      "volume": 1673819.0,
-      "market_value": 28789379072.0
+      "change_pct": -0.6229854683487827,
+      "current_price": 98.9000015258789,
+      "volume": 4513763.0,
+      "market_value": 28777738240.0
     },
     {
       "symbol": "ECL",
       "company": "Ecolab",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.6009714580036434,
-      "current_price": 299.32000732421875,
-      "volume": 473739.0,
-      "market_value": 83949617152.0
+      "change_pct": -1.522076611871668,
+      "current_price": 299.55999755859375,
+      "volume": 794542.0,
+      "market_value": 84016922624.0
     },
     {
       "symbol": "EIX",
       "company": "Edison International",
       "sector": "UTILITIES",
-      "change_pct": -0.49789310228861666,
-      "current_price": 63.95000076293945,
-      "volume": 1126352.0,
-      "market_value": 24607143936.0
+      "change_pct": -0.4200974905380427,
+      "current_price": 64.0,
+      "volume": 1809572.0,
+      "market_value": 24626382848.0
     },
     {
       "symbol": "EW",
       "company": "Edwards Lifesciences",
       "sector": "HEALTHCARE",
-      "change_pct": -0.6953754644794468,
-      "current_price": 103.53500366210938,
-      "volume": 1134650.0,
-      "market_value": 59532627968.0
+      "change_pct": -0.6042632552311953,
+      "current_price": 103.62999725341797,
+      "volume": 2073209.0,
+      "market_value": 59587248128.0
     },
     {
       "symbol": "ELV",
       "company": "Elevance Health",
       "sector": "HEALTHCARE",
-      "change_pct": -0.3366764352181578,
-      "current_price": 390.75,
-      "volume": 480474.0,
-      "market_value": 84423835648.0
+      "change_pct": -0.2550564902489619,
+      "current_price": 391.07000732421875,
+      "volume": 722592.0,
+      "market_value": 84492976128.0
     },
     {
       "symbol": "EME",
       "company": "Emcor",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.8561550891064256,
-      "current_price": 672.0399780273438,
-      "volume": 113893.0,
-      "market_value": 29423257600.0
+      "change_pct": -1.8137981613955825,
+      "current_price": 672.3300170898438,
+      "volume": 177532.0,
+      "market_value": 29435955200.0
     },
     {
       "symbol": "EMR",
       "company": "Emerson Electric",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.1251713696715138,
-      "current_price": 159.35000610351562,
-      "volume": 885861.0,
-      "market_value": 87472570368.0
+      "change_pct": -2.0637557034188463,
+      "current_price": 159.4499969482422,
+      "volume": 1467415.0,
+      "market_value": 87543939072.0
     },
     {
       "symbol": "ETR",
       "company": "Entergy",
       "sector": "UTILITIES",
-      "change_pct": -1.03248682489488,
-      "current_price": 104.4800033569336,
-      "volume": 932866.0,
-      "market_value": 49932935168.0
+      "change_pct": -0.9661803978544613,
+      "current_price": 104.55000305175781,
+      "volume": 1593512.0,
+      "market_value": 49956827136.0
     },
     {
       "symbol": "EOG",
       "company": "EOG Resources",
       "sector": "ENERGY",
-      "change_pct": -0.14719738446439723,
-      "current_price": 149.24000549316406,
-      "volume": 1226848.0,
-      "market_value": 77378584576.0
+      "change_pct": -0.17396611397373624,
+      "current_price": 149.1999969482422,
+      "volume": 3969869.0,
+      "market_value": 77357842432.0
     },
     {
       "symbol": "EQT",
       "company": "EQT Corporation",
       "sector": "ENERGY",
-      "change_pct": -0.19124553752981904,
-      "current_price": 46.970001220703125,
-      "volume": 4685454.0,
-      "market_value": 29382057984.0
+      "change_pct": -0.1699996360393068,
+      "current_price": 46.97999954223633,
+      "volume": 8996138.0,
+      "market_value": 29388312576.0
     },
     {
       "symbol": "EFX",
       "company": "Equifax",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.38791798782005316,
-      "current_price": 169.47999572753906,
-      "volume": 478276.0,
-      "market_value": 19832070144.0
+      "change_pct": -0.3173817374338527,
+      "current_price": 169.60000610351562,
+      "volume": 692173.0,
+      "market_value": 19846113280.0
     },
     {
       "symbol": "EQIX",
       "company": "Equinix",
       "sector": "REAL ESTATE",
-      "change_pct": -1.4650065818970148,
-      "current_price": 1049.239990234375,
-      "volume": 248057.0,
-      "market_value": 103862501376.0
+      "change_pct": -1.4668866325987724,
+      "current_price": 1049.219970703125,
+      "volume": 396479.0,
+      "market_value": 103860518912.0
     },
     {
       "symbol": "ERIE",
       "company": "Erie Indemnity",
       "sector": "FINANCIAL",
-      "change_pct": -0.6406434723252737,
-      "current_price": 251.25,
-      "volume": 61474.0,
-      "market_value": 13137828864.0
+      "change_pct": -0.5852792961273197,
+      "current_price": 251.38999938964844,
+      "volume": 92567.0,
+      "market_value": 13145149440.0
     },
     {
       "symbol": "ESS",
       "company": "Essex Property Trust",
       "sector": "REAL ESTATE",
-      "change_pct": -1.4403371005965118,
-      "current_price": 271.6600036621094,
-      "volume": 181712.0,
-      "market_value": 18745073664.0
+      "change_pct": -1.425821792316165,
+      "current_price": 271.70001220703125,
+      "volume": 316903.0,
+      "market_value": 18747834368.0
     },
     {
       "symbol": "EL",
       "company": "Est\u00e9e Lauder Companies (The)",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.3411387329954009,
-      "current_price": 100.78500366210938,
-      "volume": 1041476.0,
-      "market_value": 36517478400.0
+      "change_pct": -0.3361973174375162,
+      "current_price": 100.79000091552734,
+      "volume": 1554635.0,
+      "market_value": 36519288832.0
     },
     {
       "symbol": "EG",
       "company": "Everest Group",
       "sector": "FINANCIAL",
-      "change_pct": -0.8306952293073446,
-      "current_price": 404.70001220703125,
-      "volume": 139165.0,
-      "market_value": 14991300608.0
+      "change_pct": -0.7988457925652691,
+      "current_price": 404.8299865722656,
+      "volume": 254798.0,
+      "market_value": 14996115456.0
     },
     {
       "symbol": "EVRG",
@@ -1595,98 +1595,98 @@
       "sector": "UTILITIES",
       "change_pct": -0.8882461714742874,
       "current_price": 82.56999969482422,
-      "volume": 1287664.0,
+      "volume": 1307683.0,
       "market_value": 19362387968.0
     },
     {
       "symbol": "P",
       "company": "Everpure",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.4071214261710656,
-      "current_price": 135.82000732421875,
-      "volume": 932435.0,
-      "market_value": 45447434240.0
+      "change_pct": -2.263414484392277,
+      "current_price": 136.02000427246094,
+      "volume": 1595635.0,
+      "market_value": 45514354688.0
     },
     {
       "symbol": "ES",
       "company": "Eversource Energy",
       "sector": "UTILITIES",
-      "change_pct": -0.5713824081583868,
-      "current_price": 68.73500061035156,
-      "volume": 1192802.0,
-      "market_value": 25890740224.0
+      "change_pct": -0.5786111852689222,
+      "current_price": 68.7300033569336,
+      "volume": 1746108.0,
+      "market_value": 25888856064.0
     },
     {
       "symbol": "EXC",
       "company": "Exelon",
       "sector": "UTILITIES",
-      "change_pct": -1.0204074492000594,
-      "current_price": 43.165000915527344,
-      "volume": 3097742.0,
-      "market_value": 44671315968.0
+      "change_pct": -1.0089484871545908,
+      "current_price": 43.16999816894531,
+      "volume": 4319136.0,
+      "market_value": 44676489216.0
     },
     {
       "symbol": "EXE",
       "company": "Expand Energy",
       "sector": "ENERGY",
-      "change_pct": 0.18780901682959594,
-      "current_price": 82.68499755859375,
-      "volume": 1250170.0,
-      "market_value": 19096707072.0
+      "change_pct": 0.19387333633344586,
+      "current_price": 82.69000244140625,
+      "volume": 2689892.0,
+      "market_value": 19097864192.0
     },
     {
       "symbol": "EXPE",
       "company": "Expedia Group",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -2.1439411790428973,
-      "current_price": 225.02000427246094,
-      "volume": 595141.0,
-      "market_value": 26681589760.0
+      "change_pct": -2.139594796364672,
+      "current_price": 225.02999877929688,
+      "volume": 851977.0,
+      "market_value": 26682775552.0
     },
     {
       "symbol": "EXPD",
       "company": "Expeditors International",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.1864139668553811,
-      "current_price": 203.47000122070312,
-      "volume": 199232.0,
-      "market_value": 26270148608.0
+      "change_pct": -0.15698175846815984,
+      "current_price": 203.52999877929688,
+      "volume": 380998.0,
+      "market_value": 26277894144.0
     },
     {
       "symbol": "EXR",
       "company": "Extra Space Storage",
       "sector": "REAL ESTATE",
-      "change_pct": -1.4165398184095068,
-      "current_price": 154.5,
-      "volume": 491790.0,
-      "market_value": 33704609792.0
+      "change_pct": -1.4037754792663708,
+      "current_price": 154.52000427246094,
+      "volume": 866597.0,
+      "market_value": 33708974080.0
     },
     {
       "symbol": "XOM",
       "company": "ExxonMobil",
       "sector": "ENERGY",
-      "change_pct": 1.1124176991016919,
-      "current_price": 163.61000061035156,
-      "volume": 8906713.0,
-      "market_value": 667401584640.0
+      "change_pct": 1.1865757356865747,
+      "current_price": 163.72999572753906,
+      "volume": 21993406.0,
+      "market_value": 667891073024.0
     },
     {
       "symbol": "FFIV",
       "company": "F5, Inc.",
       "sector": "TECHNOLOGY",
-      "change_pct": 0.036491114053402815,
-      "current_price": 465.989990234375,
-      "volume": 638184.0,
-      "market_value": 26531647488.0
+      "change_pct": 0.0987487544213538,
+      "current_price": 466.2799987792969,
+      "volume": 865969.0,
+      "market_value": 26548158464.0
     },
     {
       "symbol": "FDS",
       "company": "FactSet",
       "sector": "FINANCIAL",
-      "change_pct": -0.27988519091403996,
-      "current_price": 309.9700012207031,
-      "volume": 200611.0,
-      "market_value": 10928196608.0
+      "change_pct": -0.23163081623526535,
+      "current_price": 310.1199951171875,
+      "volume": 363414.0,
+      "market_value": 10933485568.0
     },
     {
       "symbol": "FICO",
@@ -1694,7 +1694,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.8946097133034098,
       "current_price": 599.3200073242188,
-      "volume": 262829.0,
+      "volume": 357001.0,
       "market_value": 12814017536.0
     },
     {
@@ -1703,62 +1703,62 @@
       "sector": "INDUSTRIALS",
       "change_pct": -1.9672066983290228,
       "current_price": 50.83000183105469,
-      "volume": 2759664.0,
+      "volume": 4502456.0,
       "market_value": 58317336576.0
     },
     {
       "symbol": "FRT",
       "company": "Federal Realty Investment Trust",
       "sector": "REAL ESTATE",
-      "change_pct": -1.636048675270498,
-      "current_price": 107.62000274658203,
-      "volume": 437841.0,
-      "market_value": 9314292736.0
+      "change_pct": -1.5994881102504306,
+      "current_price": 107.66000366210938,
+      "volume": 652360.0,
+      "market_value": 9317754880.0
     },
     {
       "symbol": "FDX",
       "company": "FedEx",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.7546262978932019,
-      "current_price": 308.4049987792969,
-      "volume": 472601.0,
-      "market_value": 72228249600.0
+      "change_pct": -0.7497945526196701,
+      "current_price": 308.4200134277344,
+      "volume": 857300.0,
+      "market_value": 72231772160.0
     },
     {
       "symbol": "FDXF",
       "company": "FedEx Freight",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.2202187696942512,
-      "current_price": 119.80999755859375,
-      "volume": 460380.0,
-      "market_value": 17914142720.0
+      "change_pct": -1.261438509150021,
+      "current_price": 119.76000213623047,
+      "volume": 609553.0,
+      "market_value": 17906667520.0
     },
     {
       "symbol": "FERG",
       "company": "Ferguson Enterprises",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.494345816926462,
-      "current_price": 235.3300018310547,
-      "volume": 497358.0,
-      "market_value": 45571325952.0
+      "change_pct": -1.55713742810517,
+      "current_price": 235.17999267578125,
+      "volume": 735365.0,
+      "market_value": 45542277120.0
     },
     {
       "symbol": "FIS",
       "company": "Fidelity National Information Services",
       "sector": "FINANCIAL",
-      "change_pct": 0.2086859195315373,
-      "current_price": 24.010000228881836,
-      "volume": 4396575.0,
-      "market_value": 12376440832.0
+      "change_pct": 0.08347436781261493,
+      "current_price": 23.979999542236328,
+      "volume": 5530423.0,
+      "market_value": 12360976384.0
     },
     {
       "symbol": "FITB",
       "company": "Fifth Third Bancorp",
       "sector": "FINANCIAL",
-      "change_pct": -1.3146564445937436,
-      "current_price": 45.790000915527344,
-      "volume": 3218529.0,
-      "market_value": 41377939456.0
+      "change_pct": -1.3793172053857603,
+      "current_price": 45.7599983215332,
+      "volume": 4659327.0,
+      "market_value": 41350828032.0
     },
     {
       "symbol": "FSLR",
@@ -1766,26 +1766,26 @@
       "sector": "TECHNOLOGY",
       "change_pct": 0.34803452230897747,
       "current_price": 147.0500030517578,
-      "volume": 1271644.0,
+      "volume": 1377992.0,
       "market_value": 15805104128.0
     },
     {
       "symbol": "FE",
       "company": "FirstEnergy",
       "sector": "UTILITIES",
-      "change_pct": -0.9589977236282144,
-      "current_price": 44.92499923706055,
-      "volume": 2082558.0,
-      "market_value": 26291357696.0
+      "change_pct": -0.9700230059208541,
+      "current_price": 44.91999816894531,
+      "volume": 2970022.0,
+      "market_value": 26288431104.0
     },
     {
       "symbol": "FISV",
       "company": "Fiserv",
       "sector": "FINANCIAL",
-      "change_pct": -0.8369472709344818,
-      "current_price": 47.98500061035156,
-      "volume": 4499774.0,
-      "market_value": 25530310656.0
+      "change_pct": -0.8266123501278819,
+      "current_price": 47.9900016784668,
+      "volume": 5438630.0,
+      "market_value": 25532971008.0
     },
     {
       "symbol": "FLEX",
@@ -1793,7 +1793,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.029074923246905013,
       "current_price": 85.96499633789062,
-      "volume": 4431420.0,
+      "volume": 4969375.0,
       "market_value": 31760695296.0
     },
     {
@@ -1802,7 +1802,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.3218017769184735,
       "current_price": 12.390000343322754,
-      "volume": 26180379.0,
+      "volume": 30834848.0,
       "market_value": 49475964928.0
     },
     {
@@ -1811,7 +1811,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.5353361493642337,
       "current_price": 213.6699981689453,
-      "volume": 3074312.0,
+      "volume": 4573773.0,
       "market_value": 156985425920.0
     },
     {
@@ -1820,7 +1820,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -1.386513741229584,
       "current_price": 63.29999923706055,
-      "volume": 888473.0,
+      "volume": 1421451.0,
       "market_value": 18840893440.0
     },
     {
@@ -1829,7 +1829,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -0.8492818156189894,
       "current_price": 73.55000305175781,
-      "volume": 3581126.0,
+      "volume": 8976426.0,
       "market_value": 41769472000.0
     },
     {
@@ -1838,53 +1838,53 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -1.0713733521019289,
       "current_price": 65.55999755859375,
-      "volume": 1895094.0,
+      "volume": 2903380.0,
       "market_value": 27653300224.0
     },
     {
       "symbol": "BEN",
       "company": "Franklin Resources",
       "sector": "FINANCIAL",
-      "change_pct": -1.592459420956982,
-      "current_price": 30.280000686645508,
-      "volume": 1350411.0,
-      "market_value": 15518499840.0
+      "change_pct": -1.6249593518411647,
+      "current_price": 30.270000457763672,
+      "volume": 1872920.0,
+      "market_value": 15513375744.0
     },
     {
       "symbol": "FCX",
       "company": "Freeport-McMoRan",
       "sector": "BASIC MATERIALS",
-      "change_pct": 12.512497079694008,
-      "current_price": 56.290000915527344,
-      "volume": 38562334.0,
-      "market_value": 80772554752.0
+      "change_pct": 12.532481732456663,
+      "current_price": 56.29999923706055,
+      "volume": 42490246.0,
+      "market_value": 80786898944.0
     },
     {
       "symbol": "GRMN",
       "company": "Garmin",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.8581756507012936,
-      "current_price": 285.3500061035156,
-      "volume": 201879.0,
-      "market_value": 54985605120.0
+      "change_pct": -0.802584080262225,
+      "current_price": 285.510009765625,
+      "volume": 393116.0,
+      "market_value": 55016435712.0
     },
     {
       "symbol": "IT",
       "company": "Gartner",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.1139928688728868,
-      "current_price": 175.75999450683594,
-      "volume": 220777.0,
-      "market_value": 11087177728.0
+      "change_pct": -1.0746053803755702,
+      "current_price": 175.8300018310547,
+      "volume": 334654.0,
+      "market_value": 11091594240.0
     },
     {
       "symbol": "GE",
       "company": "GE Aerospace",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.999168610252232,
-      "current_price": 340.8900146484375,
-      "volume": 2454280.0,
-      "market_value": 352259342336.0
+      "change_pct": -2.9792565913298223,
+      "current_price": 340.9599914550781,
+      "volume": 3542519.0,
+      "market_value": 352331661312.0
     },
     {
       "symbol": "GEHC",
@@ -1892,17 +1892,17 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.2522984189626314,
       "current_price": 79.06999969482422,
-      "volume": 1942238.0,
+      "volume": 2117713.0,
       "market_value": 35750539264.0
     },
     {
       "symbol": "GEV",
       "company": "GE Vernova",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.3481203205969852,
-      "current_price": 796.1699829101562,
-      "volume": 1066975.0,
-      "market_value": 210730582016.0
+      "change_pct": -1.2849259988896373,
+      "current_price": 796.6799926757812,
+      "volume": 1520560.0,
+      "market_value": 210862931968.0
     },
     {
       "symbol": "GEN",
@@ -1910,26 +1910,26 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.7745279777289967,
       "current_price": 34.59000015258789,
-      "volume": 5703760.0,
+      "volume": 7032927.0,
       "market_value": 20521420800.0
     },
     {
       "symbol": "GNRC",
       "company": "Generac",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.2983230925347733,
-      "current_price": 235.6699981689453,
-      "volume": 384525.0,
-      "market_value": 13901933568.0
+      "change_pct": -1.3318289055025518,
+      "current_price": 235.58999633789062,
+      "volume": 555860.0,
+      "market_value": 13897214976.0
     },
     {
       "symbol": "GD",
       "company": "General Dynamics",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.5955176478427899,
-      "current_price": 380.5799865722656,
-      "volume": 545110.0,
-      "market_value": 102841737216.0
+      "change_pct": -0.5354405974514003,
+      "current_price": 380.80999755859375,
+      "volume": 833095.0,
+      "market_value": 102903889920.0
     },
     {
       "symbol": "GIS",
@@ -1937,7 +1937,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.13254113692133962,
       "current_price": 30.139999389648438,
-      "volume": 6850657.0,
+      "volume": 8387963.0,
       "market_value": 16121587712.0
     },
     {
@@ -1946,7 +1946,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.3530836417543315,
       "current_price": 90.30999755859375,
-      "volume": 4039663.0,
+      "volume": 4517170.0,
       "market_value": 76180946944.0
     },
     {
@@ -1955,7 +1955,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -1.2451306548380676,
       "current_price": 116.58999633789062,
-      "volume": 605870.0,
+      "volume": 838523.0,
       "market_value": 16073643008.0
     },
     {
@@ -1964,7 +1964,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.45567775483772877,
       "current_price": 163.83999633789062,
-      "volume": 3064560.0,
+      "volume": 3672178.0,
       "market_value": 203217059840.0
     },
     {
@@ -1973,35 +1973,35 @@
       "sector": "FINANCIAL",
       "change_pct": -0.8368718661473815,
       "current_price": 86.5,
-      "volume": 750147.0,
+      "volume": 1065586.0,
       "market_value": 22890997760.0
     },
     {
       "symbol": "GL",
       "company": "Globe Life",
       "sector": "FINANCIAL",
-      "change_pct": -0.15943179744269062,
-      "current_price": 140.90499877929688,
-      "volume": 206742.0,
-      "market_value": 10629835776.0
+      "change_pct": -0.17005986314770655,
+      "current_price": 140.88999938964844,
+      "volume": 320681.0,
+      "market_value": 10628704256.0
     },
     {
       "symbol": "GDDY",
       "company": "GoDaddy",
       "sector": "TECHNOLOGY",
-      "change_pct": 0.9385644977839822,
-      "current_price": 106.47000122070312,
-      "volume": 1185588.0,
-      "market_value": 12117336064.0
+      "change_pct": 0.9290820026075054,
+      "current_price": 106.45999908447266,
+      "volume": 1508984.0,
+      "market_value": 12116198400.0
     },
     {
       "symbol": "GS",
       "company": "Goldman Sachs",
       "sector": "FINANCIAL",
-      "change_pct": -0.734538930069371,
-      "current_price": 797.3200073242188,
-      "volume": 904439.0,
-      "market_value": 229974671360.0
+      "change_pct": -0.7718870792577117,
+      "current_price": 797.02001953125,
+      "volume": 1396080.0,
+      "market_value": 229888147456.0
     },
     {
       "symbol": "HAL",
@@ -2009,17 +2009,17 @@
       "sector": "ENERGY",
       "change_pct": -0.5750747674588522,
       "current_price": 31.1200008392334,
-      "volume": 4508460.0,
+      "volume": 10009512.0,
       "market_value": 25740171264.0
     },
     {
       "symbol": "HIG",
       "company": "Hartford (The)",
       "sector": "FINANCIAL",
-      "change_pct": -0.22962416606389283,
-      "current_price": 128.1750030517578,
-      "volume": 471487.0,
-      "market_value": 34275713024.0
+      "change_pct": -0.24909108833041743,
+      "current_price": 128.14999389648438,
+      "volume": 864358.0,
+      "market_value": 34269024256.0
     },
     {
       "symbol": "HAS",
@@ -2027,17 +2027,17 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 1.6169396347480658,
       "current_price": 105.58000183105469,
-      "volume": 1269285.0,
+      "volume": 1578580.0,
       "market_value": 14766692352.0
     },
     {
       "symbol": "HCA",
       "company": "HCA Healthcare",
       "sector": "HEALTHCARE",
-      "change_pct": -0.6872428194407321,
-      "current_price": 508.6700134277344,
-      "volume": 217821.0,
-      "market_value": 106257350656.0
+      "change_pct": -0.6696719302274229,
+      "current_price": 508.760009765625,
+      "volume": 455825.0,
+      "market_value": 106276151296.0
     },
     {
       "symbol": "DOC",
@@ -2045,7 +2045,7 @@
       "sector": "REAL ESTATE",
       "change_pct": -2.287101366441318,
       "current_price": 20.079999923706055,
-      "volume": 3457789.0,
+      "volume": 4588810.0,
       "market_value": 14578456576.0
     },
     {
@@ -2054,7 +2054,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -1.2149077543374522,
       "current_price": 83.75,
-      "volume": 365070.0,
+      "volume": 499420.0,
       "market_value": 9257603072.0
     },
     {
@@ -2063,17 +2063,17 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.3641739897824985,
       "current_price": 176.3800048828125,
-      "volume": 534251.0,
+      "volume": 783185.0,
       "market_value": 35448922112.0
     },
     {
       "symbol": "HPE",
       "company": "Hewlett Packard Enterprise",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.5270980469042659,
-      "current_price": 48.685001373291016,
-      "volume": 5344916.0,
-      "market_value": 63951491072.0
+      "change_pct": -1.5169903333994579,
+      "current_price": 48.689998626708984,
+      "volume": 8763639.0,
+      "market_value": 63958052864.0
     },
     {
       "symbol": "HLT",
@@ -2081,17 +2081,17 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -1.986460141228536,
       "current_price": 350.32000732421875,
-      "volume": 1040296.0,
+      "volume": 1060894.0,
       "market_value": 77947723776.0
     },
     {
       "symbol": "HD",
       "company": "Home Depot (The)",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.4669109652993617,
-      "current_price": 319.7300109863281,
-      "volume": 2291820.0,
-      "market_value": 319043305472.0
+      "change_pct": -1.4268559962260488,
+      "current_price": 319.8599853515625,
+      "volume": 3245801.0,
+      "market_value": 319173001216.0
     },
     {
       "symbol": "HONA",
@@ -2099,7 +2099,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -1.9918910282732742,
       "current_price": 166.8000030517578,
-      "volume": 1344009.0,
+      "volume": 1381968.0,
       "market_value": 52880912384.0
     },
     {
@@ -2108,7 +2108,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -2.5470615627116846,
       "current_price": 227.27000427246094,
-      "volume": 1173049.0,
+      "volume": 1250558.0,
       "market_value": 72126070784.0
     },
     {
@@ -2117,7 +2117,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.4851760446872781,
       "current_price": 18.639999389648438,
-      "volume": 3096782.0,
+      "volume": 3859066.0,
       "market_value": 10259084288.0
     },
     {
@@ -2126,44 +2126,44 @@
       "sector": "REAL ESTATE",
       "change_pct": -2.854780851798065,
       "current_price": 23.479999542236328,
-      "volume": 4643998.0,
+      "volume": 4775602.0,
       "market_value": 16308122624.0
     },
     {
       "symbol": "HWM",
       "company": "Howmet Aerospace",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.5497534567015494,
-      "current_price": 239.44500732421875,
-      "volume": 864780.0,
-      "market_value": 95217819648.0
+      "change_pct": -2.551790363085394,
+      "current_price": 239.44000244140625,
+      "volume": 1467241.0,
+      "market_value": 95215828992.0
     },
     {
       "symbol": "HPQ",
       "company": "HP Inc.",
       "sector": "TECHNOLOGY",
-      "change_pct": -0.593560252020294,
-      "current_price": 31.81999969482422,
-      "volume": 4807920.0,
-      "market_value": 28186587136.0
+      "change_pct": -0.5623192979240585,
+      "current_price": 31.829999923706055,
+      "volume": 7131106.0,
+      "market_value": 28195446784.0
     },
     {
       "symbol": "HUBB",
       "company": "Hubbell Incorporated",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.6437153745336226,
-      "current_price": 428.6499938964844,
-      "volume": 307979.0,
-      "market_value": 22647738368.0
+      "change_pct": -2.655068753442663,
+      "current_price": 428.6000061035156,
+      "volume": 403889.0,
+      "market_value": 22645096448.0
     },
     {
       "symbol": "HUM",
       "company": "Humana",
       "sector": "HEALTHCARE",
-      "change_pct": -0.6241118189761047,
-      "current_price": 439.4700012207031,
-      "volume": 215903.0,
-      "market_value": 52781772800.0
+      "change_pct": -0.5947142476709498,
+      "current_price": 439.6000061035156,
+      "volume": 345677.0,
+      "market_value": 52797386752.0
     },
     {
       "symbol": "HBAN",
@@ -2171,35 +2171,35 @@
       "sector": "FINANCIAL",
       "change_pct": -0.3016588322970216,
       "current_price": 13.220000267028809,
-      "volume": 13873837.0,
+      "volume": 14270834.0,
       "market_value": 26643421184.0
     },
     {
       "symbol": "HII",
       "company": "Huntington Ingalls Industries",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.132707265850875,
-      "current_price": 319.4599914550781,
-      "volume": 150782.0,
-      "market_value": 12588659712.0
+      "change_pct": -1.070806978015481,
+      "current_price": 319.6600036621094,
+      "volume": 205305.0,
+      "market_value": 12596541440.0
     },
     {
       "symbol": "IBM",
       "company": "IBM",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.2374677729605,
-      "current_price": 279.20001220703125,
-      "volume": 2302546.0,
-      "market_value": 263877754880.0
+      "change_pct": -2.2304685734338383,
+      "current_price": 279.2200012207031,
+      "volume": 3268341.0,
+      "market_value": 263896645632.0
     },
     {
       "symbol": "IEX",
       "company": "IDEX Corporation",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.5406095683986376,
-      "current_price": 225.60000610351562,
-      "volume": 224819.0,
-      "market_value": 16570951680.0
+      "change_pct": -1.5100626893613485,
+      "current_price": 225.6699981689453,
+      "volume": 364440.0,
+      "market_value": 16576093184.0
     },
     {
       "symbol": "IDXX",
@@ -2207,17 +2207,17 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.616822324665523,
       "current_price": 721.8200073242188,
-      "volume": 234379.0,
+      "volume": 245433.0,
       "market_value": 56869502976.0
     },
     {
       "symbol": "ITW",
       "company": "Illinois Tool Works",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.4631459434882343,
-      "current_price": 272.75,
-      "volume": 534354.0,
-      "market_value": 77515546624.0
+      "change_pct": -1.4559244786929304,
+      "current_price": 272.7699890136719,
+      "volume": 842131.0,
+      "market_value": 77521231872.0
     },
     {
       "symbol": "ILMN",
@@ -2225,7 +2225,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.31938400700153796,
       "current_price": 232.51499938964844,
-      "volume": 586303.0,
+      "volume": 609331.0,
       "market_value": 35156267008.0
     },
     {
@@ -2234,7 +2234,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.41515875320556217,
       "current_price": 112.73999786376953,
-      "volume": 638359.0,
+      "volume": 681518.0,
       "market_value": 22980075520.0
     },
     {
@@ -2243,7 +2243,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -1.840125308402927,
       "current_price": 82.1500015258789,
-      "volume": 943547.0,
+      "volume": 1507319.0,
       "market_value": 31547226112.0
     },
     {
@@ -2252,7 +2252,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.20161201717492672,
       "current_price": 139.16000366210938,
-      "volume": 514790.0,
+      "volume": 539897.0,
       "market_value": 9653673984.0
     },
     {
@@ -2261,7 +2261,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.8561061388102054,
       "current_price": 55.52000045776367,
-      "volume": 54331645.0,
+      "volume": 57295094.0,
       "market_value": 295088783360.0
     },
     {
@@ -2270,7 +2270,7 @@
       "sector": "FINANCIAL",
       "change_pct": -3.267243629898168,
       "current_price": 77.56999969482422,
-      "volume": 3351314.0,
+      "volume": 3463072.0,
       "market_value": 132166959104.0
     },
     {
@@ -2279,17 +2279,17 @@
       "sector": "FINANCIAL",
       "change_pct": -0.679743436464872,
       "current_price": 179.72000122070312,
-      "volume": 857887.0,
+      "volume": 1491504.0,
       "market_value": 100438040576.0
     },
     {
       "symbol": "IFF",
       "company": "International Flavors & Fragrances",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.5812265910770913,
-      "current_price": 77.18000030517578,
-      "volume": 840770.0,
-      "market_value": 19325200384.0
+      "change_pct": -1.5684720176723324,
+      "current_price": 77.19000244140625,
+      "volume": 1180418.0,
+      "market_value": 19327705088.0
     },
     {
       "symbol": "IP",
@@ -2297,7 +2297,7 @@
       "sector": "BASIC MATERIALS",
       "change_pct": -2.672014462722388,
       "current_price": 29.139999389648438,
-      "volume": 2560502.0,
+      "volume": 3565815.0,
       "market_value": 15432616960.0
     },
     {
@@ -2306,7 +2306,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.2575342550667258,
       "current_price": 274.989990234375,
-      "volume": 1659750.0,
+      "volume": 1690359.0,
       "market_value": 72451440640.0
     },
     {
@@ -2315,44 +2315,44 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.15822614024792406,
       "current_price": 430.44000244140625,
-      "volume": 1375561.0,
+      "volume": 1425446.0,
       "market_value": 149209317376.0
     },
     {
       "symbol": "IVZ",
       "company": "Invesco",
       "sector": "FINANCIAL",
-      "change_pct": -2.071328379677805,
-      "current_price": 27.184999465942383,
-      "volume": 2325011.0,
-      "market_value": 11948594176.0
+      "change_pct": -2.0893368837317796,
+      "current_price": 27.18000030517578,
+      "volume": 3297273.0,
+      "market_value": 11946396672.0
     },
     {
       "symbol": "INVH",
       "company": "Invitation Homes",
       "sector": "REAL ESTATE",
-      "change_pct": -1.2463348388196058,
-      "current_price": 26.940000534057617,
-      "volume": 3330428.0,
-      "market_value": 15580779520.0
+      "change_pct": -1.282992568402184,
+      "current_price": 26.93000030517578,
+      "volume": 5019103.0,
+      "market_value": 15574994944.0
     },
     {
       "symbol": "IQV",
       "company": "IQVIA",
       "sector": "HEALTHCARE",
-      "change_pct": -0.4160222525965056,
-      "current_price": 272.8800048828125,
-      "volume": 377553.0,
-      "market_value": 44970622976.0
+      "change_pct": -0.3868322024277079,
+      "current_price": 272.9599914550781,
+      "volume": 601832.0,
+      "market_value": 44983808000.0
     },
     {
       "symbol": "IRM",
       "company": "Iron Mountain",
       "sector": "REAL ESTATE",
-      "change_pct": -1.931107549045705,
-      "current_price": 112.73999786376953,
-      "volume": 898994.0,
-      "market_value": 33577781248.0
+      "change_pct": -1.9485019846978078,
+      "current_price": 112.72000122070312,
+      "volume": 1381902.0,
+      "market_value": 33571825664.0
     },
     {
       "symbol": "JBHT",
@@ -2360,17 +2360,17 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.30778267693811406,
       "current_price": 223.49000549316406,
-      "volume": 430587.0,
+      "volume": 443268.0,
       "market_value": 20833452032.0
     },
     {
       "symbol": "JBL",
       "company": "Jabil",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.385249384539533,
-      "current_price": 286.8800048828125,
-      "volume": 495320.0,
-      "market_value": 29445865472.0
+      "change_pct": -2.371635943140466,
+      "current_price": 286.9200134277344,
+      "volume": 781918.0,
+      "market_value": 29449973760.0
     },
     {
       "symbol": "JKHY",
@@ -2378,44 +2378,44 @@
       "sector": "FINANCIAL",
       "change_pct": 0.006451814989132386,
       "current_price": 154.9199981689453,
-      "volume": 537477.0,
+      "volume": 600720.0,
       "market_value": 10785331200.0
     },
     {
       "symbol": "J",
       "company": "Jacobs Solutions",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.7923816141926365,
-      "current_price": 142.72999572753906,
-      "volume": 227204.0,
-      "market_value": 16556720128.0
+      "change_pct": -0.8132329246221947,
+      "current_price": 142.6999969482422,
+      "volume": 439214.0,
+      "market_value": 16553240576.0
     },
     {
       "symbol": "JNJ",
       "company": "Johnson & Johnson",
       "sector": "HEALTHCARE",
-      "change_pct": -0.32178753763968837,
-      "current_price": 257.1000061035156,
-      "volume": 2206297.0,
-      "market_value": 618919493632.0
+      "change_pct": -0.3256683448002508,
+      "current_price": 257.0899963378906,
+      "volume": 4575002.0,
+      "market_value": 618895376384.0
     },
     {
       "symbol": "JCI",
       "company": "Johnson Controls",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.752275665179924,
-      "current_price": 139.0500030517578,
-      "volume": 1268929.0,
-      "market_value": 83457777664.0
+      "change_pct": -1.7734717222389333,
+      "current_price": 139.02000427246094,
+      "volume": 2274983.0,
+      "market_value": 83439771648.0
     },
     {
       "symbol": "JPM",
       "company": "JPMorgan Chase",
       "sector": "FINANCIAL",
-      "change_pct": -0.9457558021468446,
-      "current_price": 305.30499267578125,
-      "volume": 3006760.0,
-      "market_value": 810770890752.0
+      "change_pct": -0.9506173071757299,
+      "current_price": 305.2900085449219,
+      "volume": 5128966.0,
+      "market_value": 810731044864.0
     },
     {
       "symbol": "KDP",
@@ -2423,26 +2423,26 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.24177041609481756,
       "current_price": 33.0099983215332,
-      "volume": 6265320.0,
+      "volume": 6455932.0,
       "market_value": 47125569536.0
     },
     {
       "symbol": "KEY",
       "company": "KeyCorp",
       "sector": "FINANCIAL",
-      "change_pct": -0.6994963297682886,
-      "current_price": 17.7450008392334,
-      "volume": 7326696.0,
-      "market_value": 18738362368.0
+      "change_pct": -0.6715211729030133,
+      "current_price": 17.75,
+      "volume": 9670931.0,
+      "market_value": 18743640064.0
     },
     {
       "symbol": "KEYS",
       "company": "Keysight Technologies",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.4884996103185528,
-      "current_price": 295.1700134277344,
-      "volume": 476037.0,
-      "market_value": 50285285376.0
+      "change_pct": -1.541900023996066,
+      "current_price": 295.010009765625,
+      "volume": 772882.0,
+      "market_value": 50258026496.0
     },
     {
       "symbol": "KMB",
@@ -2450,7 +2450,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.5813971718471371,
       "current_price": 99.18000030517578,
-      "volume": 3995651.0,
+      "volume": 4103859.0,
       "market_value": 60864319488.0
     },
     {
@@ -2459,26 +2459,26 @@
       "sector": "REAL ESTATE",
       "change_pct": -1.5316371178816053,
       "current_price": 24.43000030517578,
-      "volume": 3342314.0,
+      "volume": 5132691.0,
       "market_value": 16233457664.0
     },
     {
       "symbol": "KMI",
       "company": "Kinder Morgan",
       "sector": "ENERGY",
-      "change_pct": -1.9388949167479326,
-      "current_price": 33.380001068115234,
-      "volume": 7368316.0,
-      "market_value": 74361143296.0
+      "change_pct": -1.9682783948955678,
+      "current_price": 33.369998931884766,
+      "volume": 19512819.0,
+      "market_value": 74338861056.0
     },
     {
       "symbol": "KKR",
       "company": "KKR & Co.",
       "sector": "FINANCIAL",
-      "change_pct": -1.5105048644905634,
-      "current_price": 89.9800033569336,
-      "volume": 2145803.0,
-      "market_value": 82610143232.0
+      "change_pct": -1.4886171204747862,
+      "current_price": 90.0,
+      "volume": 3151945.0,
+      "market_value": 82628501504.0
     },
     {
       "symbol": "KLAC",
@@ -2486,44 +2486,44 @@
       "sector": "TECHNOLOGY",
       "change_pct": -2.221565985958001,
       "current_price": 134.24000549316406,
-      "volume": 5966261.0,
+      "volume": 6263194.0,
       "market_value": 174909685760.0
     },
     {
       "symbol": "KHC",
       "company": "Kraft Heinz",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": 0.4170157772254933,
-      "current_price": 24.079999923706055,
-      "volume": 6693922.0,
-      "market_value": 28506601472.0
+      "change_pct": 0.3753134041115056,
+      "current_price": 24.06999969482422,
+      "volume": 8322154.0,
+      "market_value": 28494764032.0
     },
     {
       "symbol": "KR",
       "company": "Kroger",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": 0.029379165129732206,
-      "current_price": 68.11000061035156,
-      "volume": 1243866.0,
-      "market_value": 39701020672.0
+      "change_pct": 0.014689582564866103,
+      "current_price": 68.0999984741211,
+      "volume": 1779846.0,
+      "market_value": 39695192064.0
     },
     {
       "symbol": "LHX",
       "company": "L3Harris",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.9604558955135477,
-      "current_price": 273.260009765625,
-      "volume": 429199.0,
-      "market_value": 50881216512.0
+      "change_pct": -0.8734745497161326,
+      "current_price": 273.5,
+      "volume": 713817.0,
+      "market_value": 50925899776.0
     },
     {
       "symbol": "LH",
       "company": "Labcorp",
       "sector": "HEALTHCARE",
-      "change_pct": -0.1440743651710794,
-      "current_price": 381.2099914550781,
-      "volume": 228871.0,
-      "market_value": 30954252288.0
+      "change_pct": -0.14668837601338885,
+      "current_price": 381.20001220703125,
+      "volume": 394687.0,
+      "market_value": 30953441280.0
     },
     {
       "symbol": "LRCX",
@@ -2531,17 +2531,17 @@
       "sector": "TECHNOLOGY",
       "change_pct": -2.0188825783049933,
       "current_price": 172.2899932861328,
-      "volume": 8252639.0,
+      "volume": 8583036.0,
       "market_value": 215219650560.0
     },
     {
       "symbol": "LVS",
       "company": "Las Vegas Sands",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.4044536938295114,
-      "current_price": 35.70500183105469,
-      "volume": 2344045.0,
-      "market_value": 21445085184.0
+      "change_pct": -0.3626143903794289,
+      "current_price": 35.720001220703125,
+      "volume": 3637983.0,
+      "market_value": 21454094336.0
     },
     {
       "symbol": "LDOS",
@@ -2549,35 +2549,35 @@
       "sector": "INDUSTRIALS",
       "change_pct": -1.4984099299888298,
       "current_price": 140.02000427246094,
-      "volume": 372865.0,
+      "volume": 593693.0,
       "market_value": 17081698304.0
     },
     {
       "symbol": "LEN",
       "company": "Lennar",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.13195089830991236,
-      "current_price": 60.54999923706055,
-      "volume": 3376043.0,
-      "market_value": 14404858880.0
+      "change_pct": -0.1484416147160863,
+      "current_price": 60.540000915527344,
+      "volume": 4026199.0,
+      "market_value": 14402481152.0
     },
     {
       "symbol": "LII",
       "company": "Lennox International",
       "sector": "INDUSTRIALS",
-      "change_pct": -3.2955434133938755,
-      "current_price": 332.614990234375,
-      "volume": 400063.0,
-      "market_value": 11378237440.0
+      "change_pct": -3.2882678171809476,
+      "current_price": 332.6400146484375,
+      "volume": 518928.0,
+      "market_value": 11379093504.0
     },
     {
       "symbol": "LLY",
       "company": "Lilly (Eli)",
       "sector": "HEALTHCARE",
-      "change_pct": -0.9833895049701326,
-      "current_price": 1326.0799560546875,
-      "volume": 988733.0,
-      "market_value": 1181199106048.0
+      "change_pct": -0.9348530544147844,
+      "current_price": 1326.72998046875,
+      "volume": 1824855.0,
+      "market_value": 1181778182144.0
     },
     {
       "symbol": "LIN",
@@ -2585,44 +2585,44 @@
       "sector": "BASIC MATERIALS",
       "change_pct": -1.4122887099063832,
       "current_price": 499.1199951171875,
-      "volume": 1117635.0,
+      "volume": 1184069.0,
       "market_value": 229137891328.0
     },
     {
       "symbol": "LYV",
       "company": "Live Nation Entertainment",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -3.3231523825320477,
-      "current_price": 186.77000427246094,
-      "volume": 2122797.0,
-      "market_value": 44021043200.0
+      "change_pct": -3.343861810771746,
+      "current_price": 186.72999572753906,
+      "volume": 5336324.0,
+      "market_value": 44011614208.0
     },
     {
       "symbol": "LMT",
       "company": "Lockheed Martin",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.9049187710216997,
-      "current_price": 628.5700073242188,
-      "volume": 544661.0,
-      "market_value": 145202593792.0
+      "change_pct": -0.8576252088638624,
+      "current_price": 628.8699951171875,
+      "volume": 799696.0,
+      "market_value": 145271881728.0
     },
     {
       "symbol": "L",
       "company": "Loews Corporation",
       "sector": "FINANCIAL",
-      "change_pct": -0.24602775878089667,
-      "current_price": 105.41999816894531,
-      "volume": 423667.0,
-      "market_value": 21318584320.0
+      "change_pct": -0.2554850892190837,
+      "current_price": 105.41000366210938,
+      "volume": 691837.0,
+      "market_value": 21316562944.0
     },
     {
       "symbol": "LOW",
       "company": "Lowe's",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.308284520664846,
-      "current_price": 212.72999572753906,
-      "volume": 1238915.0,
-      "market_value": 119351721984.0
+      "change_pct": -1.3175580133064002,
+      "current_price": 212.7100067138672,
+      "volume": 1828718.0,
+      "market_value": 119340507136.0
     },
     {
       "symbol": "LULU",
@@ -2630,7 +2630,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.8174974931209931,
       "current_price": 98.66000366210938,
-      "volume": 2432420.0,
+      "volume": 2456061.0,
       "market_value": 10647148544.0
     },
     {
@@ -2639,35 +2639,35 @@
       "sector": "TECHNOLOGY",
       "change_pct": -2.4129158703316946,
       "current_price": 605.4400024414062,
-      "volume": 2573544.0,
+      "volume": 2642954.0,
       "market_value": 54904274944.0
     },
     {
       "symbol": "LYB",
       "company": "LyondellBasell",
       "sector": "BASIC MATERIALS",
-      "change_pct": 1.086258388169775,
-      "current_price": 47.459999084472656,
-      "volume": 3191578.0,
-      "market_value": 15341088768.0
+      "change_pct": 1.0223632256364552,
+      "current_price": 47.43000030517578,
+      "volume": 4419503.0,
+      "market_value": 15331391488.0
     },
     {
       "symbol": "MTB",
       "company": "M&T Bank",
       "sector": "FINANCIAL",
-      "change_pct": -0.23273164449813546,
-      "current_price": 188.6199951171875,
-      "volume": 516267.0,
-      "market_value": 27054602240.0
+      "change_pct": -0.2274371529323574,
+      "current_price": 188.6300048828125,
+      "volume": 730014.0,
+      "market_value": 27056037888.0
     },
     {
       "symbol": "MPC",
       "company": "Marathon Petroleum",
       "sector": "ENERGY",
-      "change_pct": 0.8127527174786134,
-      "current_price": 379.18701171875,
-      "volume": 743648.0,
-      "market_value": 103245897728.0
+      "change_pct": 0.7949353137372183,
+      "current_price": 379.1199951171875,
+      "volume": 1196479.0,
+      "market_value": 103227654144.0
     },
     {
       "symbol": "MAR",
@@ -2675,26 +2675,26 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -2.098537445945223,
       "current_price": 399.80999755859375,
-      "volume": 719926.0,
+      "volume": 752004.0,
       "market_value": 102952837120.0
     },
     {
       "symbol": "MRSH",
       "company": "Marsh McLennan",
       "sector": "FINANCIAL",
-      "change_pct": -0.7034327337081625,
-      "current_price": 211.74000549316406,
-      "volume": 817599.0,
-      "market_value": 100685406208.0
+      "change_pct": -0.7362630293446886,
+      "current_price": 211.6699981689453,
+      "volume": 2397002.0,
+      "market_value": 100652122112.0
     },
     {
       "symbol": "MLM",
       "company": "Martin Marietta Materials",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.3004477245116708,
-      "current_price": 551.010009765625,
-      "volume": 389262.0,
-      "market_value": 39186997248.0
+      "change_pct": -1.3308958775933954,
+      "current_price": 550.8400268554688,
+      "volume": 496814.0,
+      "market_value": 39174909952.0
     },
     {
       "symbol": "MRVL",
@@ -2702,26 +2702,26 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.5320418617847045,
       "current_price": 155.5399932861328,
-      "volume": 11827067.0,
+      "volume": 12150409.0,
       "market_value": 139875368960.0
     },
     {
       "symbol": "MAS",
       "company": "Masco",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.2795826692305217,
-      "current_price": 74.58999633789062,
-      "volume": 1196821.0,
-      "market_value": 14378646528.0
+      "change_pct": -2.3057802882357796,
+      "current_price": 74.56999969482422,
+      "volume": 1926930.0,
+      "market_value": 14374792192.0
     },
     {
       "symbol": "MA",
       "company": "Mastercard",
       "sector": "FINANCIAL",
-      "change_pct": -1.8816947224602008,
-      "current_price": 663.7899780273438,
-      "volume": 1516776.0,
-      "market_value": 578277998592.0
+      "change_pct": -1.9097799876291308,
+      "current_price": 663.5999755859375,
+      "volume": 3784114.0,
+      "market_value": 578112454656.0
     },
     {
       "symbol": "MKC",
@@ -2729,44 +2729,44 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.12856519315430603,
       "current_price": 46.72999954223633,
-      "volume": 1885520.0,
+      "volume": 2505722.0,
       "market_value": 12573382656.0
     },
     {
       "symbol": "MCD",
       "company": "McDonald's",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.053684808340794844,
-      "current_price": 288.56500244140625,
-      "volume": 1223002.0,
-      "market_value": 203664785408.0
+      "change_pct": -0.05888522686878678,
+      "current_price": 288.54998779296875,
+      "volume": 1892503.0,
+      "market_value": 203654184960.0
     },
     {
       "symbol": "MCK",
       "company": "McKesson",
       "sector": "HEALTHCARE",
-      "change_pct": -1.1173920457758426,
-      "current_price": 1092.9000244140625,
-      "volume": 243394.0,
-      "market_value": 126182588416.0
+      "change_pct": -1.1083465279348563,
+      "current_price": 1093.0,
+      "volume": 621322.0,
+      "market_value": 126194130944.0
     },
     {
       "symbol": "MDT",
       "company": "Medtronic",
       "sector": "HEALTHCARE",
-      "change_pct": -0.40864314673355,
-      "current_price": 92.61000061035156,
-      "volume": 2303667.0,
-      "market_value": 113576476672.0
+      "change_pct": -0.41939928874908367,
+      "current_price": 92.5999984741211,
+      "volume": 3807180.0,
+      "market_value": 113564213248.0
     },
     {
       "symbol": "MRK",
       "company": "Merck & Co.",
       "sector": "HEALTHCARE",
-      "change_pct": 0.10933612143594106,
-      "current_price": 137.35000610351562,
-      "volume": 4140764.0,
-      "market_value": 338601508864.0
+      "change_pct": 0.13848574754555368,
+      "current_price": 137.38999938964844,
+      "volume": 6770107.0,
+      "market_value": 338700107776.0
     },
     {
       "symbol": "META",
@@ -2774,7 +2774,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -0.2921195070068955,
       "current_price": 703.1300048828125,
-      "volume": 11326837.0,
+      "volume": 14042412.0,
       "market_value": 1797369888768.0
     },
     {
@@ -2783,26 +2783,26 @@
       "sector": "FINANCIAL",
       "change_pct": -0.24959669357032063,
       "current_price": 91.91999816894531,
-      "volume": 1250225.0,
+      "volume": 1931583.0,
       "market_value": 57766395904.0
     },
     {
       "symbol": "MTD",
       "company": "Mettler Toledo",
       "sector": "HEALTHCARE",
-      "change_pct": -0.808151991970068,
-      "current_price": 1659.4200439453125,
-      "volume": 45731.0,
-      "market_value": 33006534656.0
+      "change_pct": -0.7537619874723489,
+      "current_price": 1660.3299560546875,
+      "volume": 96052.0,
+      "market_value": 33024632832.0
     },
     {
       "symbol": "MGM",
       "company": "MGM Resorts",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.0730986137758618,
-      "current_price": 31.80500030517578,
-      "volume": 2091317.0,
-      "market_value": 8047000576.0
+      "change_pct": -1.1197530117122472,
+      "current_price": 31.790000915527344,
+      "volume": 2500880.0,
+      "market_value": 8043205632.0
     },
     {
       "symbol": "MCHP",
@@ -2810,7 +2810,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.305008483215043,
       "current_price": 65.04000091552734,
-      "volume": 6464604.0,
+      "volume": 6582631.0,
       "market_value": 35396304896.0
     },
     {
@@ -2819,7 +2819,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -2.6051877874435867,
       "current_price": 680.030029296875,
-      "volume": 26162443.0,
+      "volume": 26527114.0,
       "market_value": 768879427584.0
     },
     {
@@ -2828,17 +2828,17 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.0515645169395103,
       "current_price": 457.30999755859375,
-      "volume": 13652279.0,
+      "volume": 14545148.0,
       "market_value": 3396072898560.0
     },
     {
       "symbol": "MAA",
       "company": "Mid-America Apartment Communities",
       "sector": "REAL ESTATE",
-      "change_pct": -1.2426031587512099,
-      "current_price": 118.41999816894531,
-      "volume": 360628.0,
-      "market_value": 14082885632.0
+      "change_pct": -1.250938165448483,
+      "current_price": 118.41000366210938,
+      "volume": 586786.0,
+      "market_value": 14081697792.0
     },
     {
       "symbol": "MRNA",
@@ -2846,7 +2846,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -1.87394577669513,
       "current_price": 255.00999450683594,
-      "volume": 5004575.0,
+      "volume": 5099282.0,
       "market_value": 103182385152.0
     },
     {
@@ -2855,7 +2855,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.6015470388358778,
       "current_price": 62.790000915527344,
-      "volume": 4196784.0,
+      "volume": 4368641.0,
       "market_value": 79481987072.0
     },
     {
@@ -2864,7 +2864,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.6010192234828424,
       "current_price": 1383.469970703125,
-      "volume": 498104.0,
+      "volume": 514972.0,
       "market_value": 67469062144.0
     },
     {
@@ -2873,44 +2873,44 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.18211206578403275,
       "current_price": 43.849998474121094,
-      "volume": 4800419.0,
+      "volume": 5286155.0,
       "market_value": 85836898304.0
     },
     {
       "symbol": "MCO",
       "company": "Moody's Corporation",
       "sector": "FINANCIAL",
-      "change_pct": -1.3314458671054303,
-      "current_price": 474.2799987792969,
-      "volume": 412801.0,
-      "market_value": 81777295360.0
+      "change_pct": -1.3085583180463976,
+      "current_price": 474.3900146484375,
+      "volume": 612868.0,
+      "market_value": 81796259840.0
     },
     {
       "symbol": "MS",
       "company": "Morgan Stanley",
       "sector": "FINANCIAL",
-      "change_pct": -0.5901327794112077,
-      "current_price": 163.39999389648438,
-      "volume": 2902284.0,
-      "market_value": 255401361408.0
+      "change_pct": -0.54754147546377,
+      "current_price": 163.47000122070312,
+      "volume": 4860498.0,
+      "market_value": 255510773760.0
     },
     {
       "symbol": "MSI",
       "company": "Motorola Solutions",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.4453090337560097,
-      "current_price": 565.3590087890625,
-      "volume": 360007.0,
-      "market_value": 93473030144.0
+      "change_pct": -1.4050374297162092,
+      "current_price": 565.5900268554688,
+      "volume": 859191.0,
+      "market_value": 93511221248.0
     },
     {
       "symbol": "MSCI",
       "company": "MSCI",
       "sector": "FINANCIAL",
-      "change_pct": -0.629733305993636,
-      "current_price": 648.072998046875,
-      "volume": 171147.0,
-      "market_value": 46337220608.0
+      "change_pct": -0.6225271557221934,
+      "current_price": 648.1199951171875,
+      "volume": 258492.0,
+      "market_value": 46340579328.0
     },
     {
       "symbol": "NDAQ",
@@ -2918,7 +2918,7 @@
       "sector": "FINANCIAL",
       "change_pct": -0.8908548557544949,
       "current_price": 114.58999633789062,
-      "volume": 1489635.0,
+      "volume": 1626192.0,
       "market_value": 63593181184.0
     },
     {
@@ -2927,7 +2927,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.7956791523622464,
       "current_price": 202.35000610351562,
-      "volume": 980902.0,
+      "volume": 1027735.0,
       "market_value": 39548776448.0
     },
     {
@@ -2936,17 +2936,17 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 0.0963413205957886,
       "current_price": 62.34000015258789,
-      "volume": 26319508.0,
+      "volume": 27133269.0,
       "market_value": 255988367360.0
     },
     {
       "symbol": "NEM",
       "company": "Newmont",
       "sector": "BASIC MATERIALS",
-      "change_pct": 1.0881044722438802,
-      "current_price": 105.91000366210938,
-      "volume": 2254067.0,
-      "market_value": 110060953600.0
+      "change_pct": 1.1262769332672997,
+      "current_price": 105.94999694824219,
+      "volume": 3449904.0,
+      "market_value": 110102519808.0
     },
     {
       "symbol": "NWSA",
@@ -2954,7 +2954,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -0.9855888165450858,
       "current_price": 26.1200008392334,
-      "volume": 6912105.0,
+      "volume": 10075524.0,
       "market_value": 13986003968.0
     },
     {
@@ -2963,17 +2963,17 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -1.3328877556798915,
       "current_price": 29.610000610351562,
-      "volume": 2342816.0,
+      "volume": 3339466.0,
       "market_value": 15854731264.0
     },
     {
       "symbol": "NEE",
       "company": "NextEra Energy",
       "sector": "UTILITIES",
-      "change_pct": -1.022625211054361,
-      "current_price": 82.2699966430664,
-      "volume": 4825191.0,
-      "market_value": 172545359872.0
+      "change_pct": -1.0466827692902194,
+      "current_price": 82.25,
+      "volume": 6973827.0,
+      "market_value": 172503433216.0
     },
     {
       "symbol": "NKE",
@@ -2981,7 +2981,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.0924009635546633,
       "current_price": 32.439998626708984,
-      "volume": 18974703.0,
+      "volume": 21487110.0,
       "market_value": 48267034624.0
     },
     {
@@ -2990,7 +2990,7 @@
       "sector": "UTILITIES",
       "change_pct": -0.7912500417246372,
       "current_price": 42.630001068115234,
-      "volume": 1647266.0,
+      "volume": 2564014.0,
       "market_value": 20448274432.0
     },
     {
@@ -2999,17 +2999,17 @@
       "sector": "INDUSTRIALS",
       "change_pct": -1.7836160655476825,
       "current_price": 317.17999267578125,
-      "volume": 183919.0,
+      "volume": 211123.0,
       "market_value": 17582907392.0
     },
     {
       "symbol": "NSC",
       "company": "Norfolk Southern",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.5959404006190627,
-      "current_price": 329.43499755859375,
-      "volume": 271156.0,
-      "market_value": 73996599296.0
+      "change_pct": -0.6306376738167175,
+      "current_price": 329.32000732421875,
+      "volume": 546339.0,
+      "market_value": 73970769920.0
     },
     {
       "symbol": "NTRS",
@@ -3017,17 +3017,17 @@
       "sector": "FINANCIAL",
       "change_pct": -0.9892020413846934,
       "current_price": 153.13999938964844,
-      "volume": 569084.0,
+      "volume": 696429.0,
       "market_value": 27736381440.0
     },
     {
       "symbol": "NOC",
       "company": "Northrop Grumman",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.2603153109183311,
-      "current_price": 586.22998046875,
-      "volume": 263338.0,
-      "market_value": 83282468864.0
+      "change_pct": -0.26201834709954247,
+      "current_price": 586.219970703125,
+      "volume": 407793.0,
+      "market_value": 83281043456.0
     },
     {
       "symbol": "NCLH",
@@ -3035,7 +3035,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -5.063994892508641,
       "current_price": 17.059999465942383,
-      "volume": 15575814.0,
+      "volume": 17652763.0,
       "market_value": 7835238912.0
     },
     {
@@ -3044,17 +3044,17 @@
       "sector": "UTILITIES",
       "change_pct": -1.7519160151887425,
       "current_price": 104.87000274658203,
-      "volume": 1376060.0,
+      "volume": 1901961.0,
       "market_value": 22024931328.0
     },
     {
       "symbol": "NUE",
       "company": "Nucor",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.5171674683816927,
-      "current_price": 273.92999267578125,
-      "volume": 606570.0,
-      "market_value": 61618958336.0
+      "change_pct": -1.502783666188706,
+      "current_price": 273.9700012207031,
+      "volume": 995650.0,
+      "market_value": 61627957248.0
     },
     {
       "symbol": "NVDA",
@@ -3062,17 +3062,17 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.3316690493987533,
       "current_price": 134.85000610351562,
-      "volume": 135548292.0,
+      "volume": 139787428.0,
       "market_value": 3236400201728.0
     },
     {
       "symbol": "NVR",
       "company": "NVR, Inc.",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.9784475590765002,
-      "current_price": 4657.84521484375,
-      "volume": 30065.0,
-      "market_value": 12323671040.0
+      "change_pct": -0.8686539071986725,
+      "current_price": 4663.009765625,
+      "volume": 38371.0,
+      "market_value": 12337335296.0
     },
     {
       "symbol": "NXPI",
@@ -3080,7 +3080,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.6973297862806807,
       "current_price": 261.7799987792969,
-      "volume": 1955531.0,
+      "volume": 1998456.0,
       "market_value": 65982431232.0
     },
     {
@@ -3089,17 +3089,17 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -1.2363562323945219,
       "current_price": 88.66999816894531,
-      "volume": 3341750.0,
+      "volume": 3458285.0,
       "market_value": 71117660160.0
     },
     {
       "symbol": "OXY",
       "company": "Occidental Petroleum",
       "sector": "ENERGY",
-      "change_pct": 0.5866793572971498,
-      "current_price": 53.150001525878906,
-      "volume": 4779442.0,
-      "market_value": 53144403968.0
+      "change_pct": 0.5488283775357647,
+      "current_price": 53.130001068115234,
+      "volume": 9848918.0,
+      "market_value": 53124407296.0
     },
     {
       "symbol": "OKTA",
@@ -3107,7 +3107,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.9996070734231537,
       "current_price": 248.97000122070312,
-      "volume": 3090053.0,
+      "volume": 3146744.0,
       "market_value": 43560972288.0
     },
     {
@@ -3116,17 +3116,17 @@
       "sector": "INDUSTRIALS",
       "change_pct": -1.368899207014294,
       "current_price": 168.60000610351562,
-      "volume": 1087032.0,
+      "volume": 1125989.0,
       "market_value": 34738327552.0
     },
     {
       "symbol": "OMC",
       "company": "Omnicom Group",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -1.8726839189727993,
-      "current_price": 89.86499786376953,
-      "volume": 2217203.0,
-      "market_value": 24519436288.0
+      "change_pct": -1.9218192848230036,
+      "current_price": 89.81999969482422,
+      "volume": 7841737.0,
+      "market_value": 24507158528.0
     },
     {
       "symbol": "ON",
@@ -3134,26 +3134,26 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.593502122799997,
       "current_price": 65.45999908447266,
-      "volume": 5550943.0,
+      "volume": 5710505.0,
       "market_value": 25482561536.0
     },
     {
       "symbol": "OKE",
       "company": "Oneok",
       "sector": "ENERGY",
-      "change_pct": -2.0337199938289534,
-      "current_price": 92.97000122070312,
-      "volume": 1759245.0,
-      "market_value": 58612977664.0
+      "change_pct": -2.023180335167577,
+      "current_price": 92.9800033569336,
+      "volume": 5456117.0,
+      "market_value": 58619281408.0
     },
     {
       "symbol": "ORCL",
       "company": "Oracle Corporation",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.124842242657263,
-      "current_price": 111.01000213623047,
-      "volume": 16371411.0,
-      "market_value": 348510027776.0
+      "change_pct": -2.0983929570099553,
+      "current_price": 111.04000091552734,
+      "volume": 19413317.0,
+      "market_value": 348604203008.0
     },
     {
       "symbol": "OTIS",
@@ -3161,7 +3161,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -1.320708799847894,
       "current_price": 68.73999786376953,
-      "volume": 1584833.0,
+      "volume": 2316232.0,
       "market_value": 26170040320.0
     },
     {
@@ -3170,17 +3170,17 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.9430403539854844,
       "current_price": 105.04000091552734,
-      "volume": 1493041.0,
+      "volume": 1639946.0,
       "market_value": 55304122368.0
     },
     {
       "symbol": "PKG",
       "company": "Packaging Corporation of America",
       "sector": "BASIC MATERIALS",
-      "change_pct": -2.1660697259815938,
-      "current_price": 224.92999267578125,
-      "volume": 322782.0,
-      "market_value": 20040062976.0
+      "change_pct": -2.1312727055038496,
+      "current_price": 225.00999450683594,
+      "volume": 499265.0,
+      "market_value": 20047190016.0
     },
     {
       "symbol": "PLTR",
@@ -3188,7 +3188,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.117793022393341,
       "current_price": 210.5399932861328,
-      "volume": 14308207.0,
+      "volume": 15073935.0,
       "market_value": 507295596544.0
     },
     {
@@ -3197,17 +3197,17 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.6732961611649393,
       "current_price": 514.1699829101562,
-      "volume": 5425351.0,
+      "volume": 5708829.0,
       "market_value": 422133563392.0
     },
     {
       "symbol": "PH",
       "company": "Parker Hannifin",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.090519519587557,
-      "current_price": 931.0800170898438,
-      "volume": 198304.0,
-      "market_value": 117406203904.0
+      "change_pct": -2.115756146662286,
+      "current_price": 930.8400268554688,
+      "volume": 317977.0,
+      "market_value": 117375942656.0
     },
     {
       "symbol": "PAYX",
@@ -3215,7 +3215,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.36745913134372793,
       "current_price": 113.87999725341797,
-      "volume": 1597474.0,
+      "volume": 1655610.0,
       "market_value": 40539054080.0
     },
     {
@@ -3224,7 +3224,7 @@
       "sector": "FINANCIAL",
       "change_pct": -2.43553117234104,
       "current_price": 54.47999954223633,
-      "volume": 8239811.0,
+      "volume": 10003486.0,
       "market_value": 45254262784.0
     },
     {
@@ -3233,7 +3233,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -1.402156896790282,
       "current_price": 63.9900016784668,
-      "volume": 884205.0,
+      "volume": 1173303.0,
       "market_value": 10216303616.0
     },
     {
@@ -3242,71 +3242,71 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": 0.3458680874485409,
       "current_price": 139.25999450683594,
-      "volume": 4150976.0,
+      "volume": 4388519.0,
       "market_value": 189775314944.0
     },
     {
       "symbol": "PFE",
       "company": "Pfizer",
       "sector": "HEALTHCARE",
-      "change_pct": -0.5461339155619969,
-      "current_price": 26.405000686645508,
-      "volume": 16117789.0,
-      "market_value": 150504636416.0
+      "change_pct": -0.527304684261593,
+      "current_price": 26.40999984741211,
+      "volume": 22327901.0,
+      "market_value": 150533144576.0
     },
     {
       "symbol": "PCG",
       "company": "PG&E Corporation",
       "sector": "UTILITIES",
-      "change_pct": -1.060189700304256,
-      "current_price": 14.46500015258789,
-      "volume": 11262531.0,
-      "market_value": 31858145280.0
+      "change_pct": -0.8891936761868631,
+      "current_price": 14.489999771118164,
+      "volume": 14909641.0,
+      "market_value": 31913205760.0
     },
     {
       "symbol": "PM",
       "company": "Philip Morris International",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.43365300861094314,
-      "current_price": 183.67999267578125,
-      "volume": 1430405.0,
-      "market_value": 286293852160.0
+      "change_pct": -0.3957045449075155,
+      "current_price": 183.75,
+      "volume": 3440349.0,
+      "market_value": 286402969600.0
     },
     {
       "symbol": "PSX",
       "company": "Phillips 66",
       "sector": "ENERGY",
-      "change_pct": 0.04996323437977313,
-      "current_price": 260.2699890136719,
-      "volume": 1159593.0,
-      "market_value": 101524127744.0
+      "change_pct": 0.05381107210613274,
+      "current_price": 260.2799987792969,
+      "volume": 1828245.0,
+      "market_value": 101528035328.0
     },
     {
       "symbol": "PNW",
       "company": "Pinnacle West Capital",
       "sector": "UTILITIES",
-      "change_pct": -0.8778961963502854,
-      "current_price": 98.2300033569336,
-      "volume": 491447.0,
-      "market_value": 11905595392.0
+      "change_pct": -0.857717948747559,
+      "current_price": 98.25,
+      "volume": 824694.0,
+      "market_value": 11908018176.0
     },
     {
       "symbol": "PNC",
       "company": "PNC Financial Services",
       "sector": "FINANCIAL",
-      "change_pct": -0.3592461966276416,
-      "current_price": 199.6999969482422,
-      "volume": 1430067.0,
-      "market_value": 79236571136.0
+      "change_pct": -0.3841953295558148,
+      "current_price": 199.64999389648438,
+      "volume": 1903910.0,
+      "market_value": 79216730112.0
     },
     {
       "symbol": "PPG",
       "company": "PPG Industries",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.5066221282833598,
-      "current_price": 113.75,
-      "volume": 513132.0,
-      "market_value": 25127374848.0
+      "change_pct": -1.5152827364879484,
+      "current_price": 113.73999786376953,
+      "volume": 815275.0,
+      "market_value": 25125165056.0
     },
     {
       "symbol": "PPL",
@@ -3314,7 +3314,7 @@
       "sector": "UTILITIES",
       "change_pct": -0.8206700463259596,
       "current_price": 32.630001068115234,
-      "volume": 4128785.0,
+      "volume": 5273753.0,
       "market_value": 24562163712.0
     },
     {
@@ -3323,44 +3323,44 @@
       "sector": "FINANCIAL",
       "change_pct": -0.5109339841421484,
       "current_price": 97.36000061035156,
-      "volume": 746541.0,
+      "volume": 798354.0,
       "market_value": 20676972544.0
     },
     {
       "symbol": "PG",
       "company": "Procter & Gamble",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.7362661687424529,
-      "current_price": 172.57000732421875,
-      "volume": 2991474.0,
-      "market_value": 399979839488.0
+      "change_pct": -0.701755063486566,
+      "current_price": 172.6300048828125,
+      "volume": 5555926.0,
+      "market_value": 400118906880.0
     },
     {
       "symbol": "PGR",
       "company": "Progressive Corporation",
       "sector": "FINANCIAL",
-      "change_pct": -0.6990270192826321,
-      "current_price": 230.1300048828125,
-      "volume": 709123.0,
-      "market_value": 132854046720.0
+      "change_pct": -0.6774573135787486,
+      "current_price": 230.17999267578125,
+      "volume": 1364632.0,
+      "market_value": 132882898944.0
     },
     {
       "symbol": "PLD",
       "company": "Prologis",
       "sector": "REAL ESTATE",
-      "change_pct": -1.3813867033750562,
-      "current_price": 127.79000091552734,
-      "volume": 1657573.0,
-      "market_value": 124246507520.0
+      "change_pct": -1.342804035018202,
+      "current_price": 127.83999633789062,
+      "volume": 3042060.0,
+      "market_value": 124295118848.0
     },
     {
       "symbol": "PRU",
       "company": "Prudential Financial",
       "sector": "FINANCIAL",
-      "change_pct": -0.6034932347362454,
-      "current_price": 110.3499984741211,
-      "volume": 602691.0,
-      "market_value": 37850050560.0
+      "change_pct": -0.630514294188555,
+      "current_price": 110.31999969482422,
+      "volume": 999483.0,
+      "market_value": 37839761408.0
     },
     {
       "symbol": "PTC",
@@ -3368,7 +3368,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": 0.0,
       "current_price": 197.13999938964844,
-      "volume": 468879.0,
+      "volume": 505903.0,
       "market_value": 21493323776.0
     },
     {
@@ -3377,35 +3377,35 @@
       "sector": "UTILITIES",
       "change_pct": -0.8353580387830634,
       "current_price": 73.5999984741211,
-      "volume": 2036270.0,
+      "volume": 2836429.0,
       "market_value": 36690735104.0
     },
     {
       "symbol": "PSA",
       "company": "Public Storage",
       "sector": "REAL ESTATE",
-      "change_pct": -1.60087790445845,
-      "current_price": 316.54998779296875,
-      "volume": 266515.0,
-      "market_value": 59145293824.0
+      "change_pct": -1.5977663827782589,
+      "current_price": 316.55999755859375,
+      "volume": 514174.0,
+      "market_value": 59147165696.0
     },
     {
       "symbol": "PHM",
       "company": "PulteGroup",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.854863811644795,
-      "current_price": 108.47000122070312,
-      "volume": 789303.0,
-      "market_value": 19967889408.0
+      "change_pct": -1.8639138808940474,
+      "current_price": 108.45999908447266,
+      "volume": 1214584.0,
+      "market_value": 19966048256.0
     },
     {
       "symbol": "Q",
       "company": "Qnity Electronics",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.62313238181306,
-      "current_price": 105.45999908447266,
-      "volume": 810135.0,
-      "market_value": 22045712384.0
+      "change_pct": -1.6138020305861867,
+      "current_price": 105.47000122070312,
+      "volume": 1066331.0,
+      "market_value": 22047803392.0
     },
     {
       "symbol": "QCOM",
@@ -3413,35 +3413,35 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.3093939640730596,
       "current_price": 158.27999877929688,
-      "volume": 5370519.0,
+      "volume": 5628922.0,
       "market_value": 169359605760.0
     },
     {
       "symbol": "PWR",
       "company": "Quanta Services",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.4479114492265635,
-      "current_price": 659.5499877929688,
-      "volume": 354849.0,
-      "market_value": 99379109888.0
+      "change_pct": -1.4852672563582394,
+      "current_price": 659.2999877929688,
+      "volume": 571932.0,
+      "market_value": 99341443072.0
     },
     {
       "symbol": "DGX",
       "company": "Quest Diagnostics",
       "sector": "HEALTHCARE",
-      "change_pct": 0.0036581388906113863,
-      "current_price": 273.6400146484375,
-      "volume": 295659.0,
-      "market_value": 30105620480.0
+      "change_pct": -0.018279541590585556,
+      "current_price": 273.5799865722656,
+      "volume": 500667.0,
+      "market_value": 30099015680.0
     },
     {
       "symbol": "RL",
       "company": "Ralph Lauren Corporation",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.267671452164932,
-      "current_price": 368.1629943847656,
-      "volume": 265871.0,
-      "market_value": 21759062016.0
+      "change_pct": -1.263112925428395,
+      "current_price": 368.17999267578125,
+      "volume": 392597.0,
+      "market_value": 21760065536.0
     },
     {
       "symbol": "RJF",
@@ -3449,26 +3449,26 @@
       "sector": "FINANCIAL",
       "change_pct": -0.8067190737088423,
       "current_price": 150.00999450683594,
-      "volume": 518877.0,
+      "volume": 772990.0,
       "market_value": 28671135744.0
     },
     {
       "symbol": "RDDT",
       "company": "Reddit",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -2.5002276267058177,
-      "current_price": 104.9000015258789,
-      "volume": 4154298.0,
-      "market_value": 20255533056.0
+      "change_pct": -2.528110125374804,
+      "current_price": 104.87000274658203,
+      "volume": 7190490.0,
+      "market_value": 20249739264.0
     },
     {
       "symbol": "O",
       "company": "Realty Income",
       "sector": "REAL ESTATE",
-      "change_pct": -2.079440633668424,
-      "current_price": 57.685001373291016,
-      "volume": 3401933.0,
-      "market_value": 55012966400.0
+      "change_pct": -2.0879299701616985,
+      "current_price": 57.68000030517578,
+      "volume": 4993495.0,
+      "market_value": 55008194560.0
     },
     {
       "symbol": "REG",
@@ -3476,7 +3476,7 @@
       "sector": "REAL ESTATE",
       "change_pct": -1.0595798300094845,
       "current_price": 71.9000015258789,
-      "volume": 1224835.0,
+      "volume": 1240574.0,
       "market_value": 13442659328.0
     },
     {
@@ -3485,35 +3485,35 @@
       "sector": "HEALTHCARE",
       "change_pct": -1.1095612358535998,
       "current_price": 1026.72998046875,
-      "volume": 614361.0,
+      "volume": 642169.0,
       "market_value": 106213015552.0
     },
     {
       "symbol": "RF",
       "company": "Regions Financial Corporation",
       "sector": "FINANCIAL",
-      "change_pct": -0.43496083219187387,
-      "current_price": 24.03499984741211,
-      "volume": 6242273.0,
-      "market_value": 20402046976.0
+      "change_pct": -0.41424389664224454,
+      "current_price": 24.040000915527344,
+      "volume": 7351613.0,
+      "market_value": 20406290432.0
     },
     {
       "symbol": "RSG",
       "company": "Republic Services",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.4300055006001814,
-      "current_price": 250.0800018310547,
-      "volume": 577576.0,
-      "market_value": 76184281088.0
+      "change_pct": -0.4419495915619067,
+      "current_price": 250.0500030517578,
+      "volume": 886222.0,
+      "market_value": 76175147008.0
     },
     {
       "symbol": "RMD",
       "company": "ResMed",
       "sector": "HEALTHCARE",
-      "change_pct": -0.13456918897534972,
-      "current_price": 237.47000122070312,
-      "volume": 308388.0,
-      "market_value": 33401835520.0
+      "change_pct": -0.14718484991309888,
+      "current_price": 237.44000244140625,
+      "volume": 495759.0,
+      "market_value": 33397614592.0
     },
     {
       "symbol": "RVTY",
@@ -3521,7 +3521,7 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.12170282305199248,
       "current_price": 156.30999755859375,
-      "volume": 300218.0,
+      "volume": 429121.0,
       "market_value": 17450254336.0
     },
     {
@@ -3530,7 +3530,7 @@
       "sector": "FINANCIAL",
       "change_pct": -0.4553211445394681,
       "current_price": 69.95999908447266,
-      "volume": 12858926.0,
+      "volume": 13189085.0,
       "market_value": 62998368256.0
     },
     {
@@ -3539,17 +3539,17 @@
       "sector": "FINANCIAL",
       "change_pct": -1.5742611063732013,
       "current_price": 14.380000114440918,
-      "volume": 20117265.0,
+      "volume": 23324288.0,
       "market_value": 40808951808.0
     },
     {
       "symbol": "ROK",
       "company": "Rockwell Automation",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.8227663347292762,
-      "current_price": 390.7650146484375,
-      "volume": 288310.0,
-      "market_value": 42889850880.0
+      "change_pct": -1.834075673198915,
+      "current_price": 390.7200012207031,
+      "volume": 414679.0,
+      "market_value": 42884907008.0
     },
     {
       "symbol": "ROIV",
@@ -3557,17 +3557,17 @@
       "sector": "HEALTHCARE",
       "change_pct": 0.2814893945065318,
       "current_price": 42.75,
-      "volume": 2975013.0,
+      "volume": 3082498.0,
       "market_value": 30975002624.0
     },
     {
       "symbol": "ROL",
       "company": "Rollins, Inc.",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.1864820197094985,
-      "current_price": 38.310001373291016,
-      "volume": 1291351.0,
-      "market_value": 18313914368.0
+      "change_pct": -1.212280668438856,
+      "current_price": 38.29999923706055,
+      "volume": 2310651.0,
+      "market_value": 18309134336.0
     },
     {
       "symbol": "ROP",
@@ -3575,7 +3575,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.7677796061219927,
       "current_price": 452.3599853515625,
-      "volume": 530957.0,
+      "volume": 551878.0,
       "market_value": 44800118784.0
     },
     {
@@ -3584,26 +3584,26 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -0.3669543836024133,
       "current_price": 195.49000549316406,
-      "volume": 1803510.0,
+      "volume": 1867970.0,
       "market_value": 62173999104.0
     },
     {
       "symbol": "RCL",
       "company": "Royal Caribbean Group",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -3.2063691830251115,
-      "current_price": 297.04998779296875,
-      "volume": 863559.0,
-      "market_value": 79452233728.0
+      "change_pct": -3.2031075045255792,
+      "current_price": 297.05999755859375,
+      "volume": 1187306.0,
+      "market_value": 79454912512.0
     },
     {
       "symbol": "RTX",
       "company": "RTX Corporation",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.7978968679385726,
-      "current_price": 207.6300048828125,
-      "volume": 1886528.0,
-      "market_value": 280184324096.0
+      "change_pct": -0.7835639587845022,
+      "current_price": 207.66000366210938,
+      "volume": 3082617.0,
+      "market_value": 280224825344.0
     },
     {
       "symbol": "SPGI",
@@ -3611,17 +3611,17 @@
       "sector": "FINANCIAL",
       "change_pct": -0.6343893495768053,
       "current_price": 466.760009765625,
-      "volume": 814935.0,
+      "volume": 1132058.0,
       "market_value": 135313727488.0
     },
     {
       "symbol": "CRM",
       "company": "Salesforce",
       "sector": "TECHNOLOGY",
-      "change_pct": -0.23537144003565139,
-      "current_price": 152.58999633789062,
-      "volume": 4601995.0,
-      "market_value": 121461637120.0
+      "change_pct": -0.27459835065406285,
+      "current_price": 152.52999877929688,
+      "volume": 5576702.0,
+      "market_value": 121413877760.0
     },
     {
       "symbol": "SNDK",
@@ -3629,7 +3629,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -2.0806620049031452,
       "current_price": 83.7699966430664,
-      "volume": 66621189.0,
+      "volume": 68688460.0,
       "market_value": 95356633088.0
     },
     {
@@ -3638,17 +3638,17 @@
       "sector": "REAL ESTATE",
       "change_pct": -0.6230747736024697,
       "current_price": 183.4199981689453,
-      "volume": 409529.0,
+      "volume": 427147.0,
       "market_value": 19154182144.0
     },
     {
       "symbol": "SLB",
       "company": "Schlumberger",
       "sector": "ENERGY",
-      "change_pct": -0.843423330581651,
-      "current_price": 46.67300033569336,
-      "volume": 5612793.0,
-      "market_value": 68890730496.0
+      "change_pct": -0.8922841972983807,
+      "current_price": 46.650001525878906,
+      "volume": 14646879.0,
+      "market_value": 68856782848.0
     },
     {
       "symbol": "STX",
@@ -3656,62 +3656,62 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.0963144559174507,
       "current_price": 599.9299926757812,
-      "volume": 2381468.0,
+      "volume": 2424152.0,
       "market_value": 137720594432.0
     },
     {
       "symbol": "SRE",
       "company": "Sempra",
       "sector": "UTILITIES",
-      "change_pct": -1.7077481363185154,
-      "current_price": 76.55000305175781,
-      "volume": 2306869.0,
-      "market_value": 50072858624.0
+      "change_pct": -1.720591146825979,
+      "current_price": 76.54000091552734,
+      "volume": 3330052.0,
+      "market_value": 50066317312.0
     },
     {
       "symbol": "NOW",
       "company": "ServiceNow",
       "sector": "TECHNOLOGY",
-      "change_pct": 0.7590786455761893,
-      "current_price": 81.63500213623047,
-      "volume": 14241788.0,
-      "market_value": 84730355712.0
+      "change_pct": 0.7529013029202164,
+      "current_price": 81.62999725341797,
+      "volume": 16361714.0,
+      "market_value": 84725161984.0
     },
     {
       "symbol": "SN",
       "company": "SharkNinja",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.9113486407512272,
-      "current_price": 239.66000366210938,
-      "volume": 675809.0,
-      "market_value": 33770852352.0
+      "change_pct": -1.8908832654870027,
+      "current_price": 239.7100067138672,
+      "volume": 958424.0,
+      "market_value": 33777897472.0
     },
     {
       "symbol": "SHW",
       "company": "Sherwin-Williams",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.2010284082902907,
-      "current_price": 333.1600036621094,
-      "volume": 673432.0,
-      "market_value": 80487481344.0
+      "change_pct": -1.2395815016466063,
+      "current_price": 333.0299987792969,
+      "volume": 989005.0,
+      "market_value": 80456073216.0
     },
     {
       "symbol": "SPG",
       "company": "Simon Property Group",
       "sector": "REAL ESTATE",
-      "change_pct": -1.6014270222087925,
-      "current_price": 218.43499755859375,
-      "volume": 563051.0,
-      "market_value": 82685108224.0
+      "change_pct": -1.6171951474591222,
+      "current_price": 218.39999389648438,
+      "volume": 1099597.0,
+      "market_value": 82671861760.0
     },
     {
       "symbol": "SKYD",
       "company": "Skydance",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -1.1685149531555887,
-      "current_price": 8.03499984741211,
-      "volume": 11595837.0,
-      "market_value": 40530325504.0
+      "change_pct": -1.2300169749333807,
+      "current_price": 8.029999732971191,
+      "volume": 24805387.0,
+      "market_value": 40505106432.0
     },
     {
       "symbol": "SWKS",
@@ -3719,44 +3719,44 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.353784754273681,
       "current_price": 76.51000213623047,
-      "volume": 1497894.0,
+      "volume": 1662802.0,
       "market_value": 17968728064.0
     },
     {
       "symbol": "SJM",
       "company": "J.M. Smucker Company (The)",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": 0.23792235741680215,
-      "current_price": 128.4949951171875,
-      "volume": 689070.0,
-      "market_value": 13742713856.0
+      "change_pct": 0.21842481782060832,
+      "current_price": 128.47000122070312,
+      "volume": 859879.0,
+      "market_value": 13740040192.0
     },
     {
       "symbol": "SW",
       "company": "Smurfit Westrock",
       "sector": "BASIC MATERIALS",
-      "change_pct": -2.730107285635532,
-      "current_price": 37.40999984741211,
-      "volume": 1852321.0,
-      "market_value": 19622553600.0
+      "change_pct": -2.678104014081252,
+      "current_price": 37.43000030517578,
+      "volume": 2622654.0,
+      "market_value": 19633045504.0
     },
     {
       "symbol": "SNA",
       "company": "Snap-on",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.3040380940726823,
-      "current_price": 343.6099853515625,
-      "volume": 144707.0,
-      "market_value": 17723826176.0
+      "change_pct": -1.2982878336674064,
+      "current_price": 343.6300048828125,
+      "volume": 235670.0,
+      "market_value": 17724858368.0
     },
     {
       "symbol": "SOLV",
       "company": "Solventum",
       "sector": "HEALTHCARE",
-      "change_pct": 0.17005047889781758,
-      "current_price": 88.36000061035156,
-      "volume": 546697.0,
-      "market_value": 15017391104.0
+      "change_pct": 0.15871147387085868,
+      "current_price": 88.3499984741211,
+      "volume": 728495.0,
+      "market_value": 15015691264.0
     },
     {
       "symbol": "SO",
@@ -3764,7 +3764,7 @@
       "sector": "UTILITIES",
       "change_pct": -0.6861792780990889,
       "current_price": 92.62999725341797,
-      "volume": 2536194.0,
+      "volume": 3937470.0,
       "market_value": 107845492736.0
     },
     {
@@ -3773,17 +3773,17 @@
       "sector": "INDUSTRIALS",
       "change_pct": -3.8162665287935993,
       "current_price": 42.09000015258789,
-      "volume": 2429368.0,
+      "volume": 4992439.0,
       "market_value": 20607363072.0
     },
     {
       "symbol": "SWK",
       "company": "Stanley Black & Decker",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.495977598328659,
-      "current_price": 96.87999725341797,
-      "volume": 1303291.0,
-      "market_value": 14405689344.0
+      "change_pct": -2.475844473994868,
+      "current_price": 96.9000015258789,
+      "volume": 1681190.0,
+      "market_value": 14408664064.0
     },
     {
       "symbol": "SBUX",
@@ -3791,17 +3791,17 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -1.546059066448351,
       "current_price": 105.70999908447266,
-      "volume": 4508856.0,
+      "volume": 4684117.0,
       "market_value": 120519966720.0
     },
     {
       "symbol": "STT",
       "company": "State Street Corporation",
       "sector": "FINANCIAL",
-      "change_pct": -1.402987505017598,
-      "current_price": 153.55499267578125,
-      "volume": 612005.0,
-      "market_value": 41778941952.0
+      "change_pct": -1.3997738908940773,
+      "current_price": 153.55999755859375,
+      "volume": 1178743.0,
+      "market_value": 41780305920.0
     },
     {
       "symbol": "STLD",
@@ -3809,26 +3809,26 @@
       "sector": "BASIC MATERIALS",
       "change_pct": -0.5459107052205775,
       "current_price": 222.25999450683594,
-      "volume": 642611.0,
+      "volume": 673295.0,
       "market_value": 31609257984.0
     },
     {
       "symbol": "STE",
       "company": "Steris",
       "sector": "HEALTHCARE",
-      "change_pct": -1.1168471190807518,
-      "current_price": 245.25,
-      "volume": 155655.0,
-      "market_value": 23815497728.0
+      "change_pct": -0.9797628790864956,
+      "current_price": 245.58999633789062,
+      "volume": 300243.0,
+      "market_value": 23848513536.0
     },
     {
       "symbol": "SYK",
       "company": "Stryker Corporation",
       "sector": "HEALTHCARE",
-      "change_pct": -0.9301693098291706,
-      "current_price": 289.70001220703125,
-      "volume": 1440508.0,
-      "market_value": 110286192640.0
+      "change_pct": -0.9609561408717724,
+      "current_price": 289.6099853515625,
+      "volume": 1870624.0,
+      "market_value": 110251917312.0
     },
     {
       "symbol": "SMCI",
@@ -3836,17 +3836,17 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.6110474921767246,
       "current_price": 25.649999618530273,
-      "volume": 16464769.0,
+      "volume": 16844019.0,
       "market_value": 16909181952.0
     },
     {
       "symbol": "SYF",
       "company": "Synchrony Financial",
       "sector": "FINANCIAL",
-      "change_pct": -0.5235192547576181,
-      "current_price": 61.755001068115234,
-      "volume": 1340074.0,
-      "market_value": 19230808064.0
+      "change_pct": -0.5315750987777976,
+      "current_price": 61.75,
+      "volume": 1881699.0,
+      "market_value": 19229249536.0
     },
     {
       "symbol": "SNPS",
@@ -3854,7 +3854,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.4924320249344953,
       "current_price": 405.2699890136719,
-      "volume": 1312665.0,
+      "volume": 1406546.0,
       "market_value": 77118324736.0
     },
     {
@@ -3863,7 +3863,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -1.0841817060941248,
       "current_price": 77.55000305175781,
-      "volume": 1603098.0,
+      "volume": 2183274.0,
       "market_value": 38175596544.0
     },
     {
@@ -3872,7 +3872,7 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": 0.4372921241935415,
       "current_price": 168.81500244140625,
-      "volume": 1700575.0,
+      "volume": 1769350.0,
       "market_value": 178821103616.0
     },
     {
@@ -3881,7 +3881,7 @@
       "sector": "FINANCIAL",
       "change_pct": -0.7343415943638713,
       "current_price": 91.91999816894531,
-      "volume": 1290897.0,
+      "volume": 1325201.0,
       "market_value": 19608920064.0
     },
     {
@@ -3890,53 +3890,53 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -0.4519354073758575,
       "current_price": 204.85000610351562,
-      "volume": 2872968.0,
+      "volume": 3833150.0,
       "market_value": 38350684160.0
     },
     {
       "symbol": "TPR",
       "company": "Tapestry, Inc.",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.1888074866593636,
-      "current_price": 132.16000366210938,
-      "volume": 1574761.0,
-      "market_value": 25971619840.0
+      "change_pct": -0.19636716141818575,
+      "current_price": 132.14999389648438,
+      "volume": 2090967.0,
+      "market_value": 25969653760.0
     },
     {
       "symbol": "TRGP",
       "company": "Targa Resources",
       "sector": "ENERGY",
-      "change_pct": -2.314233767258549,
-      "current_price": 311.30499267578125,
-      "volume": 701032.0,
-      "market_value": 66763841536.0
+      "change_pct": -2.3126632630136865,
+      "current_price": 311.30999755859375,
+      "volume": 1987100.0,
+      "market_value": 66764918784.0
     },
     {
       "symbol": "TGT",
       "company": "Target Corporation",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": -0.8837883485311164,
-      "current_price": 157.00999450683594,
-      "volume": 2398532.0,
-      "market_value": 71085039616.0
+      "change_pct": -0.9216632031531298,
+      "current_price": 156.9499969482422,
+      "volume": 3021242.0,
+      "market_value": 71057874944.0
     },
     {
       "symbol": "TEL",
       "company": "TE Connectivity",
       "sector": "TECHNOLOGY",
-      "change_pct": -2.6139758734832914,
-      "current_price": 211.05499267578125,
-      "volume": 715166.0,
-      "market_value": 60508434432.0
+      "change_pct": -2.5932055581082314,
+      "current_price": 211.10000610351562,
+      "volume": 1010952.0,
+      "market_value": 60521336832.0
     },
     {
       "symbol": "TDY",
       "company": "Teledyne Technologies",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.5145103128697828,
-      "current_price": 653.530029296875,
-      "volume": 105575.0,
-      "market_value": 30086180864.0
+      "change_pct": -1.5326025020936627,
+      "current_price": 653.4099731445312,
+      "volume": 164613.0,
+      "market_value": 30080653312.0
     },
     {
       "symbol": "TER",
@@ -3944,7 +3944,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.8886604387460559,
       "current_price": 215.25,
-      "volume": 2008961.0,
+      "volume": 2080090.0,
       "market_value": 33605853184.0
     },
     {
@@ -3953,7 +3953,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": 0.63218806715001,
       "current_price": 389.989990234375,
-      "volume": 23488950.0,
+      "volume": 24078697.0,
       "market_value": 1541536088064.0
     },
     {
@@ -3962,53 +3962,53 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.2052360376598923,
       "current_price": 283.6199951171875,
-      "volume": 3429634.0,
+      "volume": 3618465.0,
       "market_value": 259163521024.0
     },
     {
       "symbol": "TPL",
       "company": "Texas Pacific Land Corporation",
       "sector": "ENERGY",
-      "change_pct": -1.9282188120192505,
-      "current_price": 275.1600036621094,
-      "volume": 312092.0,
-      "market_value": 18979074048.0
+      "change_pct": -1.9210943820552253,
+      "current_price": 275.17999267578125,
+      "volume": 675894.0,
+      "market_value": 18980452352.0
     },
     {
       "symbol": "TXT",
       "company": "Textron",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.9985242267766514,
-      "current_price": 79.68499755859375,
-      "volume": 676616.0,
-      "market_value": 13498637312.0
+      "change_pct": -2.029263246866234,
+      "current_price": 79.66000366210938,
+      "volume": 1036626.0,
+      "market_value": 13494403072.0
     },
     {
       "symbol": "TMO",
       "company": "Thermo Fisher Scientific",
       "sector": "HEALTHCARE",
-      "change_pct": -0.6167263398551524,
-      "current_price": 720.3200073242188,
-      "volume": 625552.0,
-      "market_value": 266890002432.0
+      "change_pct": -0.6112105313374134,
+      "current_price": 720.3599853515625,
+      "volume": 1047325.0,
+      "market_value": 266904813568.0
     },
     {
       "symbol": "TJX",
       "company": "TJX Companies",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -1.072117761945447,
-      "current_price": 138.41000366210938,
-      "volume": 1873644.0,
-      "market_value": 151440343040.0
+      "change_pct": -1.0649742364116512,
+      "current_price": 138.4199981689453,
+      "volume": 3115337.0,
+      "market_value": 151451287552.0
     },
     {
       "symbol": "TKO",
       "company": "TKO Group Holdings",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -1.8764515521546783,
-      "current_price": 220.14999389648438,
-      "volume": 570154.0,
-      "market_value": 41520033792.0
+      "change_pct": -1.8898223754811472,
+      "current_price": 220.1199951171875,
+      "volume": 1849444.0,
+      "market_value": 41514377216.0
     },
     {
       "symbol": "TSCO",
@@ -4016,35 +4016,35 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -2.5726148434876737,
       "current_price": 35.220001220703125,
-      "volume": 4273197.0,
+      "volume": 4391832.0,
       "market_value": 18264166400.0
     },
     {
       "symbol": "TT",
       "company": "Trane Technologies",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.365497981010466,
-      "current_price": 380.54998779296875,
-      "volume": 541938.0,
-      "market_value": 83300622336.0
+      "change_pct": -2.3962841165698388,
+      "current_price": 380.42999267578125,
+      "volume": 853622.0,
+      "market_value": 83274350592.0
     },
     {
       "symbol": "TDG",
       "company": "TransDigm Group",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.319755051385557,
-      "current_price": 1263.239990234375,
-      "volume": 158482.0,
-      "market_value": 68960067584.0
+      "change_pct": -2.3097024019319212,
+      "current_price": 1263.3699951171875,
+      "volume": 229793.0,
+      "market_value": 68967161856.0
     },
     {
       "symbol": "TRV",
       "company": "Travelers Companies (The)",
       "sector": "FINANCIAL",
-      "change_pct": -0.5941284066046043,
-      "current_price": 383.1499938964844,
-      "volume": 334637.0,
-      "market_value": 78525194240.0
+      "change_pct": -0.6122913693939667,
+      "current_price": 383.0799865722656,
+      "volume": 690895.0,
+      "market_value": 78510841856.0
     },
     {
       "symbol": "TRMB",
@@ -4052,53 +4052,53 @@
       "sector": "TECHNOLOGY",
       "change_pct": 0.1751900331346679,
       "current_price": 57.18000030517578,
-      "volume": 1332446.0,
+      "volume": 1367269.0,
       "market_value": 13108115456.0
     },
     {
       "symbol": "TFC",
       "company": "Truist Financial",
       "sector": "FINANCIAL",
-      "change_pct": -0.6898213825210285,
-      "current_price": 41.75,
-      "volume": 4145637.0,
-      "market_value": 50036891648.0
+      "change_pct": -0.666038505938097,
+      "current_price": 41.7599983215332,
+      "volume": 5722523.0,
+      "market_value": 50048876544.0
     },
     {
       "symbol": "TWLO",
       "company": "Twilio",
       "sector": "TECHNOLOGY",
-      "change_pct": -1.4900590760968355,
-      "current_price": 174.40199279785156,
-      "volume": 977389.0,
-      "market_value": 26985922560.0
+      "change_pct": -1.5024788207155133,
+      "current_price": 174.3800048828125,
+      "volume": 1500008.0,
+      "market_value": 26982520832.0
     },
     {
       "symbol": "TYL",
       "company": "Tyler Technologies",
       "sector": "TECHNOLOGY",
-      "change_pct": 0.31844238135768477,
-      "current_price": 415.8399963378906,
-      "volume": 156743.0,
-      "market_value": 16533600256.0
+      "change_pct": 0.28949441253402874,
+      "current_price": 415.7200012207031,
+      "volume": 243273.0,
+      "market_value": 16528829440.0
     },
     {
       "symbol": "TSN",
       "company": "Tyson Foods",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": 0.7214600239639097,
-      "current_price": 64.22000122070312,
-      "volume": 964662.0,
-      "market_value": 22173210624.0
+      "change_pct": 0.6900856936823143,
+      "current_price": 64.19999694824219,
+      "volume": 1440567.0,
+      "market_value": 22166302720.0
     },
     {
       "symbol": "USB",
       "company": "U.S. Bancorp",
       "sector": "FINANCIAL",
-      "change_pct": -1.8152477095139607,
-      "current_price": 51.654998779296875,
-      "volume": 4063872.0,
-      "market_value": 80489275392.0
+      "change_pct": -1.824746385355043,
+      "current_price": 51.650001525878906,
+      "volume": 5623132.0,
+      "market_value": 80481484800.0
     },
     {
       "symbol": "UBER",
@@ -4106,17 +4106,17 @@
       "sector": "INDUSTRIALS",
       "change_pct": 0.17161227618931715,
       "current_price": 58.369998931884766,
-      "volume": 16905929.0,
+      "volume": 19536908.0,
       "market_value": 119185588224.0
     },
     {
       "symbol": "UDR",
       "company": "UDR, Inc.",
       "sector": "REAL ESTATE",
-      "change_pct": -0.9426435041813276,
-      "current_price": 37.30500030517578,
-      "volume": 1914594.0,
-      "market_value": 13541296128.0
+      "change_pct": -0.9293639817822376,
+      "current_price": 37.310001373291016,
+      "volume": 2550419.0,
+      "market_value": 13543111680.0
     },
     {
       "symbol": "ULTA",
@@ -4124,7 +4124,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -1.1552285882244204,
       "current_price": 583.5399780273438,
-      "volume": 439680.0,
+      "volume": 448497.0,
       "market_value": 24500602880.0
     },
     {
@@ -4133,7 +4133,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.8276680138503988,
       "current_price": 288.7699890136719,
-      "volume": 1020759.0,
+      "volume": 1707788.0,
       "market_value": 171601690624.0
     },
     {
@@ -4142,71 +4142,71 @@
       "sector": "INDUSTRIALS",
       "change_pct": -4.21139237765627,
       "current_price": 105.30999755859375,
-      "volume": 3480139.0,
+      "volume": 3515170.0,
       "market_value": 34214625280.0
     },
     {
       "symbol": "UPS",
       "company": "United Parcel Service",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.35823158029463,
-      "current_price": 114.04000091552734,
-      "volume": 1819954.0,
-      "market_value": 97101570048.0
+      "change_pct": -0.34949227361296004,
+      "current_price": 114.05000305175781,
+      "volume": 2698700.0,
+      "market_value": 97110081536.0
     },
     {
       "symbol": "URI",
       "company": "United Rentals",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.6719896197184374,
-      "current_price": 1090.1710205078125,
-      "volume": 189248.0,
-      "market_value": 67499671552.0
+      "change_pct": -2.6676194566634037,
+      "current_price": 1090.219970703125,
+      "volume": 268458.0,
+      "market_value": 67502702592.0
     },
     {
       "symbol": "UNH",
       "company": "UnitedHealth Group",
       "sector": "HEALTHCARE",
-      "change_pct": 0.12875885751967095,
-      "current_price": 349.95001220703125,
-      "volume": 2537061.0,
-      "market_value": 313563119616.0
+      "change_pct": 0.17167556609889129,
+      "current_price": 350.1000061035156,
+      "volume": 3541646.0,
+      "market_value": 313697501184.0
     },
     {
       "symbol": "UHS",
       "company": "Universal Health Services",
       "sector": "HEALTHCARE",
-      "change_pct": -0.14853930875331478,
-      "current_price": 194.94000244140625,
-      "volume": 185790.0,
-      "market_value": 11238704128.0
+      "change_pct": -0.13829279290087618,
+      "current_price": 194.9600067138672,
+      "volume": 305694.0,
+      "market_value": 11239857152.0
     },
     {
       "symbol": "VLO",
       "company": "Valero Energy",
       "sector": "ENERGY",
-      "change_pct": 0.9049925044262445,
-      "current_price": 378.5350036621094,
-      "volume": 1166793.0,
-      "market_value": 105567510528.0
+      "change_pct": 0.9089867813026842,
+      "current_price": 378.54998779296875,
+      "volume": 1929479.0,
+      "market_value": 105571688448.0
     },
     {
       "symbol": "VEEV",
       "company": "Veeva Systems",
       "sector": "HEALTHCARE",
-      "change_pct": -0.20147419823699644,
-      "current_price": 277.3900146484375,
-      "volume": 302623.0,
-      "market_value": 45427888128.0
+      "change_pct": -0.12952540144969196,
+      "current_price": 277.5899963378906,
+      "volume": 537691.0,
+      "market_value": 45460639744.0
     },
     {
       "symbol": "VTR",
       "company": "Ventas",
       "sector": "REAL ESTATE",
-      "change_pct": -2.0493180784460616,
-      "current_price": 89.37999725341797,
-      "volume": 1176090.0,
-      "market_value": 47265931264.0
+      "change_pct": -2.0383568332619864,
+      "current_price": 89.38999938964844,
+      "volume": 2107994.0,
+      "market_value": 47271219200.0
     },
     {
       "symbol": "VLTO",
@@ -4214,7 +4214,7 @@
       "sector": "INDUSTRIALS",
       "change_pct": -1.10021400044976,
       "current_price": 115.95999908447266,
-      "volume": 424470.0,
+      "volume": 1041616.0,
       "market_value": 28194725888.0
     },
     {
@@ -4223,7 +4223,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.41826751163610165,
       "current_price": 349.9800109863281,
-      "volume": 368287.0,
+      "volume": 393313.0,
       "market_value": 31393206272.0
     },
     {
@@ -4232,17 +4232,17 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.37797365705035435,
       "current_price": 213.49000549316406,
-      "volume": 380314.0,
+      "volume": 404018.0,
       "market_value": 27387867136.0
     },
     {
       "symbol": "VZ",
       "company": "Verizon",
       "sector": "COMMUNICATION SERVICES",
-      "change_pct": -0.1756786129066631,
-      "current_price": 51.13999938964844,
-      "volume": 6900393.0,
-      "market_value": 211954745344.0
+      "change_pct": -0.13663809379211067,
+      "current_price": 51.15999984741211,
+      "volume": 11089406.0,
+      "market_value": 212037648384.0
     },
     {
       "symbol": "VRTX",
@@ -4250,17 +4250,17 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.2607698518978329,
       "current_price": 512.510009765625,
-      "volume": 667993.0,
+      "volume": 728949.0,
       "market_value": 129940602880.0
     },
     {
       "symbol": "VRT",
       "company": "Vertiv",
       "sector": "INDUSTRIALS",
-      "change_pct": -2.442132914715132,
-      "current_price": 176.1699981689453,
-      "volume": 2604934.0,
-      "market_value": 67836092416.0
+      "change_pct": -2.464280043814305,
+      "current_price": 176.1300048828125,
+      "volume": 3203707.0,
+      "market_value": 67820691456.0
     },
     {
       "symbol": "VTRS",
@@ -4268,7 +4268,7 @@
       "sector": "HEALTHCARE",
       "change_pct": -0.3661171501060364,
       "current_price": 19.049999237060547,
-      "volume": 4437322.0,
+      "volume": 4633180.0,
       "market_value": 21839962112.0
     },
     {
@@ -4277,80 +4277,80 @@
       "sector": "REAL ESTATE",
       "change_pct": -1.3588097884973025,
       "current_price": 23.229999542236328,
-      "volume": 4950396.0,
+      "volume": 7150959.0,
       "market_value": 25578217472.0
     },
     {
       "symbol": "V",
       "company": "Visa Inc.",
       "sector": "FINANCIAL",
-      "change_pct": -2.0378684926570756,
-      "current_price": 434.0799865722656,
-      "volume": 3315688.0,
-      "market_value": 809254912000.0
+      "change_pct": -2.0017592494897323,
+      "current_price": 434.239990234375,
+      "volume": 7152419.0,
+      "market_value": 809553231872.0
     },
     {
       "symbol": "VST",
       "company": "Vistra Corp.",
       "sector": "UTILITIES",
-      "change_pct": -2.695112614428873,
-      "current_price": 138.63999938964844,
-      "volume": 2526898.0,
-      "market_value": 47053680640.0
+      "change_pct": -2.667043210068916,
+      "current_price": 138.67999267578125,
+      "volume": 3152159.0,
+      "market_value": 47067254784.0
     },
     {
       "symbol": "VMRK",
       "company": "Vivmark Residential",
       "sector": "REAL ESTATE",
-      "change_pct": -1.4174828347152268,
-      "current_price": 66.06999969482422,
-      "volume": 1851681.0,
-      "market_value": 51190939648.0
+      "change_pct": -1.4025587273868754,
+      "current_price": 66.08000183105469,
+      "volume": 3101940.0,
+      "market_value": 51198689280.0
     },
     {
       "symbol": "VMC",
       "company": "Vulcan Materials Company",
       "sector": "BASIC MATERIALS",
-      "change_pct": -1.3501663582849783,
-      "current_price": 279.8399963378906,
-      "volume": 414582.0,
-      "market_value": 35915902976.0
+      "change_pct": -1.3748454998596604,
+      "current_price": 279.7699890136719,
+      "volume": 578155.0,
+      "market_value": 35906916352.0
     },
     {
       "symbol": "VYLR",
       "company": "Vylor",
       "sector": "CONSUMER DEFENSIVE",
-      "change_pct": 0.30764027329685006,
-      "current_price": 65.20999908447266,
-      "volume": 1588373.0,
-      "market_value": 43514830848.0
+      "change_pct": 0.2922547389147577,
+      "current_price": 65.19999694824219,
+      "volume": 2595614.0,
+      "market_value": 43508154368.0
     },
     {
       "symbol": "WRB",
       "company": "W. R. Berkley Corporation",
       "sector": "FINANCIAL",
-      "change_pct": -0.2607296328883108,
-      "current_price": 74.59500122070312,
-      "volume": 428348.0,
-      "market_value": 27713220608.0
+      "change_pct": -0.25404791961541895,
+      "current_price": 74.5999984741211,
+      "volume": 803575.0,
+      "market_value": 27715076096.0
     },
     {
       "symbol": "GWW",
       "company": "W. W. Grainger",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.8457819629529553,
-      "current_price": 1393.25,
-      "volume": 119505.0,
-      "market_value": 65223811072.0
+      "change_pct": -1.759835240976755,
+      "current_price": 1394.469970703125,
+      "volume": 185886.0,
+      "market_value": 65280921600.0
     },
     {
       "symbol": "WAB",
       "company": "Wabtec",
       "sector": "INDUSTRIALS",
-      "change_pct": -1.8951949327895912,
-      "current_price": 282.1199951171875,
-      "volume": 343922.0,
-      "market_value": 47340408832.0
+      "change_pct": -1.877801494923005,
+      "current_price": 282.1700134277344,
+      "volume": 584169.0,
+      "market_value": 47348801536.0
     },
     {
       "symbol": "WMT",
@@ -4358,7 +4358,7 @@
       "sector": "CONSUMER DEFENSIVE",
       "change_pct": -0.07299591651054149,
       "current_price": 123.20999908447266,
-      "volume": 10290519.0,
+      "volume": 10922076.0,
       "market_value": 975634694144.0
     },
     {
@@ -4367,35 +4367,35 @@
       "sector": "COMMUNICATION SERVICES",
       "change_pct": -1.2902309693675795,
       "current_price": 133.1199951171875,
-      "volume": 3968156.0,
+      "volume": 6253853.0,
       "market_value": 227372908544.0
     },
     {
       "symbol": "WM",
       "company": "Waste Management",
       "sector": "INDUSTRIALS",
-      "change_pct": -0.23671400207425747,
-      "current_price": 240.22999572753906,
-      "volume": 596315.0,
-      "market_value": 95523831808.0
+      "change_pct": -0.24501508738096262,
+      "current_price": 240.2100067138672,
+      "volume": 948181.0,
+      "market_value": 95515885568.0
     },
     {
       "symbol": "WAT",
       "company": "Waters Corporation",
       "sector": "HEALTHCARE",
-      "change_pct": -0.6040772912784453,
-      "current_price": 477.1700134277344,
-      "volume": 254974.0,
-      "market_value": 46898958336.0
+      "change_pct": -0.585330788368955,
+      "current_price": 477.260009765625,
+      "volume": 382699.0,
+      "market_value": 46907801600.0
     },
     {
       "symbol": "WEC",
       "company": "WEC Energy Group",
       "sector": "UTILITIES",
-      "change_pct": -0.48459973390367184,
-      "current_price": 116.0250015258789,
-      "volume": 921297.0,
-      "market_value": 38171332608.0
+      "change_pct": -0.5060437056544292,
+      "current_price": 116.0,
+      "volume": 1407181.0,
+      "market_value": 38163107840.0
     },
     {
       "symbol": "WFC",
@@ -4403,26 +4403,26 @@
       "sector": "FINANCIAL",
       "change_pct": -0.5351755611294031,
       "current_price": 78.05999755859375,
-      "volume": 5170925.0,
+      "volume": 8412547.0,
       "market_value": 234324426752.0
     },
     {
       "symbol": "WELL",
       "company": "Welltower",
       "sector": "REAL ESTATE",
-      "change_pct": -1.7461437043036525,
-      "current_price": 257.1499938964844,
-      "volume": 1406790.0,
-      "market_value": 188647768064.0
+      "change_pct": -1.799629922478216,
+      "current_price": 257.010009765625,
+      "volume": 2651052.0,
+      "market_value": 188545073152.0
     },
     {
       "symbol": "WST",
       "company": "West Pharmaceutical Services",
       "sector": "HEALTHCARE",
-      "change_pct": -0.3971856990815435,
-      "current_price": 375.6520080566406,
-      "volume": 233228.0,
-      "market_value": 26168309760.0
+      "change_pct": -0.34999531899264724,
+      "current_price": 375.8299865722656,
+      "volume": 348828.0,
+      "market_value": 26180708352.0
     },
     {
       "symbol": "WDC",
@@ -4430,7 +4430,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -1.9188309593307133,
       "current_price": 346.04998779296875,
-      "volume": 4516657.0,
+      "volume": 4586254.0,
       "market_value": 129534558208.0
     },
     {
@@ -4439,26 +4439,26 @@
       "sector": "REAL ESTATE",
       "change_pct": -0.798730140545589,
       "current_price": 18.6299991607666,
-      "volume": 5149928.0,
+      "volume": 6519088.0,
       "market_value": 13420008448.0
     },
     {
       "symbol": "WSM",
       "company": "Williams-Sonoma, Inc.",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -2.2024029641620184,
-      "current_price": 169.40499877929688,
-      "volume": 628904.0,
-      "market_value": 19831771136.0
+      "change_pct": -2.1937438084393914,
+      "current_price": 169.4199981689453,
+      "volume": 873574.0,
+      "market_value": 19833526272.0
     },
     {
       "symbol": "WMB",
       "company": "Williams Companies",
       "sector": "ENERGY",
-      "change_pct": -1.9043809355405819,
-      "current_price": 72.62999725341797,
-      "volume": 3693870.0,
-      "market_value": 90802200576.0
+      "change_pct": -1.877362739682156,
+      "current_price": 72.6500015258789,
+      "volume": 5291855.0,
+      "market_value": 90827210752.0
     },
     {
       "symbol": "WTW",
@@ -4466,7 +4466,7 @@
       "sector": "FINANCIAL",
       "change_pct": -0.7990926503002597,
       "current_price": 351.32000732421875,
-      "volume": 246813.0,
+      "volume": 260470.0,
       "market_value": 32397408256.0
     },
     {
@@ -4475,7 +4475,7 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.6585586415033804,
       "current_price": 167.44000244140625,
-      "volume": 996428.0,
+      "volume": 1029683.0,
       "market_value": 39850721280.0
     },
     {
@@ -4484,7 +4484,7 @@
       "sector": "CONSUMER CYCLICAL",
       "change_pct": -1.4792532967698784,
       "current_price": 78.58999633789062,
-      "volume": 1203473.0,
+      "volume": 1253226.0,
       "market_value": 8059530752.0
     },
     {
@@ -4493,7 +4493,7 @@
       "sector": "UTILITIES",
       "change_pct": -0.3551481383850688,
       "current_price": 78.55999755859375,
-      "volume": 5590615.0,
+      "volume": 5775902.0,
       "market_value": 50425655296.0
     },
     {
@@ -4502,17 +4502,17 @@
       "sector": "INDUSTRIALS",
       "change_pct": -0.9253476677318575,
       "current_price": 95.29000091552734,
-      "volume": 690026.0,
+      "volume": 1023676.0,
       "market_value": 21853292544.0
     },
     {
       "symbol": "YUM",
       "company": "Yum! Brands",
       "sector": "CONSUMER CYCLICAL",
-      "change_pct": -0.8264746081966932,
-      "current_price": 163.7949981689453,
-      "volume": 726631.0,
-      "market_value": 43939426304.0
+      "change_pct": -0.8355563406475617,
+      "current_price": 163.77999877929688,
+      "volume": 1110351.0,
+      "market_value": 43935404032.0
     },
     {
       "symbol": "ZBRA",
@@ -4520,26 +4520,26 @@
       "sector": "TECHNOLOGY",
       "change_pct": -0.7582040408883288,
       "current_price": 323.29998779296875,
-      "volume": 176111.0,
+      "volume": 181476.0,
       "market_value": 15223373824.0
     },
     {
       "symbol": "ZBH",
       "company": "Zimmer Biomet",
       "sector": "HEALTHCARE",
-      "change_pct": -1.3296339941412614,
-      "current_price": 103.1500015258789,
-      "volume": 652862.0,
-      "market_value": 19521538048.0
+      "change_pct": -1.348769513833003,
+      "current_price": 103.12999725341797,
+      "volume": 949645.0,
+      "market_value": 19517753344.0
     },
     {
       "symbol": "ZTS",
       "company": "Zoetis",
       "sector": "HEALTHCARE",
-      "change_pct": -0.8690419239150904,
-      "current_price": 82.12999725341797,
-      "volume": 1455552.0,
-      "market_value": 33370744832.0
+      "change_pct": -0.8569693392262773,
+      "current_price": 82.13999938964844,
+      "volume": 2047090.0,
+      "market_value": 33374810112.0
     }
   ]
 }
